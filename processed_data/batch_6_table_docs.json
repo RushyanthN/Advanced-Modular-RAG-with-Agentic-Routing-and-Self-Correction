@@ -1,0 +1,2017 @@
+[
+  {
+    "id": "tesla_2024.pdf_p1_t0",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 1,
+    "years_detected": [
+      "2023"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 1\nYears: 2023\n\nTitle of each class | Trading Symbol(s) | Name of each exchange on which registered\nCommon stock | TSLA | The Nasdaq Global Select Market"
+  },
+  {
+    "id": "tesla_2024.pdf_p31_t0",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 31,
+    "years_detected": [],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 31\nYears: N/A\n\nGigafactory Texas | Austin, Texas | Owned\nFremont Factory | Fremont, California | Owned\nGigafactory Nevada | Sparks, Nevada | Owned\nGigafactory Berlin-Brandenburg | Grunheide, Germany | Owned\nGigafactory Shanghai | Shanghai, China | *\nGigafactory New York | Buffalo, New York | Leased\nMegafactory | Lathrop, California | Leased"
+  },
+  {
+    "id": "tesla_2024.pdf_p35_t0",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 35,
+    "years_detected": [
+      "2024",
+      "2023"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 35\nYears: 2024, 2023\n\nFremont Factory | 2024: Model S / Model X | 2023: Active\nModel 3 / Model Y | Active"
+  },
+  {
+    "id": "tesla_2024.pdf_p35_t1",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 35,
+    "years_detected": [
+      "2024",
+      "2023"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 35\nYears: 2024, 2023\n\nGigafactory Berlin-Brandenburg | 2024: Model Y | 2023: Active"
+  },
+  {
+    "id": "tesla_2024.pdf_p35_t2",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 35,
+    "years_detected": [
+      "2024",
+      "2023"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 35\nYears: 2024, 2023\n\nGigafactory Nevada | 2024: Tesla Semi | 2023: Pilot production"
+  },
+  {
+    "id": "tesla_2024.pdf_p35_t3",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 35,
+    "years_detected": [
+      "2024",
+      "2023"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 35\nYears: 2024, 2023\n\nTBD | 2024: Tesla Roadster | 2023: In development"
+  },
+  {
+    "id": "tesla_2024.pdf_p39_t0",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 39,
+    "years_detected": [
+      "2023",
+      "2022",
+      "2021"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 39\nYears: 2023, 2022, 2021\n\nAutomotive sales | 2023: 78,509 | 2022: 67,210 | 2021: 44,125\nAutomotive regulatory credits | 2023: 1,790 | 2022: 1,776 | 2021: 1,465\nAutomotive leasing | 2023: 2,120 | 2022: 2,476 | 2021: 1,642\nTotal automotive revenues | 2023: 82,419 | 2022: 71,462 | 2021: 47,232\nServices and other | 2023: 8,319 | 2022: 6,091 | 2021: 3,802\nTotal automotive & services and other segment\nrevenue | 2023: 90,738 | 2022: 77,553 | 2021: 51,034\nEnergy generation and storage segment revenue | 2023: 6,035 | 2022: 3,909 | 2021: 2,789\nTotal revenues | 2023: 96,773 | 2022: 81,462 | 2021: 53,823"
+  },
+  {
+    "id": "tesla_2024.pdf_p40_t0",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 40,
+    "years_detected": [
+      "2023",
+      "2022",
+      "2021"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 40\nYears: 2023, 2022, 2021\n\nCost of revenues\nAutomotive sales | 2023: 65,121 | 2022: 49,599 | 2021: 32,415\nAutomotive leasing | 2023: 1,268 | 2022: 1,509 | 2021: 978\nTotal automotive cost of revenues | 2023: 66,389 | 2022: 51,108 | 2021: 33,393\nServices and other | 2023: 7,830 | 2022: 5,880 | 2021: 3,906\nTotal automotive & services and other segment\ncost of revenues | 2023: 74,219 | 2022: 56,988 | 2021: 37,299\nEnergy generation and storage segment | 2023: 4,894 | 2022: 3,621 | 2021: 2,918\nTotal cost of revenues | 2023: 79,113 | 2022: 60,609 | 2021: 40,217\nGross profit total automotive | 2023: 16,030 | 2022: 20,354 | 2021: 13,839\nGross margin total automotive | 2023: 19.4 | 2022: 28.5 | 2021: 29.3\nGross profit total automotive & services and other\nsegment | 2023: 16,519 | 2022: 20,565 | 2021: 13,735\nGross margin total automotive & services and other\nsegment | 2023: 18.2 | 2022: 26.5 | 2021: 26.9\nGross profit energy generation and storage segment | 2023: 1,141 | 2022: 288 | 2021: (129)\nGross margin energy generation and storage segment | 2023: 18.9 | 2022: 7.4 | 2021: (4.6)\nTotal gross profit | 2023: 17,660 | 2022: 20,853 | 2021: 13,606\nTotal gross margin | 2023: 18.2 | 2022: 25.6 | 2021: 25.3"
+  },
+  {
+    "id": "tesla_2024.pdf_p42_t0",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 42,
+    "years_detected": [
+      "2023",
+      "2022",
+      "2021"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 42\nYears: 2023, 2022, 2021\n\nResearch and development | 2023: 3,969 | 2022: 3,075 | 2021: $ 2,593\nAs a percentage of revenues | 2023: 4 | 2022: 4 % | 2021: 5"
+  },
+  {
+    "id": "tesla_2024.pdf_p42_t1",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 42,
+    "years_detected": [
+      "2023",
+      "2022",
+      "2021"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 42\nYears: 2023, 2022, 2021\n\nSelling, general and administrative | 2023: 4,800 | 2022: 3,946 | 2021: $ 4,517\nAs a percentage of revenues | 2023: 5 | 2022: 5 % | 2021: 8"
+  },
+  {
+    "id": "tesla_2024.pdf_p42_t2",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 42,
+    "years_detected": [
+      "2023",
+      "2022",
+      "2021"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 42\nYears: 2023, 2022, 2021\n\nRestructuring and other | 2023: \u2014 | 2022: 176 | 2021: (27)"
+  },
+  {
+    "id": "tesla_2024.pdf_p42_t3",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 42,
+    "years_detected": [
+      "2023",
+      "2022",
+      "2021"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 42\nYears: 2023, 2022, 2021\n\nInterest income | 2023: 1,066 | 2022: 297 | 2021: $ 56"
+  },
+  {
+    "id": "tesla_2024.pdf_p43_t0",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 43,
+    "years_detected": [
+      "2023",
+      "2022",
+      "2021"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 43\nYears: 2023, 2022, 2021\n\nOther income (expense), net | 2023: 172 | 2022: (43) | 2021: 135"
+  },
+  {
+    "id": "tesla_2024.pdf_p43_t1",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 43,
+    "years_detected": [
+      "2023",
+      "2022",
+      "2021"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 43\nYears: 2023, 2022, 2021\n\n(Benefit from) provision for income taxes | 2023: (5,001) | 2022: 1,132 | 2021: 699"
+  },
+  {
+    "id": "tesla_2024.pdf_p45_t0",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 45,
+    "years_detected": [
+      "2023",
+      "2022",
+      "2021"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 45\nYears: 2023, 2022, 2021\n\nNet cash provided by operating activities | 2023: 13,256 | 2022: 14,724 | 2021: 11,497\nNet cash used in investing activities | 2023: (15,584) | 2022: (11,973) | 2021: (7,868)\nNet cash provided by (used in) financing activities | 2023: 2,589 | 2022: (3,527) | 2021: (5,203)"
+  },
+  {
+    "id": "tesla_2024.pdf_p50_t0",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 50,
+    "years_detected": [
+      "2023",
+      "2022"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 50\nYears: 2023, 2022\n\nAssets\nCurrent assets\nCash and cash equivalents | 2023: 16,398 | 2022: 16,253\nShort-term investments | 2023: 12,696 | 2022: 5,932\nAccounts receivable, net | 2023: 3,508 | 2022: 2,952\nInventory | 2023: 13,626 | 2022: 12,839\nPrepaid expenses and other current assets | 2023: 3,388 | 2022: 2,941\nTotal current assets | 2023: 49,616 | 2022: 40,917\nOperating lease vehicles, net | 2023: 5,989 | 2022: 5,035\nSolar energy systems, net | 2023: 5,229 | 2022: 5,489\nProperty, plant and equipment, net | 2023: 29,725 | 2022: 23,548\nOperating lease right-of-use assets | 2023: 4,180 | 2022: 2,563\nDigital assets, net | 2023: 184 | 2022: 184\nIntangible assets, net | 2023: 178 | 2022: 215\nGoodwill | 2023: 253 | 2022: 194\nDeferred tax assets | 2023: 6,733 | 2022: 328\nOther non-current assets | 2023: 4,531 | 2022: 3,865\nTotal assets | 2023: 106,618 | 2022: 82,338\nLiabilities\nCurrent liabilities\nAccounts payable | 2023: 14,431 | 2022: 15,255\nAccrued liabilities and other | 2023: 9,080 | 2022: 8,205\nDeferred revenue | 2023: 2,864 | 2022: 1,747\nCurrent portion of debt and finance leases | 2023: 2,373 | 2022: 1,502\nTotal current liabilities | 2023: 28,748 | 2022: 26,709\nDebt and finance leases, net of current portion | 2023: 2,857 | 2022: 1,597\nDeferred revenue, net of current portion | 2023: 3,251 | 2022: 2,804\nOther long-term liabilities | 2023: 8,153 | 2022: 5,330\nTotal liabilities | 2023: 43,009 | 2022: 36,440\nCommitments and contingencies (Note 15)\nRedeemable noncontrolling interests in subsidiaries | 2023: 242 | 2022: 409\nEquity\nStockholders\u2019 equity\nPreferred stock; $0.001 par value; 100 shares authorized; no shares issued and outstanding | 2023: \u2014 | 2022: \u2014\nCommon stock; $0.001 par value; 6,000 shares authorized; 3,185 and 3,164 shares issued and outstanding as of\nDecember 31, 2023 and 2022, respectively | 2023: 3 | 2022: 3\nAdditional paid-in capital | 2023: 34,892 | 2022: 32,177\nAccumulated other comprehensive loss | 2023: (143) | 2022: (361)\nRetained earnings | 2023: 27,882 | 2022: 12,885\nTotal stockholders\u2019 equity | 2023: 62,634 | 2022: 44,704\nNoncontrolling interests in subsidiaries | 2023: 733 | 2022: 785\nTotal liabilities and equity | 2023: 106,618 | 2022: 82,338"
+  },
+  {
+    "id": "tesla_2024.pdf_p51_t0",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 51,
+    "years_detected": [
+      "2023",
+      "2022",
+      "2021"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 51\nYears: 2023, 2022, 2021\n\nRevenues\nAutomotive sales | 2023: 78,509 | 2022: 67,210 | 2021: 44,125\nAutomotive regulatory credits | 2023: 1,790 | 2022: 1,776 | 2021: 1,465\nAutomotive leasing | 2023: 2,120 | 2022: 2,476 | 2021: 1,642\nTotal automotive revenues | 2023: 82,419 | 2022: 71,462 | 2021: 47,232\nEnergy generation and storage | 2023: 6,035 | 2022: 3,909 | 2021: 2,789\nServices and other | 2023: 8,319 | 2022: 6,091 | 2021: 3,802\nTotal revenues | 2023: 96,773 | 2022: 81,462 | 2021: 53,823\nCost of revenues\nAutomotive sales | 2023: 65,121 | 2022: 49,599 | 2021: 32,415\nAutomotive leasing | 2023: 1,268 | 2022: 1,509 | 2021: 978\nTotal automotive cost of revenues | 2023: 66,389 | 2022: 51,108 | 2021: 33,393\nEnergy generation and storage | 2023: 4,894 | 2022: 3,621 | 2021: 2,918\nServices and other | 2023: 7,830 | 2022: 5,880 | 2021: 3,906\nTotal cost of revenues | 2023: 79,113 | 2022: 60,609 | 2021: 40,217\nGross profit | 2023: 17,660 | 2022: 20,853 | 2021: 13,606\nOperating expenses\nResearch and development | 2023: 3,969 | 2022: 3,075 | 2021: 2,593\nSelling, general and administrative | 2023: 4,800 | 2022: 3,946 | 2021: 4,517\nRestructuring and other | 2023: \u2014 | 2022: 176 | 2021: (27)\nTotal operating expenses | 2023: 8,769 | 2022: 7,197 | 2021: 7,083\nIncome from operations | 2023: 8,891 | 2022: 13,656 | 2021: 6,523\nInterest income | 2023: 1,066 | 2022: 297 | 2021: 56\nInterest expense | 2023: (156) | 2022: (191) | 2021: (371)\nOther income (expense), net | 2023: 172 | 2022: (43) | 2021: 135\nIncome before income taxes | 2023: 9,973 | 2022: 13,719 | 2021: 6,343\n(Benefit from) provision for income taxes | 2023: (5,001) | 2022: 1,132 | 2021: 699\nNet income | 2023: 14,974 | 2022: 12,587 | 2021: 5,644\nNet (loss) income attributable to noncontrolling interests and redeemable noncontrolling interests\nin subsidiaries | 2023: (23) | 2022: 31 | 2021: 125\nNet income attributable to common stockholders | 2023: 14,997 | 2022: 12,556 | 2021: 5,519\nNet income per share of common stock attributable to common stockholders\nBasic | 2023: 4.73 | 2022: 4.02 | 2021: 1.87\nDiluted | 2023: 4.30 | 2022: 3.62 | 2021: 1.63\nWeighted average shares used in computing net income per share of common stock\nBasic | 2023: 3,174 | 2022: 3,130 | 2021: 2,959\nDiluted | 2023: 3,485 | 2022: 3,475 | 2021: 3,386"
+  },
+  {
+    "id": "tesla_2024.pdf_p52_t0",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 52,
+    "years_detected": [
+      "2023",
+      "2022",
+      "2021"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 52\nYears: 2023, 2022, 2021\n\nNet income | 2023: 14,974 | 2022: 12,587 | 2021: 5,644\nOther comprehensive income (loss):\nForeign currency translation adjustment | 2023: 198 | 2022: (392) | 2021: (308)\nUnrealized net gain (loss) on investments | 2023: 16 | 2022: (23) | 2021: (1)\nAdjustment for net loss realized and included in net income | 2023: 4 | 2022: \u2014 | 2021: \u2014\nComprehensive income | 2023: 15,192 | 2022: 12,172 | 2021: 5,335\nLess: Comprehensive (loss) income attributable to noncontrolling interests and\nredeemable noncontrolling interests in subsidiaries | 2023: (23) | 2022: 31 | 2021: 125\nComprehensive income attributable to common stockholders | 2023: 15,215 | 2022: 12,141 | 2021: 5,210"
+  },
+  {
+    "id": "tesla_2024.pdf_p53_t0",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 53,
+    "years_detected": [
+      "2020",
+      "2021",
+      "2022",
+      "2013",
+      "2023"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 53\nYears: 2020, 2021, 2022, 2013, 2023\n\nBalance as of December 31, 2020 | 2020: 604 | 2021: 2,879 | 2022: 3 | 2013: 27,260 | 2023: 363\nAdjustments for prior periods from adopting ASU 2020-06 | 2020: \u2014 | 2021: \u2014 | 2022: \u2014 | 2013: (474) | 2023: \u2014\nExercises of conversion feature of convertible senior notes | 2020: \u2014 | 2021: 2 | 2022: \u2014 | 2013: 6 | 2023: \u2014\nSettlements of warrants | 2020: \u2014 | 2021: 112 | 2022: \u2014 | 2013: \u2014 | 2023: \u2014\nIssuance of common stock for equity incentive awards | 2020: \u2014 | 2021: 107 | 2022: \u2014 | 2013: 707 | 2023: \u2014\nStock-based compensation | 2020: \u2014 | 2021: \u2014 | 2022: \u2014 | 2013: 2,299 | 2023: \u2014\nContributions from noncontrolling interests | 2020: 2 | 2021: \u2014 | 2022: \u2014 | 2013: \u2014 | 2023: \u2014\nDistributions to noncontrolling interests | 2020: (66) | 2021: \u2014 | 2022: \u2014 | 2013: \u2014 | 2023: \u2014\nBuy-outs of noncontrolling interests | 2020: (15) | 2021: \u2014 | 2022: \u2014 | 2013: 5 | 2023: \u2014\nNet income | 2020: 43 | 2021: \u2014 | 2022: \u2014 | 2013: \u2014 | 2023: \u2014\nOther comprehensive loss | 2020: \u2014 | 2021: \u2014 | 2022: \u2014 | 2013: \u2014 | 2023: (309)\nBalance as of December 31, 2021 | 2020: 568 | 2021: 3,100 | 2022: 3 | 2013: 29,803 | 2023: 54\nSettlements of warrants | 2020: \u2014 | 2021: 37 | 2022: \u2014 | 2013: \u2014 | 2023: \u2014\nIssuance of common stock for equity incentive awards | 2020: \u2014 | 2021: 27 | 2022: \u2014 | 2013: 541 | 2023: \u2014\nStock-based compensation | 2020: \u2014 | 2021: \u2014 | 2022: \u2014 | 2013: 1,806 | 2023: \u2014\nDistributions to noncontrolling interests | 2020: (46) | 2021: \u2014 | 2022: \u2014 | 2013: \u2014 | 2023: \u2014\nBuy-outs of noncontrolling interests | 2020: (11) | 2021: \u2014 | 2022: \u2014 | 2013: 27 | 2023: \u2014\nNet (loss) income | 2020: (102) | 2021: \u2014 | 2022: \u2014 | 2013: \u2014 | 2023: \u2014\nOther comprehensive loss | 2020: \u2014 | 2021: \u2014 | 2022: \u2014 | 2013: \u2014 | 2023: (415)\nBalance as of December 31, 2022 | 2020: 409 | 2021: 3,164 | 2022: 3 | 2013: 32,177 | 2023: (361)\nIssuance of common stock for equity incentive awards | 2020: \u2014 | 2021: 21 | 2022: \u2014 | 2013: 700 | 2023: \u2014\nStock-based compensation | 2020: \u2014 | 2021: \u2014 | 2022: \u2014 | 2013: 2,013 | 2023: \u2014\nDistributions to noncontrolling interests | 2020: (32) | 2021: \u2014 | 2022: \u2014 | 2013: \u2014 | 2023: \u2014\nBuy-outs of noncontrolling interests | 2020: (39) | 2021: \u2014 | 2022: \u2014 | 2013: 2 | 2023: \u2014\nNet (loss) income | 2020: (96) | 2021: \u2014 | 2022: \u2014 | 2013: \u2014 | 2023: \u2014\nOther comprehensive income | 2020: \u2014 | 2021: \u2014 | 2022: \u2014 | 2013: \u2014 | 2023: 218\nBalance as of December 31, 2023 | 2020: 242 | 2021: 3,185 | 2022: 3 | 2013: 34,892 | 2023: (143)"
+  },
+  {
+    "id": "tesla_2024.pdf_p54_t0",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 54,
+    "years_detected": [
+      "2023",
+      "2022",
+      "2021"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 54\nYears: 2023, 2022, 2021\n\nCash Flows from Operating Activities\nNet income | 2023: 14,974 | 2022: 12,587 | 2021: 5,644\nAdjustments to reconcile net income to net cash provided by operating activities:\nDepreciation, amortization and impairment | 2023: 4,667 | 2022: 3,747 | 2021: 2,911\nStock-based compensation | 2023: 1,812 | 2022: 1,560 | 2021: 2,121\nInventory and purchase commitments write-downs | 2023: 463 | 2022: 177 | 2021: 140\nForeign currency transaction net unrealized (gain) loss | 2023: (144) | 2022: 81 | 2021: (55)\nDeferred income taxes | 2023: (6,349) | 2022: (196) | 2021: (149)\nNon-cash interest and other operating activities | 2023: 81 | 2022: 340 | 2021: 245\nDigital assets loss (gain), net | 2023: \u2014 | 2022: 140 | 2021: (27)\nChanges in operating assets and liabilities:\nAccounts receivable | 2023: (586) | 2022: (1,124) | 2021: (130)\nInventory | 2023: (1,195) | 2022: (6,465) | 2021: (1,709)\nOperating lease vehicles | 2023: (1,952) | 2022: (1,570) | 2021: (2,114)\nPrepaid expenses and other assets | 2023: (2,652) | 2022: (3,713) | 2021: (1,540)\nAccounts payable, accrued and other liabilities | 2023: 2,605 | 2022: 8,029 | 2021: 5,367\nDeferred revenue | 2023: 1,532 | 2022: 1,131 | 2021: 793\nNet cash provided by operating activities | 2023: 13,256 | 2022: 14,724 | 2021: 11,497\nCash Flows from Investing Activities\nPurchases of property and equipment excluding finance leases, net of sales | 2023: (8,898) | 2022: (7,158) | 2021: (6,482)\nPurchases of solar energy systems, net of sales | 2023: (1) | 2022: (5) | 2021: (32)\nPurchases of digital assets | 2023: \u2014 | 2022: \u2014 | 2021: (1,500)\nProceeds from sales of digital assets | 2023: \u2014 | 2022: 936 | 2021: 272\nPurchase of intangible assets | 2023: \u2014 | 2022: (9) | 2021: \u2014\nPurchases of investments | 2023: (19,112) | 2022: (5,835) | 2021: (132)\nProceeds from maturities of investments | 2023: 12,353 | 2022: 22 | 2021: \u2014\nProceeds from sales of investments | 2023: 138 | 2022: \u2014 | 2021: \u2014\nReceipt of government grants | 2023: \u2014 | 2022: 76 | 2021: 6\nBusiness combinations, net of cash acquired | 2023: (64) | 2022: \u2014 | 2021: \u2014\nNet cash used in investing activities | 2023: (15,584) | 2022: (11,973) | 2021: (7,868)\nCash Flows from Financing Activities\nProceeds from issuances of debt | 2023: 3,931 | 2022: \u2014 | 2021: 8,883\nRepayments of debt | 2023: (1,351) | 2022: (3,364) | 2021: (14,167)\nCollateralized lease repayments | 2023: \u2014 | 2022: \u2014 | 2021: (9)\nProceeds from exercises of stock options and other stock issuances | 2023: 700 | 2022: 541 | 2021: 707\nPrincipal payments on finance leases | 2023: (464) | 2022: (502) | 2021: (439)\nDebt issuance costs | 2023: (29) | 2022: \u2014 | 2021: (9)\nProceeds from investments by noncontrolling interests in subsidiaries | 2023: \u2014 | 2022: \u2014 | 2021: 2\nDistributions paid to noncontrolling interests in subsidiaries | 2023: (144) | 2022: (157) | 2021: (161)\nPayments for buy-outs of noncontrolling interests in subsidiaries | 2023: (54) | 2022: (45) | 2021: (10)\nNet cash provided by (used in) financing activities | 2023: 2,589 | 2022: (3,527) | 2021: (5,203)\nEffect of exchange rate changes on cash and cash equivalents and restricted cash | 2023: 4 | 2022: (444) | 2021: (183)\nNet increase (decrease) in cash and cash equivalents and restricted cash | 2023: 265 | 2022: (1,220) | 2021: (1,757)\nCash and cash equivalents and restricted cash, beginning of period | 2023: 16,924 | 2022: 18,144 | 2021: 19,901\nCash and cash equivalents and restricted cash, end of period | 2023: 17,189 | 2022: 16,924 | 2021: 18,144\nSupplemental Non-Cash Investing and Financing Activities\nAcquisitions of property and equipment included in liabilities | 2023: 2,272 | 2022: 2,148 | 2021: 2,251\nSupplemental Disclosures\nCash paid during the period for interest, net of amounts capitalized | 2023: 126 | 2022: 152 | 2021: 266\nCash paid during the period for income taxes, net of refunds | 2023: 1,119 | 2022: 1,203 | 2021: 561"
+  },
+  {
+    "id": "tesla_2024.pdf_p57_t0",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 57,
+    "years_detected": [
+      "2023",
+      "2022",
+      "2021"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 57\nYears: 2023, 2022, 2021\n\nAutomotive sales | 2023: 78,509 | 2022: 67,210 | 2021: 44,125\nAutomotive regulatory credits | 2023: 1,790 | 2022: 1,776 | 2021: 1,465\nEnergy generation and storage sales | 2023: 5,515 | 2022: 3,376 | 2021: 2,279\nServices and other | 2023: 8,319 | 2022: 6,091 | 2021: 3,802\nTotal revenues from sales and services | 2023: 94,133 | 2022: 78,453 | 2021: 51,671\nAutomotive leasing | 2023: 2,120 | 2022: 2,476 | 2021: 1,642\nEnergy generation and storage leasing | 2023: 520 | 2022: 533 | 2021: 510\nTotal revenues | 2023: 96,773 | 2022: 81,462 | 2021: 53,823"
+  },
+  {
+    "id": "tesla_2024.pdf_p58_t0",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 58,
+    "years_detected": [
+      "2023",
+      "2022",
+      "2021"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 58\nYears: 2023, 2022, 2021\n\nDeferred revenue\u2014 beginning of period | $ | 2,913 | $ | 2,382\nAdditions | 1,201 | 1,178\nNet changes in liability for pre-existing contracts | 17 | (67)\nRevenue recognized | (595) | (580)\nDeferred revenue\u2014 end of period | $ | 3,536 | $ | 2,913"
+  },
+  {
+    "id": "tesla_2024.pdf_p63_t0",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 63,
+    "years_detected": [
+      "2023",
+      "2022",
+      "2021"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 63\nYears: 2023, 2022, 2021\n\nNet income attributable to common stockholders | 2023: 14,997 | 2022: 12,556 | 2021: 5,519\nLess: Buy-out of noncontrolling interest | 2023: (2) | 2022: (27) | 2021: (5)\nNet income used in computing basic net income per share of common stock | 2023: 14,999 | 2022: 12,583 | 2021: 5,524\nLess: Dilutive convertible debt | 2023: \u2014 | 2022: (1) | 2021: (9)\nNet income used in computing diluted net income per share of common stock | 2023: 14,999 | 2022: 12,584 | 2021: 5,533"
+  },
+  {
+    "id": "tesla_2024.pdf_p64_t0",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 64,
+    "years_detected": [
+      "2023",
+      "2022",
+      "2021"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 64\nYears: 2023, 2022, 2021\n\nWeighted average shares used in computing net income per share of common stock,\nbasic | 2023: 3,174 | 2022: 3,130 | 2021: 2,959\nAdd:\nStock-based awards | 2023: 298 | 2022: 310 | 2021: 292\nConvertible senior notes | 2023: 2 | 2022: 3 | 2021: 29\nWarrants | 2023: 11 | 2022: 32 | 2021: 106\nWeighted average shares used in computing net income per share of common stock,\ndiluted | 2023: 3,485 | 2022: 3,475 | 2021: 3,386"
+  },
+  {
+    "id": "tesla_2024.pdf_p64_t1",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 64,
+    "years_detected": [
+      "2023",
+      "2022",
+      "2021"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 64\nYears: 2023, 2022, 2021\n\nStock-based awards | 2023: 12 | 2022: 4 | 2021: 1"
+  },
+  {
+    "id": "tesla_2024.pdf_p65_t0",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 65,
+    "years_detected": [
+      "2023",
+      "2022",
+      "2021"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 65\nYears: 2023, 2022, 2021\n\nCash and cash equivalents | 2023: 16,398 | 2022: 16,253 | 2021: 17,576\nRestricted cash included in prepaid expenses and other current assets | 2023: 543 | 2022: 294 | 2021: 345\nRestricted cash included in other non-current assets | 2023: 248 | 2022: 377 | 2021: 223\nTotal as presented in the consolidated statements of cash flows | 2023: 17,189 | 2022: 16,924 | 2021: 18,144"
+  },
+  {
+    "id": "tesla_2024.pdf_p67_t0",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 67,
+    "years_detected": [],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 67\nYears: N/A\n\nSolar energy systems in service | 30 to 35 years\nInitial direct costs related to customer solar energy system lease acquisition costs | Lease term (up to 25 years)"
+  },
+  {
+    "id": "tesla_2024.pdf_p67_t1",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 67,
+    "years_detected": [],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 67\nYears: N/A\n\nMachinery, equipment, vehicles and office furniture | 3 to 15 years\nTooling | 4 to 7 years\nBuilding and building improvements | 15 to 30 years\nComputer equipment and software | 3 to 10 years"
+  },
+  {
+    "id": "tesla_2024.pdf_p69_t0",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 69,
+    "years_detected": [
+      "2023",
+      "2022",
+      "2021"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 69\nYears: 2023, 2022, 2021\n\nAccrued warranty\u2014beginning of period | 2023: 3,505 | 2022: 2,101 | 2021: 1,468\nWarranty costs incurred | 2023: (1,225) | 2022: (803) | 2021: (525)\nNet changes in liability for pre-existing warranties, including expirations and foreign\nexchange impact | 2023: 539 | 2022: 522 | 2021: 102\nProvision for warranty | 2023: 2,333 | 2022: 1,685 | 2021: 1,056\nAccrued warranty\u2014end of period | 2023: 5,152 | 2022: 3,505 | 2021: 2,101"
+  },
+  {
+    "id": "tesla_2024.pdf_p73_t0",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 73,
+    "years_detected": [
+      "2023",
+      "2022"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 73\nYears: 2023, 2022\n\nMoney market funds | 2023: 109 | 2022: 109\nU.S. government securities | 2023: 5,136 | 2022: \u2014\nCorporate debt securities | 2023: 480 | 2022: \u2014\nCertificates of deposit and time\ndeposits | 2023: 6,996 | 2022: \u2014\nCommercial paper | 2023: 470 | 2022: \u2014\nTotal | 2023: 13,191 | 2022: 109"
+  },
+  {
+    "id": "tesla_2024.pdf_p73_t1",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 73,
+    "years_detected": [
+      "2023",
+      "2022"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 73\nYears: 2023, 2022\n\nCash | 2023: 15,903 | 2022: \u2014\nMoney market funds | 2023: 109 | 2022: \u2014\nU.S. government securities | 2023: 5,136 | 2022: 1\nCorporate debt securities | 2023: 485 | 2022: 1\nCertificates of deposit and time deposits | 2023: 6,995 | 2022: 1\nCommercial paper | 2023: 470 | 2022: \u2014\nTotal cash, cash equivalents and short-term\ninvestments | 2023: 29,098 | 2022: 3"
+  },
+  {
+    "id": "tesla_2024.pdf_p73_t2",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 73,
+    "years_detected": [
+      "2023",
+      "2022"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 73\nYears: 2023, 2022\n\nCash | 2023: 13,965 | 2022: \u2014\nMoney market funds | 2023: 2,188 | 2022: \u2014\nU.S. government securities | 2023: 897 | 2022: \u2014\nCorporate debt securities | 2023: 907 | 2022: \u2014\nCertificates of deposit and time deposits | 2023: 4,252 | 2022: 1\nTotal cash, cash equivalents and short-term\ninvestments | 2023: 22,209 | 2022: 1"
+  },
+  {
+    "id": "tesla_2024.pdf_p74_t0",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 74,
+    "years_detected": [
+      "2023",
+      "2024",
+      "2022",
+      "2016",
+      "2021"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 74\nYears: 2023, 2024, 2022, 2016, 2021\n\nDue in 1 year or less | $ | 12,374\nDue in 1 year through 5 years | 297\nDue in 5 years through 10 years | 25\nTotal | $ | 12,696"
+  },
+  {
+    "id": "tesla_2024.pdf_p74_t1",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 74,
+    "years_detected": [
+      "2023",
+      "2024",
+      "2022",
+      "2016",
+      "2021"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 74\nYears: 2023, 2024, 2022, 2016, 2021\n\n2024 Notes | $ | 37 | $ | 443 | $ | 37 | $ | 223\nDigital assets, net | $ | 184 | $ | 487 | $ | 184 | $ | 191"
+  },
+  {
+    "id": "tesla_2024.pdf_p74_t2",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 74,
+    "years_detected": [
+      "2023",
+      "2024",
+      "2022",
+      "2016",
+      "2021"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 74\nYears: 2023, 2024, 2022, 2016, 2021\n\nRaw materials | $ | 5,390 | $ | 6,137\nWork in process | 2,016 | 2,385\nFinished goods (1) | 5,049 | 3,475\nService parts | 1,171 | 842\nTotal | $ | 13,626 | $ | 12,839"
+  },
+  {
+    "id": "tesla_2024.pdf_p75_t0",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 75,
+    "years_detected": [
+      "2023",
+      "2022",
+      "2021",
+      "2072"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 75\nYears: 2023, 2022, 2021, 2072\n\nSolar energy systems in service | $ | 6,755 | $ | 6,785\nInitial direct costs related to customer solar energy system lease acquisition costs | 104 | 104\n6,859 | 6,889\nLess: accumulated depreciation and amortization (1) | (1,643) | (1,418)\n5,216 | 5,471\nSolar energy systems under construction | 1 | 2\nSolar energy systems pending interconnection | 12 | 16\nSolar energy systems, net (2) | $ | 5,229 | $ | 5,489"
+  },
+  {
+    "id": "tesla_2024.pdf_p75_t1",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 75,
+    "years_detected": [
+      "2023",
+      "2022",
+      "2021",
+      "2072"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 75\nYears: 2023, 2022, 2021, 2072\n\nMachinery, equipment, vehicles and office furniture | $ | 16,372 | $ | 13,558\nTooling | 3,147 | 2,579\nLeasehold improvements | 3,168 | 2,366\nLand and buildings | 9,505 | 7,751\nComputer equipment, hardware and software | 3,799 | 2,072\nConstruction in progress | 5,791 | 4,263\n41,782 | 32,589\nLess: Accumulated depreciation | (12,057) | (9,041)\nTotal | $ | 29,725 | $ | 23,548"
+  },
+  {
+    "id": "tesla_2024.pdf_p76_t0",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 76,
+    "years_detected": [
+      "2023",
+      "2022",
+      "2024",
+      "2028",
+      "2025",
+      "2031"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 76\nYears: 2023, 2022, 2024, 2028, 2025, 2031\n\nAccrued purchases (1) | $ | 2,721 | $ | 2,747\nAccrued warranty reserve, current portion | 1,546 | 1,025\nPayroll and related costs | 1,325 | 1,026\nTaxes payable (2) | 1,204 | 1,235\nCustomer deposits | 876 | 1,063\nOperating lease liabilities, current portion | 672 | 485\nSales return reserve, current portion | 219 | 270\nOther current liabilities | 517 | 354\nTotal | $ | 9,080 | $ | 8,205"
+  },
+  {
+    "id": "tesla_2024.pdf_p76_t1",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 76,
+    "years_detected": [
+      "2023",
+      "2022",
+      "2024",
+      "2028",
+      "2025",
+      "2031"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 76\nYears: 2023, 2022, 2024, 2028, 2025, 2031\n\nOperating lease liabilities | $ | 3,671 | $ | 2,164\nAccrued warranty reserve | 3,606 | 2,480\nOther non-current liabilities | 876 | 686\nTotal other long-term liabilities | $ | 8,153 | $ | 5,330"
+  },
+  {
+    "id": "tesla_2024.pdf_p76_t2",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 76,
+    "years_detected": [
+      "2023",
+      "2022",
+      "2024",
+      "2028",
+      "2025",
+      "2031"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 76\nYears: 2023, 2022, 2024, 2028, 2025, 2031\n\nRecourse debt:\n2024 Notes | 2023: 37 | 2022: \u2014 | 2024: 37 | 2028: \u2014 | 2025: 2.00 | 2031: May 2024\nRCF Credit Agreement | 2023: \u2014 | 2022: \u2014 | 2024: \u2014 | 2028: 5,000 | 2025: Not applicable | 2031: January 2028\nSolar Bonds | 2023: \u2014 | 2022: 7 | 2024: 7 | 2028: \u2014 | 2025: 4.70-5.75% | 2031: March 2025 - January 2031\nOther | 2023: \u2014 | 2022: \u2014 | 2024: \u2014 | 2028: 28 | 2025: Not applicable | 2031: December 2026\nTotal recourse debt | 37 | 7 | 44 | 5,028\nNon-recourse debt:\nAutomotive Asset-backed Notes | 2023: 1,906 | 2022: 2,337 | 2024: 4,259 | 2028: \u2014 | 2025: 0.60-6.57% | 2031: July 2024-May 2031\nSolar Asset-backed Notes | 2023: 4 | 2022: 8 | 2024: 13 | 2028: \u2014 | 2025: 4.80 | 2031: December 2026\nCash Equity Debt | 2023: 28 | 2022: 330 | 2024: 367 | 2028: \u2014 | 2025: 5.25-5.81% | 2031: July 2033-January 2035\nTotal non-recourse debt | 1,938 | 2,675 | 4,639 | \u2014\nTotal debt | 1,975 | 2,682 | $ | 4,683 | $ | 5,028\nFinance leases | 398 | 175\nTotal debt and finance leases | $ | 2,373 | $ | 2,857"
+  },
+  {
+    "id": "tesla_2024.pdf_p77_t0",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 77,
+    "years_detected": [
+      "2022",
+      "2024",
+      "2023",
+      "2025",
+      "2031",
+      "2026"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 77\nYears: 2022, 2024, 2023, 2025, 2031, 2026\n\nRecourse debt:\n2024 Notes | 2022: \u2014 | 2024: 37 | 2023: 37 | 2025: \u2014 | 2031: 2.00 | 2026: May 2024\nCredit Agreement | 2022: \u2014 | 2024: \u2014 | 2023: \u2014 | 2025: 2,266 | 2031: Not applicable | 2026: July 2023\nSolar Bonds | 2022: \u2014 | 2024: 7 | 2023: 7 | 2025: \u2014 | 2031: 4.70-5.75% | 2026: March 2025 - January 2031\nTotal recourse debt | \u2014 | 44 | 44 | 2,266\nNon-recourse debt:\nAutomotive Asset-backed Notes | 2022: 984 | 2024: 613 | 2023: 1,603 | 2025: \u2014 | 2031: 0.36-4.64% | 2026: December 2023-September 2025\nSolar Asset-backed Notes | 2022: 4 | 2024: 13 | 2023: 17 | 2025: \u2014 | 2031: 4.80 | 2026: December 2026\nCash Equity Debt | 2022: 28 | 2024: 359 | 2023: 397 | 2025: \u2014 | 2031: 5.25-5.81% | 2026: July 2033-January 2035\nAutomotive Lease-backed Credit Facilities | 2022: \u2014 | 2024: \u2014 | 2023: \u2014 | 2025: 151 | 2031: Not applicable | 2026: September 2024\nTotal non-recourse debt | 1,016 | 985 | 2,017 | 151\nTotal debt | 1,016 | 1,029 | $ | 2,061 | $ | 2,417\nFinance leases | 486 | 568\nTotal debt and finance leases | $ | 1,502 | $ | 1,597"
+  },
+  {
+    "id": "tesla_2024.pdf_p78_t0",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 78,
+    "years_detected": [
+      "2023",
+      "2016",
+      "2022",
+      "2024",
+      "2025",
+      "2026"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 78\nYears: 2023, 2016, 2022, 2024, 2025, 2026\n\n2024 | $ | 37 | $ | 1,941 | $ | 1,978\n2025 | 4 | 1,663 | 1,667\n2026 | \u2014 | 494 | 494\n2027 | \u2014 | 276 | 276\n2028 | \u2014 | 44 | 44\nThereafter | 3 | 221 | 224\nTotal | $ | 44 | $ | 4,639 | $ | 4,683"
+  },
+  {
+    "id": "tesla_2024.pdf_p79_t0",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 79,
+    "years_detected": [
+      "2023",
+      "2022"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 79\nYears: 2023, 2022\n\nOperating leases:\nOperating lease right-of-use assets | 2023: 4,180 | 2022: 2,563\nAccrued liabilities and other | 2023: 672 | 2022: 485\nOther long-term liabilities | 2023: 3,671 | 2022: 2,164\nTotal operating lease liabilities | 2023: 4,343 | 2022: 2,649\nFinance leases:\nSolar energy systems, net | 2023: 23 | 2022: 25\nProperty, plant and equipment, net | 2023: 601 | 2022: 1,094\nTotal finance lease assets | 2023: 624 | 2022: 1,119\nCurrent portion of long-term debt and finance leases | 2023: 398 | 2022: 486\nLong-term debt and finance leases, net of current portion | 2023: 175 | 2022: 568\nTotal finance lease liabilities | 2023: 573 | 2022: 1,054"
+  },
+  {
+    "id": "tesla_2024.pdf_p80_t0",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 80,
+    "years_detected": [
+      "2023",
+      "2022",
+      "2021"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 80\nYears: 2023, 2022, 2021\n\nOperating lease expense:\nOperating lease expense (1) | 2023: 1,153 | 2022: 798 | 2021: 627\nFinance lease expense:\nAmortization of leased assets | 2023: 506 | 2022: 493 | 2021: 415\nInterest on lease liabilities | 2023: 45 | 2022: 72 | 2021: 89\nTotal finance lease expense | 2023: 551 | 2022: 565 | 2021: 504\nTotal lease expense | 2023: 1,704 | 2022: 1,363 | 2021: 1,131"
+  },
+  {
+    "id": "tesla_2024.pdf_p80_t1",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 80,
+    "years_detected": [
+      "2023",
+      "2022",
+      "2021"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 80\nYears: 2023, 2022, 2021\n\nWeighted-average remaining lease term:\nOperating leases | 7.4 years | 6.4 years\nFinance leases | 2.3 years | 3.1 years\nWeighted-average discount rate:\nOperating leases | 5.6 | % | 5.3 | %\nFinance leases | 5.5 | % | 5.7 | %"
+  },
+  {
+    "id": "tesla_2024.pdf_p80_t2",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 80,
+    "years_detected": [
+      "2023",
+      "2022",
+      "2021"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 80\nYears: 2023, 2022, 2021\n\nCash paid for amounts included in the measurement of lease liabilities:\nOperating cash outflows from operating leases | 2023: 1,084 | 2022: 754 | 2021: 616\nOperating cash outflows from finance leases (interest payments) | 2023: 47 | 2022: 75 | 2021: 89\nLeased assets obtained in exchange for finance lease liabilities | 2023: 10 | 2022: 58 | 2021: 486\nLeased assets obtained in exchange for operating lease liabilities | 2023: 2,170 | 2022: 1,059 | 2021: 818"
+  },
+  {
+    "id": "tesla_2024.pdf_p81_t0",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 81,
+    "years_detected": [
+      "2023",
+      "2024",
+      "2025",
+      "2026",
+      "2027",
+      "2028"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 81\nYears: 2023, 2024, 2025, 2026, 2027, 2028\n\n2024 | $ | 892 | $ | 418\n2025 | 831 | 81\n2026 | 706 | 57\n2027 | 603 | 38\n2028 | 508 | 2\nThereafter | 1,820 | 4\nTotal minimum lease payments | 5,360 | 600\nLess: Interest | 1,017 | 27\nPresent value of lease obligations | 4,343 | 573\nLess: Current portion | 672 | 398\nLong-term portion of lease obligations | $ | 3,671 | $ | 175"
+  },
+  {
+    "id": "tesla_2024.pdf_p81_t1",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 81,
+    "years_detected": [
+      "2023",
+      "2024",
+      "2025",
+      "2026",
+      "2027",
+      "2028"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 81\nYears: 2023, 2024, 2025, 2026, 2027, 2028\n\n2024 | $ | 1,405 | $ | 227\n2025 | 960 | 214\n2026 | 461 | 210\n2027 | 227 | 102\n2028 | 197 | 25\nThereafter | 1,492 | 2\nGross lease receivables | $ | 4,742 | $ | 780"
+  },
+  {
+    "id": "tesla_2024.pdf_p82_t0",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 82,
+    "years_detected": [
+      "2023",
+      "2022",
+      "2024",
+      "2025",
+      "2026",
+      "2027"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 82\nYears: 2023, 2022, 2024, 2025, 2026, 2027\n\nGross lease receivables | $ | 780 | $ | 837\nUnearned interest income | (78) | (95)\nAllowance for expected credit losses | (6) | (4)\nNet investment in sales-type leases | $ | 696 | $ | 738\nReported as:\nPrepaid expenses and other current assets | $ | 189 | $ | 164\nOther non-current assets | 507 | 574\nNet investment in sales-type leases | $ | 696 | $ | 738"
+  },
+  {
+    "id": "tesla_2024.pdf_p82_t1",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 82,
+    "years_detected": [
+      "2023",
+      "2022",
+      "2024",
+      "2025",
+      "2026",
+      "2027"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 82\nYears: 2023, 2022, 2024, 2025, 2026, 2027\n\n2024 | $ | 18\n2025 | 27\n2026 | 28\n2027 | 29\n2028 | 29\nThereafter | 337\nTotal | $ | 468"
+  },
+  {
+    "id": "tesla_2024.pdf_p83_t0",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 83,
+    "years_detected": [
+      "2023",
+      "2022",
+      "2021",
+      "2012"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 83\nYears: 2023, 2022, 2021, 2012\n\nBeginning of period | 2023: 343,564 | 2022: 30.65 | 2021: 21,333 | 2012: 162.32\nGranted | 2023: 9,521 | 2022: 226.50 | 2021: 11,743 | 2012: 228.33\nExercised or released | 2023: (7,626) | 2022: 43.07 | 2021: (11,085) | 2012: 116.47\nCancelled | 2023: (1,438) | 2022: 194.23 | 2021: (2,903) | 2012: 192.22\nEnd of period | 2023: 344,021 | 2022: 35.11 | 2021: 4.31 | 2012: 73.57\nVested and expected to vest, December 31, 2023 | 2023: 340,884 | 2022: 33.38 | 2021: 4.27 | 2012: 73.45\nExercisable and vested, December 31, 2023 | 2023: 329,124 | 2022: 27.07 | 2021: 4.11 | 2012: 72.90"
+  },
+  {
+    "id": "tesla_2024.pdf_p83_t1",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 83,
+    "years_detected": [
+      "2023",
+      "2022",
+      "2021",
+      "2012"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 83\nYears: 2023, 2022, 2021, 2012\n\nRisk-free interest rate | 3.90 | % | 3.11 | % | 0.66 | %\nExpected term (in years) | 4.5 | 4.1 | 4.3\nExpected volatility | 63 | % | 63 | % | 59 | %\nDividend yield | 0.0 | % | 0.0 | % | 0.0 | %\nGrant date fair value per share | $ | 121.62 | $ | 114.51 | $ | 128.02"
+  },
+  {
+    "id": "tesla_2024.pdf_p84_t0",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 84,
+    "years_detected": [
+      "2018",
+      "2020",
+      "2022",
+      "2023",
+      "2021"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 84\nYears: 2018, 2020, 2022, 2023, 2021\n\n$ | 20.0 | Achieved | $ | 1.5 | Achieved\n$ | 35.0 | Achieved | $ | 3.0 | Achieved\n$ | 55.0 | Achieved | $ | 4.5 | Achieved\n$ | 75.0 | Achieved | $ | 6.0 | Achieved\n$ | 100.0 | - | $ | 8.0 | Achieved\n$ | 125.0 | - | $ | 10.0 | Achieved\n$ | 150.0 | - | $ | 12.0 | Achieved\n$ | 175.0 | - | $ | 14.0 | Achieved"
+  },
+  {
+    "id": "tesla_2024.pdf_p85_t0",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 85,
+    "years_detected": [
+      "2023",
+      "2022",
+      "2021"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 85\nYears: 2023, 2022, 2021\n\nCost of revenues | 2023: 741 | 2022: 594 | 2021: 421\nResearch and development | 2023: 689 | 2022: 536 | 2021: 448\nSelling, general and administrative | 2023: 382 | 2022: 430 | 2021: 1,252\nTotal | 2023: 1,812 | 2022: 1,560 | 2021: 2,121"
+  },
+  {
+    "id": "tesla_2024.pdf_p85_t1",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 85,
+    "years_detected": [
+      "2023",
+      "2022",
+      "2021"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 85\nYears: 2023, 2022, 2021\n\nDomestic | 2023: 3,196 | 2022: 5,524 | 2021: (130)\nNoncontrolling interest and redeemable noncontrolling interest | 2023: (23) | 2022: 31 | 2021: 125\nForeign | 2023: 6,800 | 2022: 8,164 | 2021: 6,348\nIncome before income taxes | 2023: 9,973 | 2022: 13,719 | 2021: 6,343"
+  },
+  {
+    "id": "tesla_2024.pdf_p86_t0",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 86,
+    "years_detected": [
+      "2023",
+      "2022",
+      "2021",
+      "2094"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 86\nYears: 2023, 2022, 2021, 2094\n\nCurrent:\nFederal | $ | 48 | $ | \u2014 | $ | \u2014\nState | 57 | 62 | 9\nForeign | 1,243 | 1,266 | 839\nTotal current | 1,348 | 1,328 | 848\nDeferred:\nFederal | (5,246) | 26 | \u2014\nState | (653) | 1 | \u2014\nForeign | (450) | (223) | (149)\nTotal deferred | (6,349) | (196) | (149)\nTotal (Benefit from) provision for income taxes | $ | (5,001) | $ | 1,132 | $ | 699"
+  },
+  {
+    "id": "tesla_2024.pdf_p86_t1",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 86,
+    "years_detected": [
+      "2023",
+      "2022",
+      "2021",
+      "2094"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 86\nYears: 2023, 2022, 2021, 2094\n\nTax at statutory federal rate | $ | 2,094 | $ | 2,881 | $ | 1,332\nState tax, net of federal benefit | (372) | 51 | 6\nNondeductible executive compensation | 23 | 14 | 201\nExcess tax benefits related to stock-based compensation | (288) | (745) | (7,123)\nNontaxable manufacturing credit | (101) | \u2014 | \u2014\nForeign income rate differential | (816) | (923) | (668)\nU.S. tax credits | (593) | (276) | (328)\nGILTI inclusion | 670 | 1,279 | 1,008\nUnrecognized tax benefits | 183 | 252 | 28\nChange in valuation allowance | (5,962) | (1,532) | 6,165\nOther | 161 | 131 | 78\n(Benefit from) provision for income taxes | $ | (5,001) | $ | 1,132 | $ | 699"
+  },
+  {
+    "id": "tesla_2024.pdf_p87_t0",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 87,
+    "years_detected": [
+      "2023",
+      "2022",
+      "2021",
+      "2024",
+      "2036"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 87\nYears: 2023, 2022, 2021, 2024, 2036\n\nDeferred tax assets:\nNet operating loss carry-forwards | $ | 2,826 | $ | 4,486\nResearch and development credits | 1,358 | 1,184\nOther tax credits and attributes | 827 | 217\nDeferred revenue | 1,035 | 751\nInventory and warranty reserves | 1,258 | 819\nStock-based compensation | 230 | 185\nOperating lease right-of-use liabilities | 930 | 554\nCapitalized research and development costs | 1,344 | 693\nDeferred GILTI tax assets | 760 | 466\nAccruals and others | 206 | 178\nTotal deferred tax assets | 10,774 | 9,533\nValuation allowance | (892) | (7,349)\nDeferred tax assets, net of valuation allowance | 9,882 | 2,184\nDeferred tax liabilities:\nDepreciation and amortization | (2,122) | (1,178)\nInvestment in certain financing funds | (133) | (238)\nOperating lease right-of-use assets | (859) | (506)\nOther | (116) | (15)\nTotal deferred tax liabilities | (3,230) | (1,937)\nDeferred tax assets (liabilities), net of valuation allowance | $ | 6,652 | $ | 247"
+  },
+  {
+    "id": "tesla_2024.pdf_p88_t0",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 88,
+    "years_detected": [
+      "2019",
+      "2023",
+      "2024",
+      "2020",
+      "2021",
+      "2022"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 88\nYears: 2019, 2023, 2024, 2020, 2021, 2022\n\nDecember 31, 2020 | $ | 380\nIncreases in balances related to prior year tax positions | 117\nDecreases in balances related to prior year tax positions | (90)\nIncreases in balances related to current year tax positions | 124\nDecember 31, 2021 | 531\nIncreases in balances related to prior year tax positions | 136\nDecreases in balances related to prior year tax positions | (12)\nIncreases in balances related to current year tax positions | 222\nDecreases in balances related to expiration of the statute of limitations | (7)\nDecember 31, 2022 | 870\nIncreases in balances related to prior year tax positions | 59\nDecreases related to settlement with tax authorities | (6)\nIncreases in balances related to current year tax positions | 255\nDecreases in balances related to expiration of the statute of limitations | (4)\nDecember 31, 2023 | $ | 1,174"
+  },
+  {
+    "id": "tesla_2024.pdf_p93_t0",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 93,
+    "years_detected": [
+      "2023",
+      "2022",
+      "2041",
+      "2012",
+      "2021"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 93\nYears: 2023, 2022, 2041, 2012, 2021\n\nAssets\nCurrent assets\nCash and cash equivalents | $ | 66 | $ | 68\nAccounts receivable, net | 13 | 22\nPrepaid expenses and other current assets | 361 | 274\nTotal current assets | 440 | 364\nSolar energy systems, net | 3,278 | 4,060\nOther non-current assets | 369 | 404\nTotal assets | $ | 4,087 | $ | 4,828\nLiabilities\nCurrent liabilities\nAccrued liabilities and other | $ | 67 | $ | 69\nDeferred revenue | 6 | 10\nCurrent portion of debt and finance leases | 1,564 | 1,013\nTotal current liabilities | 1,637 | 1,092\nDeferred revenue, net of current portion | 99 | 149\nDebt and finance leases, net of current portion | 2,041 | 971\nOther long-term liabilities | \u2014 | 3\nTotal liabilities | $ | 3,777 | $ | 2,215"
+  },
+  {
+    "id": "tesla_2024.pdf_p94_t0",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 94,
+    "years_detected": [
+      "2023",
+      "2022",
+      "2021"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 94\nYears: 2023, 2022, 2021\n\nAutomotive segment\nRevenues | 2023: 90,738 | 2022: 77,553 | 2021: 51,034\nGross profit | 2023: 16,519 | 2022: 20,565 | 2021: 13,735\nEnergy generation and storage segment\nRevenues | 2023: 6,035 | 2022: 3,909 | 2021: 2,789\nGross profit | 2023: 1,141 | 2022: 288 | 2021: (129)"
+  },
+  {
+    "id": "tesla_2024.pdf_p94_t1",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 94,
+    "years_detected": [
+      "2023",
+      "2022",
+      "2021"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 94\nYears: 2023, 2022, 2021\n\nUnited States | 2023: 45,235 | 2022: 40,553 | 2021: 23,973\nChina | 2023: 21,745 | 2022: 18,145 | 2021: 13,844\nOther international | 2023: 29,793 | 2022: 22,764 | 2021: 16,006\nTotal | 2023: 96,773 | 2022: 81,462 | 2021: 53,823"
+  },
+  {
+    "id": "tesla_2024.pdf_p94_t2",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 94,
+    "years_detected": [
+      "2023",
+      "2022",
+      "2021"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 94\nYears: 2023, 2022, 2021\n\nUnited States | $ | 26,629 | $ | 21,667\nGermany | 4,258 | 3,547\nChina | 2,820 | 2,978\nOther international | 1,247 | 845\nTotal | $ | 34,954 | $ | 29,037"
+  },
+  {
+    "id": "tesla_2024.pdf_p94_t3",
+    "type": "table",
+    "filing_id": "12",
+    "company": "Tesla",
+    "year": 2024,
+    "source": "tesla_2024.pdf",
+    "page": 94,
+    "years_detected": [
+      "2023",
+      "2022",
+      "2021"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2024\nSource: tesla_2024.pdf\nPage: 94\nYears: 2023, 2022, 2021\n\nAutomotive | $ | 11,139 | $ | 10,996\nEnergy generation and storage | 2,487 | 1,843\nTotal | $ | 13,626 | $ | 12,839"
+  },
+  {
+    "id": "tesla_2023.pdf_p1_t0",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 1,
+    "years_detected": [
+      "2022",
+      "2023"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 1\nYears: 2022, 2023\n\nTitle of each class | 2022: Trading Symbol(s) | 2023: Name of each exchange on which registered\nCommon stock | 2022: TSLA | 2023: The Nasdaq Global Select Market"
+  },
+  {
+    "id": "tesla_2023.pdf_p29_t0",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 29,
+    "years_detected": [
+      "2021",
+      "2022"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 29\nYears: 2021, 2022\n\nPrimary Manufacturing Facilities | 2021: Location | 2022: Owned or Leased\nGigafactory Texas | 2021: Austin, Texas | 2022: Owned\nFremont Factory | 2021: Fremont, California | 2022: Owned\nGigafactory Nevada | 2021: Sparks, Nevada | 2022: Owned\nGigafactory Berlin-Brandenburg | 2021: Grunheide, Germany | 2022: Owned\nGigafactory Shanghai | 2021: Shanghai, China | 2022: *\nGigafactory New York | 2021: Buffalo, New York | 2022: Leased\nMegafactory | 2021: Lathrop, California | 2022: Leased"
+  },
+  {
+    "id": "tesla_2023.pdf_p32_t0",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 32,
+    "years_detected": [
+      "2021",
+      "2022",
+      "2023"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 32\nYears: 2021, 2022, 2023\n\nProduction Location | Vehicle Model(s) | Production Status\nFremont Factory | Model S / Model X | Active\nModel 3 / Model Y | Active\nGigafactory Shanghai | Model 3 / Model Y | Active\nGigafactory Berlin-Brandenburg | Model Y | Active\nGigafactory Texas | Model Y | Active\nCybertruck | Tooling\nGigafactory Nevada | Tesla Semi | Pilot production\nTBD | Tesla Roadster | In development\nTBD | Robotaxi & Others | In development"
+  },
+  {
+    "id": "tesla_2023.pdf_p37_t0",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 37,
+    "years_detected": [
+      "2022",
+      "2021",
+      "2020"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 37\nYears: 2022, 2021, 2020\n\nYear Ended December 31, | 2022 vs. 2021 Change | 2021 vs. 2020 Change\n(Dollars in millions) | 2022: 2022 | 2021: 2021 | 2020: 2020\nAutomotive sales | 2022: 67,210 | 2021: 44,125 | 2020: 24,604\nAutomotive regulatory credits | 2022: 1,776 | 2021: 1,465 | 2020: 1,580\nAutomotive leasing | 2022: 2,476 | 2021: 1,642 | 2020: 1,052\nTotal automotive revenues | 2022: 71,462 | 2021: 47,232 | 2020: 27,236\nServices and other | 2022: 6,091 | 2021: 3,802 | 2020: 2,306\nTotal automotive & services and other\nsegment revenue | 2022: 77,553 | 2021: 51,034 | 2020: 29,542\nEnergy generation and storage segment revenue | 2022: 3,909 | 2021: 2,789 | 2020: 1,994\nTotal revenues | 2022: 81,462 | 2021: 53,823 | 2020: 31,536"
+  },
+  {
+    "id": "tesla_2023.pdf_p38_t0",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 38,
+    "years_detected": [
+      "2022",
+      "2021",
+      "2020"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 38\nYears: 2022, 2021, 2020\n\nYear Ended December 31, | 2022 vs. 2021 Change | 2021 vs. 2020 Change\n(Dollars in millions) | 2022: 2022 | 2021: 2021 | 2020: 2020\nCost of revenues\nAutomotive sales | 2022: 49,599 | 2021: 32,415 | 2020: 19,696\nAutomotive leasing | 2022: 1,509 | 2021: 978 | 2020: 563\nTotal automotive cost of revenues | 2022: 51,108 | 2021: 33,393 | 2020: 20,259\nServices and other | 2022: 5,880 | 2021: 3,906 | 2020: 2,671\nTotal automotive & services and other\nsegment cost of revenues | 2022: 56,988 | 2021: 37,299 | 2020: 22,930\nEnergy generation and storage segment | 2022: 3,621 | 2021: 2,918 | 2020: 1,976\nTotal cost of revenues | 2022: 60,609 | 2021: 40,217 | 2020: 24,906\nGross profit total automotive | 2022: 20,354 | 2021: 13,839 | 2020: 6,977\nGross margin total automotive | 2022: 28.5 | 2021: 29.3 | 2020: 25.6\nGross profit total automotive & services and other\nsegment | 2022: 20,565 | 2021: 13,735 | 2020: 6,612\nGross margin total automotive & services and other\nsegment | 2022: 26.5 | 2021: 26.9 | 2020: 22.4\nGross profit energy generation and storage segment | 2022: 288 | 2021: (129 | 2020: )\nGross margin energy generation and storage segment | 2022: 7.4 | 2021: (4.6 | 2020: )\nTotal gross profit | 2022: 20,853 | 2021: 13,606 | 2020: 6,630\nTotal gross margin | 2022: 25.6 | 2021: 25.3 | 2020: 21.0"
+  },
+  {
+    "id": "tesla_2023.pdf_p40_t0",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 40,
+    "years_detected": [
+      "2022",
+      "2021",
+      "2020",
+      "2018",
+      "2012"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 40\nYears: 2022, 2021, 2020, 2018, 2012\n\nYear Ended December 31, | 2022 vs. 2021 Change | 2021 vs. 2020 Change\n(Dollars in millions) | 2022 | 2021 | 2020 | $ | % | $ | %\nResearch and development | 2022: 3,075 | 2021: $ 2,593 | 2020: $ 1,491 | 2018: 482 | 2012: 19%\nAs a percentage of revenues | 4% | 5% | 5 | %"
+  },
+  {
+    "id": "tesla_2023.pdf_p40_t1",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 40,
+    "years_detected": [
+      "2022",
+      "2021",
+      "2020",
+      "2018",
+      "2012"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 40\nYears: 2022, 2021, 2020, 2018, 2012\n\nYear Ended December 31, | 2022 vs. 2021 Change | 2021 vs. 2020 Change\n(Dollars in millions) | 2022 | 2021 | 2020 | $ | % | $ | %\nSelling, general and administrative | 2022: 3,946 | 2021: $ 4,517 | 2020: $ 3,145 | 2018: (571) | 2012: (13)\nAs a percentage of revenues | 5% | 8% | 10 | %"
+  },
+  {
+    "id": "tesla_2023.pdf_p40_t2",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 40,
+    "years_detected": [
+      "2022",
+      "2021",
+      "2020",
+      "2018",
+      "2012"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 40\nYears: 2022, 2021, 2020, 2018, 2012\n\nYear Ended December 31, | 2022 vs. 2021 Change | 2021 vs. 2020 Change\n(Dollars in millions) | 2022 | 2021 | 2020 | $ | % | $ | %\nRestructuring and other | 2022: 176 | 2021: (27 | 2020: ) | 2018: \u2014 | 2012: 203"
+  },
+  {
+    "id": "tesla_2023.pdf_p41_t0",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 41,
+    "years_detected": [
+      "2022",
+      "2021",
+      "2020"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 41\nYears: 2022, 2021, 2020\n\nYear Ended December 31, | 2022 vs. 2021 Change | 2021 vs. 2020 Change\n(Dollars in millions) | 2022: 2022 | 2021: 2021 | 2020: 2020\nInterest income | 2022: $ 297 | 2021: $ 56 | 2020: $ 30"
+  },
+  {
+    "id": "tesla_2023.pdf_p41_t1",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 41,
+    "years_detected": [
+      "2022",
+      "2021",
+      "2020"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 41\nYears: 2022, 2021, 2020\n\nYear Ended December 31, | 2022 vs. 2021 Change | 2021 vs. 2020 Change\n(Dollars in millions) | 2022: 2022 | 2021: 2021 | 2020: 2020\nInterest expense | 2022: $ (191) | 2021: $ (371) | 2020: $ (748"
+  },
+  {
+    "id": "tesla_2023.pdf_p41_t2",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 41,
+    "years_detected": [
+      "2022",
+      "2021",
+      "2020"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 41\nYears: 2022, 2021, 2020\n\nYear Ended December 31, | 2022 vs. 2021 Change | 2021 vs. 2020 Change\n(Dollars in millions) | 2022: 2022 | 2021: 2021 | 2020: 2020\nOther (expense) income, net | 2022: $ (43) | 2021: $ 135 | 2020: $ (122)"
+  },
+  {
+    "id": "tesla_2023.pdf_p41_t3",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 41,
+    "years_detected": [
+      "2022",
+      "2021",
+      "2020"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 41\nYears: 2022, 2021, 2020\n\nYear Ended December 31, | 2022 vs. 2021 Change | 2021 vs. 2020 Change\n(Dollars in millions) | 2022: 2022 | 2021: 2021 | 2020: 2020\nProvision for income taxes | 2022: 1,13 | 2021: 2 | 2020: 6\nEffective tax rate | 2022: 8% | 2021: 11% | 2020: 2"
+  },
+  {
+    "id": "tesla_2023.pdf_p41_t4",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 41,
+    "years_detected": [
+      "2022",
+      "2021",
+      "2020"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 41\nYears: 2022, 2021, 2020\n\nYear Ended December 31, | 2022 vs. 2021 Change | 2021 vs. 2020 Change\n(Dollars in millions) | 2022: 2022 | 2021: 2021 | 2020: 2020\nNet income attributable to noncontrolling\ninterests and redeemable noncontrolling interests\nin subsidiaries $ | 2022: 31 | 2021: $ 125 | 2020: $ 141"
+  },
+  {
+    "id": "tesla_2023.pdf_p43_t0",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 43,
+    "years_detected": [
+      "2022",
+      "2023",
+      "2021",
+      "2020"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 43\nYears: 2022, 2023, 2021, 2020\n\nYear Ended December 31,\n(Dollars in millions) | 2022 | 2021 | 2020\nNet cash provided by operating activities | $ | 14,724 | $ | 11,497 | $ | 5,943\nNet cash used in investing activities | 2022: (11,973 | 2023: ) | 2021: (7,868 | 2020: )\nNet cash (used in) provided by financing activities | 2022: (3,527 | 2023: ) | 2021: (5,203 | 2020: )"
+  },
+  {
+    "id": "tesla_2023.pdf_p48_t0",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 48,
+    "years_detected": [
+      "2022",
+      "2021",
+      "2016",
+      "2052"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 48\nYears: 2022, 2021, 2016, 2052\n\nDecember 31, | December 31,\n2022 | 2021\nAssets\nCurrent assets\nCash and cash equivalents | $ | 16,253 | $ | 17,576\nShort-term investments | 5,932 | 131\nAccounts receivable, net | 2,952 | 1,913\nInventory | 12,839 | 5,757\nPrepaid expenses and other current assets | 2,941 | 1,723\nTotal current assets | 40,917 | 27,100\nOperating lease vehicles, net | 5,035 | 4,511\nSolar energy systems, net | 5,489 | 5,765\nProperty, plant and equipment, net | 23,548 | 18,884\nOperating lease right-of-use assets | 2,563 | 2,016\nDigital assets, net | 184 | 1,260\nIntangible assets, net | 215 | 257\nGoodwill | 194 | 200\nOther non-current assets | 4,193 | 2,138\nTotal assets | $ | 82,338 | $ | 62,131\nLiabilities\nCurrent liabilities\nAccounts payable | $ | 15,255 | $ | 10,025\nAccrued liabilities and other | 7,142 | 5,719\nDeferred revenue | 1,747 | 1,447\nCustomer deposits | 1,063 | 925\nCurrent portion of debt and finance leases | 1,502 | 1,589\nTotal current liabilities | 26,709 | 19,705\nDebt and finance leases, net of current portion | 1,597 | 5,245\nDeferred revenue, net of current portion | 2,804 | 2,052\nOther long-term liabilities | 5,330 | 3,546\nTotal liabilities | 36,440 | 30,548\nCommitments and contingencies (Note 15)\nRedeemable noncontrolling interests in subsidiaries | 409 | 568\nEquity\nStockholders\u2019 equity\nPreferred stock; $0.001 par value; 100 shares authorized;\nno shares issued and outstanding | \u2014 | \u2014\nCommon stock; $0.001 par value; 6,000 shares authorized;\n3,164 and 3,100 shares issued and outstanding as of\nDecember 31, 2022 and December 31, 2021, respectively (1) | 3 | 3\nAdditional paid-in capital | 32,177 | 29,803\nAccumulated other comprehensive (loss) income | (361 | ) | 54\nRetained earnings (1) | 12,885 | 329\nTotal stockholders\u2019 equity | 44,704 | 30,189\nNoncontrolling interests in subsidiaries | 785 | 826\nTotal liabilities and equity | $ | 82,338 | $ | 62,131"
+  },
+  {
+    "id": "tesla_2023.pdf_p49_t0",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 49,
+    "years_detected": [
+      "2022",
+      "2021",
+      "2020"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 49\nYears: 2022, 2021, 2020\n\nYear Ended December 31,\n2022 | 2021 | 2020\nRevenues\nAutomotive sales | 2022: 67,210 | 2021: 44,125 | 2020: 24,604\nAutomotive regulatory credits | 2022: 1,776 | 2021: 1,465 | 2020: 1,580\nAutomotive leasing | 2022: 2,476 | 2021: 1,642 | 2020: 1,052\nTotal automotive revenues | 2022: 71,462 | 2021: 47,232 | 2020: 27,236\nEnergy generation and storage | 2022: 3,909 | 2021: 2,789 | 2020: 1,994\nServices and other | 2022: 6,091 | 2021: 3,802 | 2020: 2,306\nTotal revenues | 2022: 81,462 | 2021: 53,823 | 2020: 31,536\nCost of revenues\nAutomotive sales | 2022: 49,599 | 2021: 32,415 | 2020: 19,696\nAutomotive leasing | 2022: 1,509 | 2021: 978 | 2020: 563\nTotal automotive cost of revenues | 2022: 51,108 | 2021: 33,393 | 2020: 20,259\nEnergy generation and storage | 2022: 3,621 | 2021: 2,918 | 2020: 1,976\nServices and other | 2022: 5,880 | 2021: 3,906 | 2020: 2,671\nTotal cost of revenues | 2022: 60,609 | 2021: 40,217 | 2020: 24,906\nGross profit | 2022: 20,853 | 2021: 13,606 | 2020: 6,630\nOperating expenses\nResearch and development | 2022: 3,075 | 2021: 2,593 | 2020: 1,491\nSelling, general and administrative | 2022: 3,946 | 2021: 4,517 | 2020: 3,145\nRestructuring and other | 2022: 176 | 2021: (27 | 2020: )\nTotal operating expenses | 2022: 7,197 | 2021: 7,083 | 2020: 4,636\nIncome from operations | 2022: 13,656 | 2021: 6,523 | 2020: 1,994\nInterest income | 2022: 297 | 2021: 56 | 2020: 30\nInterest expense | 2022: (191 | 2021: ) | 2020: (371\nOther (expense) income, net | 2022: (43 | 2021: ) | 2020: 135\nIncome before income taxes | 2022: 13,719 | 2021: 6,343 | 2020: 1,154\nProvision for income taxes | 2022: 1,132 | 2021: 699 | 2020: 292\nNet income | 2022: 12,587 | 2021: 5,644 | 2020: 862\nNet income attributable to noncontrolling\ninterests and redeemable noncontrolling interests\nin subsidiaries | 2022: 31 | 2021: 125 | 2020: 141\nNet income attributable to common stockholders | 2022: 12,556 | 2021: 5,519 | 2020: 721\nNet income per share of common stock\nattributable to common stockholders (1)\nBasic | 2022: 4.02 | 2021: 1.87 | 2020: 0.25\nDiluted | 2022: 3.62 | 2021: 1.63 | 2020: 0.21\nWeighted average shares used in computing net\nincome per share of common stock (1)\nBasic | 2022: 3,130 | 2021: 2,959 | 2020: 2,798\nDiluted | 2022: 3,475 | 2021: 3,386 | 2020: 3,249"
+  },
+  {
+    "id": "tesla_2023.pdf_p50_t0",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 50,
+    "years_detected": [
+      "2022",
+      "2021",
+      "2020"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 50\nYears: 2022, 2021, 2020\n\nYear Ended December 31,\n2022 | 2021 | 2020\nNet income | 2022: 12,587 | 2021: 5,644 | 2020: 862\nOther comprehensive (loss) income:\nForeign currency translation adjustment | 2022: (392 | 2021: ) | 2020: (308\nUnrealized net loss on investments | 2022: (23 | 2021: ) | 2020: (1\nComprehensive income | 2022: 12,172 | 2021: 5,335 | 2020: 1,261\nLess: Comprehensive income attributable to\nnoncontrolling interests and redeemable\nnoncontrolling interests in subsidiaries | 2022: 31 | 2021: 125 | 2020: 141\nComprehensive income attributable to\ncommon stockholders | 2022: 12,141 | 2021: 5,210 | 2020: 1,120"
+  },
+  {
+    "id": "tesla_2023.pdf_p51_t0",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 51,
+    "years_detected": [
+      "2019",
+      "2020",
+      "2021",
+      "2022"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 51\nYears: 2019, 2020, 2021, 2022\n\nAccumulate\nd | (Accumulat\ned\nRedeemable | 2019: Additio\nnal | 2020: Other | 2021: Deficit) | 2022: Total\nNoncontroll\ning | 2019: Common Stock | 2020: Paid-In | 2021: Comprehens\nive | 2022: Retained\nInterests | 2019: Shares\n(1) | 2020: Amount\n(1) | 2021: Capital | 2022: (Loss)\nIncome\nBalance as of December 31, 2019 | 2019: 643 | 2020: 2,716 | 2021: 3 | 2022: 12,73\n6\nAdjustments for prior periods from adopting ASU 2016-13 | 2019: \u2014 | 2020: \u2014 | 2021: \u2014 | 2022: \u2014\nReclassification between equity and mezzanine equity for convertible senior\nnotes | 2019: \u2014 | 2020: \u2014 | 2021: \u2014 | 2022: (51\nExercises of conversion feature of convertible senior notes | 2019: \u2014 | 2020: 5 | 2021: 0 | 2022: 59\nIssuance of common stock for equity incentive awards | 2019: \u2014 | 2020: 55 | 2021: 0 | 2022: 417\nIssuance of common stock in public offerings, net of issuance costs of $68 | 2019: \u2014 | 2020: 103 | 2021: 0 | 2022: 12,26\n9\nStock-based compensation | 2019: \u2014 | 2020: \u2014 | 2021: \u2014 | 2022: 1,861\nContributions from noncontrolling interests | 2019: 7 | 2020: \u2014 | 2021: \u2014 | 2022: \u2014\nDistributions to noncontrolling interests | 2019: (67 | 2020: ) | 2021: \u2014 | 2022: \u2014\nBuy-outs of noncontrolling interests | 2019: (4 | 2020: ) | 2021: \u2014 | 2022: \u2014\nNet income | 2019: 25 | 2020: \u2014 | 2021: \u2014 | 2022: \u2014\nOther comprehensive income | 2019: \u2014 | 2020: \u2014 | 2021: \u2014 | 2022: \u2014\nBalance as of December 31, 2020 | 2019: 604 | 2020: 2,879 | 2021: 3 | 2022: 27,26\n0\nAdjustments for prior periods from adopting ASU 2020-06 | 2019: \u2014 | 2020: \u2014 | 2021: \u2014 | 2022: (474\nExercises of conversion feature of convertible senior notes | 2019: \u2014 | 2020: 2 | 2021: 0 | 2022: 6\nSettlements of warrants | 2019: \u2014 | 2020: 112 | 2021: 0 | 2022: \u2014\nIssuance of common stock for equity incentive awards | 2019: \u2014 | 2020: 107 | 2021: 0 | 2022: 707\nStock-based compensation | 2019: \u2014 | 2020: \u2014 | 2021: \u2014 | 2022: 2,299\nContributions from noncontrolling interests | 2019: 2 | 2020: \u2014 | 2021: \u2014 | 2022: \u2014\nDistributions to noncontrolling interests | 2019: (66 | 2020: ) | 2021: \u2014 | 2022: \u2014\nBuy-outs of noncontrolling interests | 2019: (15 | 2020: ) | 2021: \u2014 | 2022: \u2014\nNet income | 2019: 43 | 2020: \u2014 | 2021: \u2014 | 2022: \u2014\nOther comprehensive loss | 2019: \u2014 | 2020: \u2014 | 2021: \u2014 | 2022: \u2014\nBalance as of December 31, 2021 | 2019: 568 | 2020: 3,100 | 2021: 3 | 2022: 29,80\n3\nExercises of conversion feature of convertible senior notes | 2019: \u2014 | 2020: 0 | 2021: 0 | 2022: 0\nSettlements of warrants | 2019: \u2014 | 2020: 37 | 2021: 0 | 2022: 0\nIssuance of common stock for equity incentive awards | 2019: \u2014 | 2020: 27 | 2021: 0 | 2022: 541\nStock-based compensation | 2019: \u2014 | 2020: \u2014 | 2021: \u2014 | 2022: 1,806\nDistributions to noncontrolling interests | 2019: (46 | 2020: ) | 2021: \u2014 | 2022: \u2014\nBuy-outs of noncontrolling interests | 2019: (11 | 2020: ) | 2021: \u2014 | 2022: \u2014\nNet (loss) income | 2019: (102 | 2020: ) | 2021: \u2014 | 2022: \u2014\nOther comprehensive loss | 2019: \u2014 | 2020: \u2014 | 2021: \u2014 | 2022: \u2014\nBalance as of December 31, 2022 | 2019: 409 | 2020: 3,164 | 2021: 3 | 2022: 32,17\n7"
+  },
+  {
+    "id": "tesla_2023.pdf_p52_t0",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 52,
+    "years_detected": [
+      "2022",
+      "2021",
+      "2020"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 52\nYears: 2022, 2021, 2020\n\nYear Ended December 31,\n2022 | 2021 | 2020\nCash Flows from Operating Activities\nNet income | 2022: 12,587 | 2021: 5,644 | 2020: 862\nAdjustments to reconcile net income to net cash provided by operating activities:\nDepreciation, amortization and impairment | 2022: 3,747 | 2021: 2,911 | 2020: 2,322\nStock-based compensation | 2022: 1,560 | 2021: 2,121 | 2020: 1,734\nInventory and purchase commitments write-downs | 2022: 177 | 2021: 140 | 2020: 202\nForeign currency transaction net unrealized loss (gain) | 2022: 81 | 2021: (55 | 2020: )\nNon-cash interest and other operating activities | 2022: 340 | 2021: 245 | 2020: 525\nDigital assets loss (gain), net | 2022: 140 | 2021: (27 | 2020: )\nChanges in operating assets and liabilities:\nAccounts receivable | 2022: (1,124 | 2021: ) | 2020: (130\nInventory | 2022: (6,465 | 2021: ) | 2020: (1,709\nOperating lease vehicles | 2022: (1,570 | 2021: ) | 2020: (2,114\nPrepaid expenses and other current assets | 2022: (1,417 | 2021: ) | 2020: (271\nOther non-current assets | 2022: (2,551 | 2021: ) | 2020: (1,291\nAccounts payable and accrued liabilities | 2022: 6,029 | 2021: 4,578 | 2020: 2,102\nDeferred revenue | 2022: 1,131 | 2021: 793 | 2020: 321\nCustomer deposits | 2022: 155 | 2021: 186 | 2020: 7\nOther long-term liabilities | 2022: 1,904 | 2021: 476 | 2020: 495\nNet cash provided by operating activities | 2022: 14,724 | 2021: 11,497 | 2020: 5,943\nCash Flows from Investing Activities\nPurchases of property and equipment excluding finance leases, net of sales | 2022: (7,158 | 2021: ) | 2020: (6,482\nPurchases of solar energy systems, net of sales | 2022: (5 | 2021: ) | 2020: (32\nPurchases of digital assets | 2022: \u2014 | 2021: (1,500 | 2020: )\nProceeds from sales of digital assets | 2022: 936 | 2021: 272 | 2020: \u2014\nPurchase of intangible assets | 2022: (9 | 2021: ) | 2020: \u2014\nPurchases of investments | 2022: (5,835 | 2021: ) | 2020: (132\nProceeds from maturities of investments | 2022: 22 | 2021: \u2014 | 2020: \u2014\nReceipt of government grants | 2022: 76 | 2021: 6 | 2020: 123\nBusiness combinations, net of cash acquired | 2022: \u2014 | 2021: \u2014 | 2020: (13\nNet cash used in investing activities | 2022: (11,973 | 2021: ) | 2020: (7,868\nCash Flows from Financing Activities\nProceeds from issuances of common stock in public offerings, net of issuance costs | 2022: \u2014 | 2021: \u2014 | 2020: 12,269\nProceeds from issuances of debt | 2022: \u2014 | 2021: 8,883 | 2020: 9,713\nRepayments of convertible and other debt | 2022: (3,364 | 2021: ) | 2020: (14,167\nCollateralized lease repayments | 2022: \u2014 | 2021: (9 | 2020: )\nProceeds from exercises of stock options and other stock issuances | 2022: 541 | 2021: 707 | 2020: 417\nPrincipal payments on finance leases | 2022: (502 | 2021: ) | 2020: (439\nDebt issuance costs | 2022: \u2014 | 2021: (9 | 2020: )\nProceeds from investments by noncontrolling interests in subsidiaries | 2022: \u2014 | 2021: 2 | 2020: 24\nDistributions paid to noncontrolling interests in subsidiaries | 2022: (157 | 2021: ) | 2020: (161\nPayments for buy-outs of noncontrolling interests in subsidiaries | 2022: (45 | 2021: ) | 2020: (10\nNet cash (used in) provided by financing activities | 2022: (3,527 | 2021: ) | 2020: (5,203\nEffect of exchange rate changes on cash and cash equivalents and restricted cash | 2022: (444 | 2021: ) | 2020: (183\nNet (decrease) increase in cash and cash equivalents and restricted cash | 2022: (1,220 | 2021: ) | 2020: (1,757\nCash and cash equivalents and restricted cash, beginning of period | 2022: 18,144 | 2021: 19,901 | 2020: 6,783\nCash and cash equivalents and restricted cash, end of period | 2022: 16,924 | 2021: 18,144 | 2020: 19,901\nSupplemental Non-Cash Investing and Financing Activities\nAcquisitions of property and equipment included in liabilities | 2022: 2,148 | 2021: 2,251 | 2020: 1,088\nSupplemental Disclosures\nCash paid during the period for interest, net of amounts capitalized | 2022: 152 | 2021: 266 | 2020: 444\nCash paid during the period for taxes, net of refunds | 2022: 1,203 | 2021: 561 | 2020: 115"
+  },
+  {
+    "id": "tesla_2023.pdf_p54_t0",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 54,
+    "years_detected": [
+      "2022",
+      "2021",
+      "2020"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 54\nYears: 2022, 2021, 2020\n\nYear Ended December 31,\n2022 | 2021 | 2020\nAutomotive sales (1) | 2022: 67,210 | 2021: 44,125 | 2020: 24,604\nAutomotive regulatory credits | 2022: 1,776 | 2021: 1,465 | 2020: 1,580\nEnergy generation and storage sales | 2022: 3,376 | 2021: 2,279 | 2020: 1,477\nServices and other | 2022: 6,091 | 2021: 3,802 | 2020: 2,306\nTotal revenues from sales and services | 2022: 78,453 | 2021: 51,671 | 2020: 29,967\nAutomotive leasing | 2022: 2,476 | 2021: 1,642 | 2020: 1,052\nEnergy generation and storage leasing | 2022: 533 | 2021: 510 | 2020: 517\nTotal revenues | 2022: 81,462 | 2021: 53,823 | 2020: 31,536"
+  },
+  {
+    "id": "tesla_2023.pdf_p55_t0",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 55,
+    "years_detected": [
+      "2022",
+      "2021",
+      "2020"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 55\nYears: 2022, 2021, 2020\n\nYear ended December 31,\n2022 | 2021\nDeferred revenue\u2014 beginning of period | $ | 2,382 | $ | 1,926\nAdditions | 1,178 | 847\nNet changes in liability for pre-existing contracts | 2022: (67 | 2021: ) | 2020: (25\nRevenue recognized | 2022: (580 | 2021: ) | 2020: (366\nDeferred revenue\u2014 end of period | $ | 2,913 | $ | 2,382"
+  },
+  {
+    "id": "tesla_2023.pdf_p60_t0",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 60,
+    "years_detected": [
+      "2022",
+      "2021",
+      "2020"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 60\nYears: 2022, 2021, 2020\n\nYear Ended December 31,\n2022 | 2021 | 2020\nNet income attributable to common stockholders | 2022: 12,556 | 2021: 5,519 | 2020: 721\nLess: Buy-out of noncontrolling interest | 2022: (27) | 2021: (5 | 2020: )\nNet income used in computing basic net income per share of\ncommon stock | 2022: 12,583 | 2021: 5,524 | 2020: 690\nLess: Dilutive convertible debt | 2022: (1) | 2021: (9 | 2020: )\nNet income used in computing diluted net income per share of\ncommon stock | 2022: 12,584 | 2021: 5,533 | 2020: 690"
+  },
+  {
+    "id": "tesla_2023.pdf_p60_t1",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 60,
+    "years_detected": [
+      "2022",
+      "2021",
+      "2020"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 60\nYears: 2022, 2021, 2020\n\nYear Ended December 31,\n2022 | 2021 | 2020\nWeighted average shares used in computing net income per share of\ncommon stock, basic | 2022: 3,130 | 2021: 2,959 | 2020: 2,798\nAdd:\nStock-based awards | 2022: 310 | 2021: 292 | 2020: 198\nConvertible senior notes | 2022: 3 | 2021: 29 | 2020: 141\nWarrants | 2022: 32 | 2021: 106 | 2020: 112\nWeighted average shares used in computing net income per share of\ncommon stock, diluted | 2022: 3,475 | 2021: 3,386 | 2020: 3,249"
+  },
+  {
+    "id": "tesla_2023.pdf_p60_t2",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 60,
+    "years_detected": [
+      "2022",
+      "2021",
+      "2020"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 60\nYears: 2022, 2021, 2020\n\nYear Ended December 31,\n2022 | 2021 | 2020\nStock-based awards | 2022: 4 | 2021: 1 | 2020: 6\nConvertible senior notes (1) | 2022: \u2014 | 2021: \u2014 | 2020: 3"
+  },
+  {
+    "id": "tesla_2023.pdf_p61_t0",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 61,
+    "years_detected": [
+      "2022",
+      "2021",
+      "2020"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 61\nYears: 2022, 2021, 2020\n\nDecember 31, | December 31, | December 31,\n2022 | 2021 | 2020\nCash and cash equivalents | 2022: 16,253 | 2021: 17,576 | 2020: 19,384\nRestricted cash included in prepaid expenses and other\ncurrent assets | 2022: 294 | 2021: 345 | 2020: 238\nRestricted cash included in other non-current assets | 2022: 377 | 2021: 223 | 2020: 279\nTotal as presented in the consolidated statements of cash flows | 2022: 16,924 | 2021: 18,144 | 2020: 19,901"
+  },
+  {
+    "id": "tesla_2023.pdf_p63_t0",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 63,
+    "years_detected": [],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 63\nYears: N/A\n\nSolar energy systems in service | 30 to 35 years\nInitial direct costs related to customer\nsolar energy system lease acquisition\ncosts | Lease term (up to 25 years)"
+  },
+  {
+    "id": "tesla_2023.pdf_p63_t1",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 63,
+    "years_detected": [],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 63\nYears: N/A\n\nMachinery, equipment, vehicles and\noffice furniture | 3 to 15 years\nTooling | 4 to 7 years\nBuilding and building improvements | 15 to 30 years\nComputer equipment and software | 3 to 10 years"
+  },
+  {
+    "id": "tesla_2023.pdf_p65_t0",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 65,
+    "years_detected": [
+      "2022",
+      "2021",
+      "2020"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 65\nYears: 2022, 2021, 2020\n\nYear Ended December 31,\n2022 | 2021 | 2020\nAccrued warranty\u2014beginning of period | 2022: 2,101 | 2021: 1,468 | 2020: 1,089\nWarranty costs incurred | 2022: (803 | 2021: ) | 2020: (525\nNet changes in liability for pre-existing warranties,\nincluding expirations and foreign exchange impact | 2022: 522 | 2021: 102 | 2020: 66\nProvision for warranty | 2022: 1,685 | 2021: 1,056 | 2020: 625\nAccrued warranty\u2014end of period | 2022: 3,505 | 2021: 2,101 | 2020: 1,468"
+  },
+  {
+    "id": "tesla_2023.pdf_p67_t0",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 67,
+    "years_detected": [
+      "2022",
+      "2024",
+      "2021",
+      "2020"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 67\nYears: 2022, 2024, 2021, 2020\n\nBalances at\nDecember 31, 2020 | Adjustments from\nAdoption of ASU 2020-\n06 | Balances at\nJanuary 1, 2021\nAssets\nProperty, plant and equipment, net | 2022: 12,747 | 2024: (45 | 2021: ) | 2020: 12,702\nLiabilities\nCurrent portion of debt and finance leases | 2,132 | 50 | 2,182\nDebt and finance leases, net of current portion | 9,556 | 219 | 9,775\nMezzanine equity\nConvertible senior notes | 2022: 51 | 2024: (51 | 2021: ) | 2020: \u2014\nEquity\nAdditional paid-in capital | 2022: 27,260 | 2024: (474 | 2021: ) | 2020: 26,786\nAccumulated deficit | 2022: (5,399 | 2024: ) | 2021: 211 | 2020: (5,188"
+  },
+  {
+    "id": "tesla_2023.pdf_p68_t0",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 68,
+    "years_detected": [
+      "2022",
+      "2021"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 68\nYears: 2022, 2021\n\nDecember 31, 2022 | December 31, 2021\nFair Value | 2022: Level I | 2021: Level II\nMoney market funds | 2022: 2,188 | 2021: 2,188\nU.S. government securities | 2022: 894 | 2021: \u2014\nCorporate debt securities | 2022: 885 | 2021: \u2014\nCertificates of deposit and time\ndeposits | 2022: 4,253 | 2021: \u2014\nInterest rate swap liabilities | 2022: \u2014 | 2021: \u2014\nTotal | 2022: 8,220 | 2021: 2,188"
+  },
+  {
+    "id": "tesla_2023.pdf_p69_t0",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 69,
+    "years_detected": [
+      "2022",
+      "2021",
+      "2024",
+      "2016"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 69\nYears: 2022, 2021, 2024, 2016\n\nDecember 31, 2022\nAdjusted Cost | 2022: Gross\nUnrealized\nGains | 2021: Gross\nUnrealized\nLosses | 2024: Fair Value | 2016: Cash and Cash\nEquivalents\nCash | 2022: 13,965 | 2021: \u2014 | 2024: \u2014 | 2016: 13,965\nMoney market funds | 2022: 2,188 | 2021: \u2014 | 2024: \u2014 | 2016: 2,188\nU.S. government securities | 2022: 897 | 2021: \u2014 | 2024: (3 | 2016: )\nCorporate debt securities | 2022: 907 | 2021: \u2014 | 2024: (22 | 2016: )\nCertificates of deposit and time deposits | 2022: 4,252 | 2021: 1 | 2024: \u2014 | 2016: 4,253\nTotal cash, cash equivalents and short-\nterm investments | 2022: 22,209 | 2021: 1 | 2024: (25 | 2016: )"
+  },
+  {
+    "id": "tesla_2023.pdf_p69_t1",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 69,
+    "years_detected": [
+      "2022",
+      "2021",
+      "2024",
+      "2016"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 69\nYears: 2022, 2021, 2024, 2016\n\nDecember 31, 2021\nAdjusted Cost | 2022: Gross\nUnrealized\nGains | 2021: Gross\nUnrealized\nLosses | 2024: Fair Value | 2016: Cash and Cash\nEquivalents\nCash | 2022: 8,028 | 2021: \u2014 | 2024: \u2014 | 2016: 8,028\nMoney market funds | 2022: 9,548 | 2021: \u2014 | 2024: \u2014 | 2016: 9,548\nCorporate debt securities | 2022: 132 | 2021: \u2014 | 2024: (1 | 2016: )\nTotal cash, cash equivalents and short-\nterm investments | 2022: 17,708 | 2021: \u2014 | 2024: (1 | 2016: )"
+  },
+  {
+    "id": "tesla_2023.pdf_p69_t2",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 69,
+    "years_detected": [
+      "2022",
+      "2021",
+      "2024",
+      "2016"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 69\nYears: 2022, 2021, 2024, 2016\n\nDue in 1 year or less | $ | 5,135\nDue in 1 year through 5 years | 636\nDue in 5 years through 10 years | 161\nTotal | $ | 5,932"
+  },
+  {
+    "id": "tesla_2023.pdf_p69_t3",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 69,
+    "years_detected": [
+      "2022",
+      "2021",
+      "2024",
+      "2016"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 69\nYears: 2022, 2021, 2024, 2016\n\nDecember 31, 2022 | December 31, 2021\nCarrying Value | Fair Value | Carrying Value | Fair Value\nConvertible Senior Notes (1) | 2022: 37 | 2021: 223 | 2024: 119 | 2016: 2,016"
+  },
+  {
+    "id": "tesla_2023.pdf_p70_t0",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 70,
+    "years_detected": [
+      "2022",
+      "2021",
+      "2020",
+      "2072"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 70\nYears: 2022, 2021, 2020, 2072\n\nDecember 31, | December 31,\n2022 | 2021\nRaw materials | $ | 6,137 | $ | 2,816\nWork in process | 2,385 | 1,089\nFinished goods (1) | 3,475 | 1,277\nService parts | 842 | 575\nTotal | $ | 12,839 | $ | 5,757"
+  },
+  {
+    "id": "tesla_2023.pdf_p70_t1",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 70,
+    "years_detected": [
+      "2022",
+      "2021",
+      "2020",
+      "2072"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 70\nYears: 2022, 2021, 2020, 2072\n\nDecember 31, | December 31,\n2022 | 2021\nSolar energy systems in service | $ | 6,785 | $ | 6,809\nInitial direct costs related to customer solar energy\nsystem lease acquisition costs | 104 | 104\n6,889 | 6,913\nLess: accumulated depreciation and amortization (1) | 2022: (1,418 | 2021: ) | 2020: (1,187 | 2072: )\n5,471 | 5,726\nSolar energy systems under construction | 2 | 18\nSolar energy systems pending interconnection | 16 | 21\nSolar energy systems, net (2) | $ | 5,489 | $ | 5,765"
+  },
+  {
+    "id": "tesla_2023.pdf_p70_t2",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 70,
+    "years_detected": [
+      "2022",
+      "2021",
+      "2020",
+      "2072"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 70\nYears: 2022, 2021, 2020, 2072\n\nDecember 31, | December 31,\n2022 | 2021\nMachinery, equipment, vehicles and office furniture | $ | 13,558 | $ | 9,953\nTooling | 2,579 | 2,188\nLeasehold improvements | 2,366 | 1,826\nLand and buildings | 7,751 | 4,675\nComputer equipment, hardware and software | 2,072 | 1,414\nConstruction in progress | 4,263 | 5,559\n32,589 | 25,615\nLess: Accumulated depreciation | 2022: (9,041 | 2021: ) | 2020: (6,731 | 2072: )\nTotal | $ | 23,548 | $ | 18,884"
+  },
+  {
+    "id": "tesla_2023.pdf_p71_t0",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 71,
+    "years_detected": [
+      "2022",
+      "2021",
+      "2020",
+      "2045"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 71\nYears: 2022, 2021, 2020, 2045\n\nDecember 31, | December 31,\n2022 | 2021\nAccrued purchases (1) | $ | 2,747 | $ | 2,045\nTaxes payable (2) | 1,235 | 1,122\nPayroll and related costs | 1,026 | 906\nAccrued warranty reserve, current portion | 1,025 | 703\nSales return reserve, current portion | 270 | 265\nOperating lease liabilities, current portion | 485 | 368\nOther current liabilities | 354 | 310\nTotal | $ | 7,142 | $ | 5,719"
+  },
+  {
+    "id": "tesla_2023.pdf_p71_t1",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 71,
+    "years_detected": [
+      "2022",
+      "2021",
+      "2020",
+      "2045"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 71\nYears: 2022, 2021, 2020, 2045\n\nDecember 31, | December 31,\n2022 | 2021\nOperating lease liabilities | $ | 2,164 | $ | 1,671\nAccrued warranty reserve | 2,480 | 1,398\nSales return reserve | 51 | 133\nDeferred tax liability | 82 | 24\nOther non-current liabilities | 553 | 320\nTotal other long-term liabilities | $ | 5,330 | $ | 3,546"
+  },
+  {
+    "id": "tesla_2023.pdf_p72_t0",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 72,
+    "years_detected": [
+      "2022",
+      "2024",
+      "2023",
+      "2025",
+      "2031",
+      "2026"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 72\nYears: 2022, 2024, 2023, 2025, 2031, 2026\n\nUnpaid | Unused\nNet Carrying Value | Principal | Committed | Contractual | Contractual\nCurrent | Long-Term | Balance | Amount (1) | Interest Rates | Maturity Date\nRecourse debt:\n2024 Notes | 2022: \u2014 | 2024: 37 | 2023: $ 37 | 2025: \u2014 | 2031: 2.00 | 2026: May 2024\nCredit Agreement | 2022: \u2014 | 2024: \u2014 | 2023: \u2014 | 2025: 2,266 | 2031: Not applicable | 2026: July 2023\nSolar Bonds | 2022: \u2014 | 2024: 7 | 2023: 7 | 2025: \u2014 | 2031: 4.70-5.75 | 2026: March 2025 - January 2031\nTotal recourse debt | \u2014 | 44 | 44 | 2,266\nNon-recourse debt:\nAutomotive Asset-backed Notes | 2022: 984 | 2024: 613 | 2023: 1,603 | 2025: \u2014 | 2031: 0.36-4.64 | 2026: December 2023-September 2025\nSolar Asset-backed Notes | 2022: 4 | 2024: 13 | 2023: 17 | 2025: \u2014 | 2031: 4.80 | 2026: December 2026\nCash Equity Debt | 2022: 28 | 2024: 359 | 2023: 397 | 2025: \u2014 | 2031: 5.25-5.81 | 2026: July 2033-January 2035\nAutomotive Lease-backed Credit Facilities | 2022: \u2014 | 2024: \u2014 | 2023: \u2014 | 2025: 151 | 2031: Not applicable | 2026: September 2024\nTotal non-recourse debt | 1,016 | 985 | 2,017 | 151\nTotal debt | 1,016 | 1,029 | $ 2,061 | $ | 2,417\nFinance leases | 486 | 568\nTotal debt and finance leases | $ | 1,502 | $ | 1,597"
+  },
+  {
+    "id": "tesla_2023.pdf_p72_t1",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 72,
+    "years_detected": [
+      "2022",
+      "2024",
+      "2023",
+      "2025",
+      "2031",
+      "2026"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 72\nYears: 2022, 2024, 2023, 2025, 2031, 2026\n\nUnpaid | Unused\nNet Carrying Value | Principal | Committed | Contractual | Contractual\nCurrent | Long-Term | Balance | Amount (1) | Interest Rates | Maturity Date\nRecourse debt:\n2022 Notes | 2022: 29 | 2024: \u2014 | 2023: $ 29 | 2025: \u2014 | 2031: 2.375 | 2026: March 2022\n2024 Notes | 2022: 1 | 2024: 89 | 2023: 91 | 2025: \u2014 | 2031: 2.00 | 2026: May 2024\nCredit Agreement | 2022: \u2014 | 2024: 1,250 | 2023: 1,250 | 2025: 920 | 2031: 3.25 | 2026: July 2023\nSolar Bonds | 2022: 0 | 2024: 7 | 2023: 7 | 2025: \u2014 | 2031: 4.00-5.75 | 2026: January 2022-January 2031\nTotal recourse debt | 30 | 1,346 | 1,377 | 920\nNon-recourse debt:\nAutomotive Asset-backed Notes | 2022: 1,007 | 2024: 1,706 | 2023: 2,723 | 2025: \u2014 | 2031: 0.12-5.48 | 2026: September 2022-September 2025\nSolar Asset and Loan-backed Notes | 2022: 27 | 2024: 800 | 2023: 844 | 2025: \u2014 | 2031: 2.87-7.74 | 2026: September 2024-September 2049\nCash Equity Debt | 2022: 24 | 2024: 388 | 2023: 422 | 2025: \u2014 | 2031: 5.25-5.81 | 2026: July 2033-January 2035\nAutomotive Lease-backed Credit Facilities | 2022: \u2014 | 2024: \u2014 | 2023: \u2014 | 2025: 167 | 2031: Not applicable | 2026: September 2023\nOther Loans | 2022: \u2014 | 2024: 14 | 2023: 14 | 2025: 21 | 2031: 5.10 | 2026: February 2033\nTotal non-recourse debt | 1,058 | 2,908 | 4,003 | 188\nTotal debt | 1,088 | 4,254 | $ 5,380 | $ | 1,108\nFinance leases | 501 | 991\nTotal debt and finance leases | $ | 1,589 | $ | 5,245"
+  },
+  {
+    "id": "tesla_2023.pdf_p74_t0",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 74,
+    "years_detected": [
+      "2022",
+      "2016",
+      "2021",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 74\nYears: 2022, 2016, 2021, 2023, 2024, 2025\n\nRecourse debt | Non-recourse debt | Total\n2023 | $ | 0 | $ | 1,020 | $ | 1,020\n2024 | 37 | 648 | 685\n2025 | 4 | 35 | 39\n2026 | 0 | 35 | 35\n2027 | \u2014 | 25 | 25\nThereafter | 3 | 254 | 257\nTotal | $ | 44 | $ | 2,017 | $ | 2,061"
+  },
+  {
+    "id": "tesla_2023.pdf_p75_t0",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 75,
+    "years_detected": [
+      "2022",
+      "2021",
+      "2016",
+      "2039",
+      "2020"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 75\nYears: 2022, 2021, 2016, 2039, 2020\n\nDecember 31, 2022 | December 31, 2021\nOperating leases:\nOperating lease right-of-use assets | $ | 2,563 | $ | 2,016\nAccrued liabilities and other | $ | 485 | $ | 368\nOther long-term liabilities | 2,164 | 1,671\nTotal operating lease liabilities | $ | 2,649 | $ | 2,039\nFinance leases:\nSolar energy systems, net | $ | 25 | $ | 27\nProperty, plant and equipment, net | 1,094 | 1,536\nTotal finance lease assets | $ | 1,119 | $ | 1,563\nCurrent portion of long-term debt and finance leases | $ | 486 | $ | 501\nLong-term debt and finance leases, net of current portion | 568 | 991\nTotal finance lease liabilities | $ | 1,054 | $ | 1,492"
+  },
+  {
+    "id": "tesla_2023.pdf_p75_t1",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 75,
+    "years_detected": [
+      "2022",
+      "2021",
+      "2016",
+      "2039",
+      "2020"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 75\nYears: 2022, 2021, 2016, 2039, 2020\n\nYear Ended December 31,\n2022 | 2021 | 2020\nOperating lease expense:\nOperating lease expense (1) | $ | 798 | $ | 627 | $ | 451\nFinance lease expense:\nAmortization of leased assets | $ | 493 | $ | 415 | $ | 348\nInterest on lease liabilities | 72 | 89 | 100\nTotal finance lease expense | $ | 565 | $ | 504 | $ | 448\nTotal lease expense | $ | 1,363 | $ | 1,131 | $ | 899"
+  },
+  {
+    "id": "tesla_2023.pdf_p76_t0",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 76,
+    "years_detected": [
+      "2022",
+      "2021",
+      "2020",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 76\nYears: 2022, 2021, 2020, 2023, 2024, 2025\n\nDecember 31, 2022 | December 31, 2021\nWeighted-average remaining lease term:\nOperating leases | 6.4 years | 6.5 years\nFinance leases | 3.1 years | 4.2 years\nWeighted-average discount rate:\nOperating leases | 5.3 | % | 5.0 | %\nFinance leases | 5.7 | % | 5.8 | %"
+  },
+  {
+    "id": "tesla_2023.pdf_p76_t1",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 76,
+    "years_detected": [
+      "2022",
+      "2021",
+      "2020",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 76\nYears: 2022, 2021, 2020, 2023, 2024, 2025\n\nYear Ended December 31,\n2022 | 2021 | 2020\nCash paid for amounts included in the measurement of lease liabilities:\nOperating cash outflows from operating leases | $ | 754 | $ | 616 | $ | 456\nOperating cash outflows from finance leases (interest payments) | $ | 75 | $ | 89 | $ | 100\nFinancing cash outflows from finance leases | $ | 502 | $ | 439 | $ | 338\nLeased assets obtained in exchange for finance lease liabilities | $ | 58 | $ | 486 | $ | 188\nLeased assets obtained in exchange for operating lease liabilities | $ | 1,059 | $ | 818 | $ | 553"
+  },
+  {
+    "id": "tesla_2023.pdf_p76_t2",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 76,
+    "years_detected": [
+      "2022",
+      "2021",
+      "2020",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 76\nYears: 2022, 2021, 2020, 2023, 2024, 2025\n\nOperating | Finance\nLeases | Leases\n2023 | $ | 610 | $ | 534\n2024 | 558 | 387\n2025 | 490 | 122\n2026 | 383 | 52\n2027 | 300 | 31\nThereafter | 805 | 4\nTotal minimum lease payments | 3,146 | 1,130\nLess: Interest | 497 | 76\nPresent value of lease obligations | 2,649 | 1,054\nLess: Current portion | 485 | 486\nLong-term portion of lease obligations | $ | 2,164 | $ | 568"
+  },
+  {
+    "id": "tesla_2023.pdf_p77_t0",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 77,
+    "years_detected": [
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026",
+      "2027"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 77\nYears: 2022, 2023, 2024, 2025, 2026, 2027\n\nOperating | Sales-type\nLeases | Leases\n2023 | $ | 1,212 | $ | 202\n2024 | 900 | 208\n2025 | 463 | 192\n2026 | 215 | 174\n2027 | 194 | 49\nThereafter | 1,697 | 12\nGross lease receivables | $ | 4,681 | $ | 837"
+  },
+  {
+    "id": "tesla_2023.pdf_p77_t1",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 77,
+    "years_detected": [
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026",
+      "2027"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 77\nYears: 2022, 2023, 2024, 2025, 2026, 2027\n\nDecember 31, 2022 | December 31, 2021\nGross lease receivables | $ | 837 | $ | 427\nUnearned interest income | (95 | ) | (50 | )\nAllowance for expected credit losses | (4 | ) | (1 | )\nNet investment in sales-type leases | $ | 738 | $ | 376\nReported as:\nPrepaid expenses and other current assets | $ | 164 | $ | 73\nOther non-current assets | 574 | 303\nNet investment in sales-type leases | $ | 738 | $ | 376"
+  },
+  {
+    "id": "tesla_2023.pdf_p77_t2",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 77,
+    "years_detected": [
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026",
+      "2027"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 77\nYears: 2022, 2023, 2024, 2025, 2026, 2027\n\n2023 | $ | 26\n2024 | 18\n2025 | 27\n2026 | 28\n2027 | 29\nThereafter | 366\nTotal | $ | 494"
+  },
+  {
+    "id": "tesla_2023.pdf_p78_t0",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 78,
+    "years_detected": [
+      "2019",
+      "2022",
+      "2018",
+      "2021",
+      "2020",
+      "2012"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 78\nYears: 2019, 2022, 2018, 2021, 2020, 2012\n\nStock Options | RSUs\nWeighted- | Weighted-\nWeighted- | Average | Aggregate | Average\nNumber of | Average | Remaining | Intrinsic | Number | Grant\nOptions | Exercise | Contractual | Value | of RSUs | Date Fair\n(in thousands) | Price | Life (years) | (in billions) | (in\nthousands) | Value\nBeginning of period (1) | 357,120 | $ | 28.15 | 34,312 | $ | 88.23\nGranted | 4,120 | $ | 226.53 | 8,714 | $ | 239.85\nExercised or released | 2019: (7,971 | 2022: ) | 2018: 27.96 | 2021: (17,702 | 2020: ) | 2012: 61.74\nCancelled | 2019: (9,705 | 2022: ) | 2018: 24.25 | 2021: (3,991 | 2020: ) | 2012: 140.68\nEnd of period | 2019: 343,564 | 2022: 30.65 | 2018: 5.19 | 2021: 32.79 | 2020: 21,333 | 2012: 162.32\nVested and expected\nto vest, December 31, 2022 | 2019: 343,105 | 2022: 30.61 | 2018: 5.19 | 2021: 32.75 | 2020: 21,323 | 2012: 162.33\nExercisable and vested,\nDecember 31, 2022 (2) | 304,862 | $ | 25.68 | 5.08 | $ | 29.93"
+  },
+  {
+    "id": "tesla_2023.pdf_p79_t0",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 79,
+    "years_detected": [
+      "2022",
+      "2021",
+      "2020",
+      "2018"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 79\nYears: 2022, 2021, 2020, 2018\n\nYear Ended December 31,\n2022 | 2021 | 2020\nRisk-free interest rate | 3.11 | % | 0.66 | % | 0.26 | %\nExpected term (in years) | 4.1 | 4.3 | 3.9\nExpected volatility | 63 | % | 59 | % | 69 | %\nDividend yield | 0.0 | % | 0.0 | % | 0.0 | %\nGrant date fair value per share (1) | $ | 114.51 | $ | 128.02 | $ | 72.05"
+  },
+  {
+    "id": "tesla_2023.pdf_p79_t1",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 79,
+    "years_detected": [
+      "2022",
+      "2021",
+      "2020",
+      "2018"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 79\nYears: 2022, 2021, 2020, 2018\n\nTotal Annualized Revenue | Annualized Adjusted EBITDA\nMilestone\n(in billions) | Achievement Status | Milestone\n(in billions) | Achievement Status\n$ | 2022: 20.0 | 2021: Achieved | 2020: 1.5 | 2018: Achieved\n$ | 2022: 35.0 | 2021: Achieved | 2020: 3.0 | 2018: Achieved\n$ | 2022: 55.0 | 2021: Achieved | 2020: 4.5 | 2018: Achieved\n$ | 2022: 75.0 | 2021: Achieved (1) | 2020: 6.0 | 2018: Achieved\n$ | 2022: 100.0 | 2021: - | 2020: 8.0 | 2018: Achieved\n$ | 2022: 125.0 | 2021: - | 2020: 10.0 | 2018: Achieved\n$ | 2022: 150.0 | 2021: - | 2020: 12.0 | 2018: Achieved\n$ | 2022: 175.0 | 2021: - | 2020: 14.0 | 2018: Achieved"
+  },
+  {
+    "id": "tesla_2023.pdf_p80_t0",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 80,
+    "years_detected": [
+      "2018",
+      "2022",
+      "2021",
+      "2020"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 80\nYears: 2018, 2022, 2021, 2020\n\nYear Ended December 31,\n2022 | 2021 | 2020\nCost of revenues | $ | 594 | $ | 421 | $ | 281\nResearch and development | 536 | 448 | 346\nSelling, general and administrative | 430 | 1,252 | 1,107\nTotal | $ | 1,560 | $ | 2,121 | $ | 1,734"
+  },
+  {
+    "id": "tesla_2023.pdf_p81_t0",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 81,
+    "years_detected": [
+      "2022",
+      "2021",
+      "2020",
+      "2006"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 81\nYears: 2022, 2021, 2020, 2006\n\nYear Ended December 31,\n2022 | 2021 | 2020\nDomestic | 2022: 5,524 | 2021: (130 | 2020: ) | 2006: (198\nNoncontrolling interest and redeemable\nnoncontrolling interest | 31 | 125 | 141\nForeign | 8,164 | 6,348 | 1,211\nIncome before income taxes | $ | 13,719 | $ | 6,343 | $ | 1,154"
+  },
+  {
+    "id": "tesla_2023.pdf_p81_t1",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 81,
+    "years_detected": [
+      "2022",
+      "2021",
+      "2020",
+      "2006"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 81\nYears: 2022, 2021, 2020, 2006\n\nYear Ended December 31,\n2022 | 2021 | 2020\nCurrent:\nFederal | $ | \u2014 | $ | \u2014 | $ | \u2014\nState | 62 | 9 | 4\nForeign | 1,266 | 839 | 248\nTotal current | 1,328 | 848 | 252\nDeferred:\nFederal | 26 | \u2014 | \u2014\nState | 1 | \u2014 | \u2014\nForeign | 2022: (223 | 2021: ) | 2020: (149 | 2006: )\nTotal deferred | 2022: (196 | 2021: ) | 2020: (149 | 2006: )\nTotal provision for income taxes | $ | 1,132 | $ | 699 | $ | 292"
+  },
+  {
+    "id": "tesla_2023.pdf_p81_t2",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 81,
+    "years_detected": [
+      "2022",
+      "2021",
+      "2020",
+      "2006"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 81\nYears: 2022, 2021, 2020, 2006\n\nDecember 31, | December 31,\n2022 | 2021\nDeferred tax assets:\nNet operating loss carry-forwards | $ | 4,486 | $ | 7,607\nResearch and development credits | 1,184 | 923\nOther tax credits and attributes | 217 | 335\nDeferred revenue | 751 | 546\nInventory and warranty reserves | 819 | 377\nStock-based compensation | 185 | 115\nOperating lease right-of-use liabilities | 554 | 430\nCapitalized research and development costs | 693 | \u2014\nDeferred GILTI tax assets | 466 | 556\nAccruals and others | 178 | 191\nTotal deferred tax assets | 9,533 | 11,080\nValuation allowance | 2022: (7,349 | 2021: ) | 2020: (9,074 | 2006: )\nDeferred tax assets, net of valuation allowance | 2,184 | 2,006\nDeferred tax liabilities:\nDepreciation and amortization | 2022: (1,178 | 2021: ) | 2020: (1,279 | 2006: )\nInvestment in certain financing funds | 2022: (238 | 2021: ) | 2020: (209 | 2006: )\nOperating lease right-of-use assets | 2022: (506 | 2021: ) | 2020: (391 | 2006: )\nDeferred revenue | \u2014 | (49 | )\nOther | 2022: (15 | 2021: ) | 2020: (13 | 2006: )\nTotal deferred tax liabilities | 2022: (1,937 | 2021: ) | 2020: (1,941 | 2006: )\nDeferred tax assets (liabilities), net of valuation allowance | $ | 247 | $ | 65"
+  },
+  {
+    "id": "tesla_2023.pdf_p82_t0",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 82,
+    "years_detected": [
+      "2022",
+      "2021",
+      "2020",
+      "2023",
+      "2024",
+      "2033"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 82\nYears: 2022, 2021, 2020, 2023, 2024, 2033\n\nYear Ended December 31,\n2022 | 2021 | 2020\nTax at statutory federal rate | $ | 2,881 | $ | 1,332 | $ | 242\nState tax, net of federal benefit | 51 | 6 | 4\nNondeductible executive compensations | 14 | 201 | 184\nOther nondeductible expenses | 89 | 67 | 52\nExcess tax benefits related to stock based\ncompensation | 2022: (745 | 2021: ) | 2020: (7,123 | 2023: ) | 2024: (666 | 2033: )\nForeign income rate differential | (923 | ) | (668 | ) | 33\nU.S. tax credits | 2022: (276 | 2021: ) | 2020: (328 | 2023: ) | 2024: (181 | 2033: )\nNoncontrolling interests and redeemable\nnoncontrolling interests adjustment | 42 | 11 | 5\nGILTI inclusion | 1,279 | 1,008 | 133\nUnrecognized tax benefits | 252 | 28 | 1\nChange in valuation allowance | (1,532 | ) | 6,165 | 485\nProvision for income taxes | $ | 1,132 | $ | 699 | $ | 292"
+  },
+  {
+    "id": "tesla_2023.pdf_p83_t0",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 83,
+    "years_detected": [
+      "2022",
+      "2019",
+      "2020",
+      "2021",
+      "2015",
+      "2018"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 83\nYears: 2022, 2019, 2020, 2021, 2015, 2018\n\nDecember 31, 2019 | $ | 273\nIncreases in balances related to prior year tax positions | 66\nIncreases in balances related to current year tax\npositions | 41\nDecember 31, 2020 | 380\nIncreases in balances related to prior year tax positions | 117\nDecreases in balances related to prior year tax positions | (90 | )\nIncreases in balances related to current year tax\npositions | 124\nDecember 31, 2021 | 531\nIncreases in balances related to prior year tax positions | 136\nDecreases in balances related to prior year tax positions | (12 | )\nIncreases in balances related to current year tax positions | 222\nDecreases in balances related to expiration of the statute of limitations | (7 | )\nDecember 31, 2022 | $ | 870"
+  },
+  {
+    "id": "tesla_2023.pdf_p87_t0",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 87,
+    "years_detected": [
+      "2022",
+      "2021",
+      "2093",
+      "2020"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 87\nYears: 2022, 2021, 2093, 2020\n\nDecember 31, | December 31,\n2022 | 2021\nAssets\nCurrent assets\nCash and cash equivalents | $ | 68 | $ | 87\nAccounts receivable, net | 22 | 24\nPrepaid expenses and other current assets | 274 | 152\nTotal current assets | 364 | 263\nSolar energy systems, net | 4,060 | 4,515\nOther non-current assets | 404 | 276\nTotal assets | $ | 4,828 | $ | 5,054\nLiabilities\nCurrent liabilities\nAccrued liabilities and other | $ | 69 | $ | 74\nDeferred revenue | 10 | 11\nCurrent portion of debt and finance leases | 1,013 | 1,031\nTotal current liabilities | 1,092 | 1,116\nDeferred revenue, net of current portion | 149 | 161\nDebt and finance leases, net of current portion | 971 | 2,093\nOther long-term liabilities | 3 | 11\nTotal liabilities | $ | 2,215 | $ | 3,381"
+  },
+  {
+    "id": "tesla_2023.pdf_p88_t0",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 88,
+    "years_detected": [
+      "2020",
+      "2012",
+      "2021",
+      "2022"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 88\nYears: 2020, 2012, 2021, 2022\n\nYear Ended December 31,\n2022 | 2021 | 2020\nAutomotive segment\nRevenues | $ | 77,553 | $ | 51,034 | $ | 29,542\nGross profit | $ | 20,565 | $ | 13,735 | $ | 6,612\nEnergy generation and storage segment\nRevenues | $ | 3,909 | $ | 2,789 | $ | 1,994\nGross profit | 2020: 288 | 2012: (129 | 2021: ) | 2022: 18"
+  },
+  {
+    "id": "tesla_2023.pdf_p88_t1",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 88,
+    "years_detected": [
+      "2020",
+      "2012",
+      "2021",
+      "2022"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 88\nYears: 2020, 2012, 2021, 2022\n\nYear Ended December 31,\n2022 | 2021 | 2020\nUnited States | $ | 40,553 | $ | 23,973 | $ | 15,207\nChina | 18,145 | 13,844 | 6,662\nOther | 22,764 | 16,006 | 9,667\nTotal | $ | 81,462 | $ | 53,823 | $ | 31,536"
+  },
+  {
+    "id": "tesla_2023.pdf_p88_t2",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 88,
+    "years_detected": [
+      "2020",
+      "2012",
+      "2021",
+      "2022"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 88\nYears: 2020, 2012, 2021, 2022\n\nDecember 31, | December 31,\n2022 | 2021\nUnited States | $ | 21,667 | $ | 19,026\nGermany | 3,547 | 2,606\nChina | 2,978 | 2,415\nOther international | 845 | 602\nTotal | $ | 29,037 | $ | 24,649"
+  },
+  {
+    "id": "tesla_2023.pdf_p89_t0",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 89,
+    "years_detected": [
+      "2022",
+      "2021"
+    ],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 89\nYears: 2022, 2021\n\nDecember 31, | December 31,\n2022 | 2021\nAutomotive | 2022: 10,996 | 2021: 4,978\nEnergy generation and storage | 2022: 1,843 | 2021: 779\nTotal | 2022: 12,839 | 2021: 5,757"
+  },
+  {
+    "id": "tesla_2023.pdf_p138_t0",
+    "type": "table",
+    "filing_id": "11",
+    "company": "Tesla",
+    "year": 2023,
+    "source": "tesla_2023.pdf",
+    "page": 138,
+    "years_detected": [],
+    "text": "[TABLE]\nCompany: Tesla\nFilingYear: 2023\nSource: tesla_2023.pdf\nPage: 138\nYears: N/A\n\nLevel | Rating | Applicable Rate | Commitment Fee Rate\nTerm Benchmark\nSpread/SONIA Spread | ABR Spread\nI | \u2265 A or A2 | 77.5 bps | 0.0 bps | 5.0 bps\nII | A- or A3 | 90.0 bps | 0.0 bps | 7.5 bps\nIII | BBB+ or Baa1 | 102.5 bps | 2.5 bps | 10.0 bps\nIV | BBB or Baa2 | 115.0 bps | 15.0 bps | 12.5 bps\nV | BBB- or Baa3 | 127.5 bps | 27.5 bps | 15.0 bps\nVI | BB+ or Ba1 | 152.5 bps | 52.5 bps | 25.0 bps\nVII | < BB or Ba2 | 177.5 bps | 77.5 bps | 27.5 bps"
+  }
+]

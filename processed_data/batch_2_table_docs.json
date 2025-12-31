@@ -1,0 +1,2916 @@
+[
+  {
+    "id": "apple_2021.pdf_p3_t0",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 3,
+    "years_detected": [
+      "2021"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 3\nYears: 2021\n\nItem 1. | Business | 1"
+  },
+  {
+    "id": "apple_2021.pdf_p3_t1",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 3,
+    "years_detected": [
+      "2021"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 3\nYears: 2021\n\nItem 1B. | Unresolved Staff Comments | 17"
+  },
+  {
+    "id": "apple_2021.pdf_p3_t2",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 3,
+    "years_detected": [
+      "2021"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 3\nYears: 2021\n\nItem 3. | Legal Proceedings | 17"
+  },
+  {
+    "id": "apple_2021.pdf_p3_t3",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 3,
+    "years_detected": [
+      "2021"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 3\nYears: 2021\n\nItem 5. | Market for Registrant\u2019s Common Equity, Related Stockholder Matters and Issuer Purchases of Equity Securities | 18\nItem 6. | [Reserved] | 19\nItem 7. | Management\u2019s Discussion and Analysis of Financial Condition and Results of Operations | 20\nItem 7A. | Quantitative and Qualitative Disclosures About Market Risk | 26\nItem 8. | Financial Statements and Supplementary Data | 28\nItem 9. | Changes in and Disagreements with Accountants on Accounting and Financial Disclosure | 55\nItem 9A. | Controls and Procedures | 55\nItem 9B. | Other Information | 56\nItem 9C. | Disclosure Regarding Foreign Jurisdictions that Prevent Inspections | 56"
+  },
+  {
+    "id": "apple_2021.pdf_p3_t4",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 3,
+    "years_detected": [
+      "2021"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 3\nYears: 2021\n\nItem 10. | Directors, Executive Officers and Corporate Governance | 56"
+  },
+  {
+    "id": "apple_2021.pdf_p3_t5",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 3,
+    "years_detected": [
+      "2021"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 3\nYears: 2021\n\nItem 12. | Security Ownership of Certain Beneficial Owners and Management and Related Stockholder Matters | 56"
+  },
+  {
+    "id": "apple_2021.pdf_p3_t6",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 3,
+    "years_detected": [
+      "2021"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 3\nYears: 2021\n\nItem 14. | Principal Accountant Fees and Services | 56"
+  },
+  {
+    "id": "apple_2021.pdf_p3_t7",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 3,
+    "years_detected": [
+      "2021"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 3\nYears: 2021\n\nItem 15. | Exhibit and Financial Statement Schedules | 57"
+  },
+  {
+    "id": "apple_2021.pdf_p21_t0",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 21,
+    "years_detected": [
+      "2021"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 21\nYears: 2021\n\nOpen market and privately negotiated purchases | 59,216 | $ | 143.54 | 59,216\nAugust 1, 2021 to August 28, 2021:\nMay 2021 ASR | 4,921 | (2) | 4,921\nOpen market and privately negotiated purchases | 42,343 | $ | 147.61 | 42,343\nAugust 29, 2021 to September 25, 2021:\nOpen market and privately negotiated purchases | 35,041 | $ | 149.81 | 35,041\nTotal | 141,521 | $ | 60,851"
+  },
+  {
+    "id": "apple_2021.pdf_p22_t0",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 22,
+    "years_detected": [
+      "2021",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 22\nYears: 2021, 2016, 2017, 2018, 2019, 2020\n\nS&P 500 Index | 2021: 100 | 2016: 119 | 2017: 140 | 2018: 146 | 2019: 168 | 2020: 218\nS&P Information Technology Index | 2021: 100 | 2016: 129 | 2017: 169 | 2018: 184 | 2019: 271 | 2020: 349\nDow Jones U.S. Technology Supersector Index | 2021: 100 | 2016: 128 | 2017: 168 | 2018: 178 | 2019: 265 | 2020: 362"
+  },
+  {
+    "id": "apple_2021.pdf_p24_t0",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 24,
+    "years_detected": [
+      "2021",
+      "2020",
+      "2019"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 24\nYears: 2021, 2020, 2019\n\niPhone (1) | 2021: 191,973 | 2020: 39 | 2019: 137,781\nMac (1) | 2021: 35,190 | 2020: 23 | 2019: 28,622\niPad (1) | 2021: 31,862 | 2020: 34 | 2019: 23,724\nWearables, Home and Accessories (1)(2) | 2021: 38,367 | 2020: 25 | 2019: 30,620\nServices (3) | 2021: 68,425 | 2020: 27 | 2019: 53,768\nTotal net sales | 2021: 365,817 | 2020: 33 | 2019: 274,515"
+  },
+  {
+    "id": "apple_2021.pdf_p25_t0",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 25,
+    "years_detected": [
+      "2021",
+      "2020",
+      "2019"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 25\nYears: 2021, 2020, 2019\n\nAmericas | 2021: 153,306 | 2020: 23 | 2019: 124,556\nEurope | 2021: 89,307 | 2020: 30 | 2019: 68,640\nGreater China | 2021: 68,366 | 2020: 70 | 2019: 40,308\nJapan | 2021: 28,482 | 2020: 33 | 2019: 21,418\nRest of Asia Pacific | 2021: 26,356 | 2020: 35 | 2019: 19,593\nTotal net sales | 2021: 365,817 | 2020: 33 | 2019: 274,515"
+  },
+  {
+    "id": "apple_2021.pdf_p26_t0",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 26,
+    "years_detected": [
+      "2021",
+      "2020",
+      "2019"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 26\nYears: 2021, 2020, 2019\n\nProducts | 2021: 105,126 | 2020: 69,461 | 2019: 68,887\nServices | 2021: 47,710 | 2020: 35,495 | 2019: 29,505\nTotal gross margin | 2021: 152,836 | 2020: 104,956 | 2019: 98,392"
+  },
+  {
+    "id": "apple_2021.pdf_p26_t1",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 26,
+    "years_detected": [
+      "2021",
+      "2020",
+      "2019"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 26\nYears: 2021, 2020, 2019\n\nProducts | 2021: 35.3 | 2020: 31.5 | 2019: 32.2\nServices | 2021: 69.7 | 2020: 66.0 | 2019: 63.7\nTotal gross margin percentage | 2021: 41.8 | 2020: 38.2 | 2019: 37.8"
+  },
+  {
+    "id": "apple_2021.pdf_p26_t2",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 26,
+    "years_detected": [
+      "2021",
+      "2020",
+      "2019"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 26\nYears: 2021, 2020, 2019\n\nPercentage of total net sales | 2021: 6 | 2020: 7 | 2019: 6\nSelling, general and administrative | 2021: $ 21,973 | 2020: 10 | 2019: 19,916\nPercentage of total net sales | 2021: 6 | 2020: 7 | 2019: 7\nTotal operating expenses | 2021: $ 43,887 | 2020: 13 | 2019: 38,668\nPercentage of total net sales | 2021: 12 | 2020: 14 | 2019: 13"
+  },
+  {
+    "id": "apple_2021.pdf_p27_t0",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 27,
+    "years_detected": [
+      "2021",
+      "2020",
+      "2019"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 27\nYears: 2021, 2020, 2019\n\nInterest expense | 2021: (2,645) | 2020: (2,873) | 2019: (3,576)\nOther income/(expense), net | 2021: 60 | 2020: (87) | 2019: 422\nTotal other income/(expense), net | 2021: 258 | 2020: (68) | 2019: 803"
+  },
+  {
+    "id": "apple_2021.pdf_p27_t1",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 27,
+    "years_detected": [
+      "2021",
+      "2020",
+      "2019"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 27\nYears: 2021, 2020, 2019\n\nEffective tax rate | 2021: 13.3 | 2020: 14.4 | 2019: 15.9\nStatutory federal income tax rate | 2021: 21 | 2020: 21 | 2019: 21"
+  },
+  {
+    "id": "apple_2021.pdf_p31_t0",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 31,
+    "years_detected": [
+      "2021",
+      "2020",
+      "2019"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 31\nYears: 2021, 2020, 2019\n\nConsolidated Statements of Comprehensive Income for the years ended September 25, 2021, September 26, 2020 and September 28, 2019 | 30\nConsolidated Balance Sheets as of September 25, 2021 and September 26, 2020\nConsolidated Statements of Shareholders\u2019 Equity for the years ended September 25, 2021, September 26, 2020 and September 28, 2019 | 32\nConsolidated Statements of Cash Flows for the years ended September 25, 2021, September 26, 2020 and September 28, 2019\nNotes to Consolidated Financial Statements | 34\nReports of Independent Registered Public Accounting Firm"
+  },
+  {
+    "id": "apple_2021.pdf_p32_t0",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 32,
+    "years_detected": [
+      "2021",
+      "2020",
+      "2019"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 32\nYears: 2021, 2020, 2019\n\nProducts | 2021: 297,392 | 2020: 220,747 | 2019: 213,883\nServices | 2021: 68,425 | 2020: 53,768 | 2019: 46,291\nTotal net sales | 2021: 365,817 | 2020: 274,515 | 2019: 260,174\nCost of sales:\nProducts | 2021: 192,266 | 2020: 151,286 | 2019: 144,996\nServices | 2021: 20,715 | 2020: 18,273 | 2019: 16,786\nTotal cost of sales | 2021: 212,981 | 2020: 169,559 | 2019: 161,782\nGross margin | 2021: 152,836 | 2020: 104,956 | 2019: 98,392\nOperating expenses:\nResearch and development | 2021: 21,914 | 2020: 18,752 | 2019: 16,217\nSelling, general and administrative | 2021: 21,973 | 2020: 19,916 | 2019: 18,245\nTotal operating expenses | 2021: 43,887 | 2020: 38,668 | 2019: 34,462\nOperating income | 2021: 108,949 | 2020: 66,288 | 2019: 63,930\nOther income/(expense), net | 2021: 258 | 2020: 803 | 2019: 1,807\nIncome before provision for income taxes | 2021: 109,207 | 2020: 67,091 | 2019: 65,737\nProvision for income taxes | 2021: 14,527 | 2020: 9,680 | 2019: 10,481\nNet income | 2021: $ 94,680 | 2020: 57,411 | 2019: 55,256\nEarnings per share:\nBasic | 2021: 5.67 | 2020: 3.31 | 2019: 2.99\nDiluted | 2021: $ 5.61 | 2020: 3.28 | 2019: 2.97\nShares used in computing earnings per share:\nBasic | 2021: 16,701,272 | 2020: 17,352,119 | 2019: 18,471,336\nDiluted | 17,528,214 | 18,595,651"
+  },
+  {
+    "id": "apple_2021.pdf_p33_t0",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 33,
+    "years_detected": [
+      "2021",
+      "2020",
+      "2019"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 33\nYears: 2021, 2020, 2019\n\nOther comprehensive income/(loss):\nChange in foreign currency translation, net of tax | 2021: 501 | 2020: 88 | 2019: (408)\nChange in unrealized gains/losses on derivative instruments, net of tax:\nChange in fair value of derivative instruments | 2021: 32 | 2020: 79 | 2019: (661)\nAdjustment for net (gains)/losses realized and included in net income | 2021: 1,003 | 2020: (1,264) | 2019: 23\nTotal change in unrealized gains/losses on derivative instruments | 2021: 1,035 | 2020: (1,185) | 2019: (638)\nChange in unrealized gains/losses on marketable debt securities, net of tax:\nChange in fair value of marketable debt securities | 2021: (694) | 2020: 1,202 | 2019: 3,802\nAdjustment for net (gains)/losses realized and included in net income | 2021: (273) | 2020: (63) | 2019: 25\nTotal change in unrealized gains/losses on marketable debt securities | 2021: (967) | 2020: 1,139 | 2019: 3,827\nTotal other comprehensive income/(loss) | 2021: 569 | 2020: 42 | 2019: 2,781\nTotal comprehensive income | 2021: 95,249 | 2020: 57,453 | 2019: 58,037"
+  },
+  {
+    "id": "apple_2021.pdf_p34_t0",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 34,
+    "years_detected": [
+      "2021",
+      "2020"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 34\nYears: 2021, 2020\n\nASSETS:\nCurrent assets:\nCash and cash equivalents | 2021: 34,940 | 2020: 38,016\nMarketable securities | 2021: 27,699 | 2020: 52,927\nAccounts receivable, net | 2021: 26,278 | 2020: 16,120\nInventories | 2021: 6,580 | 2020: 4,061\nVendor non-trade receivables | 2021: 25,228 | 2020: 21,325\nOther current assets | 2021: 14,111 | 2020: 11,264\nTotal current assets | 2021: 134,836 | 2020: 143,713\nNon-current assets:\nMarketable securities | 2021: 127,877 | 2020: 100,887\nProperty, plant and equipment, net | 2021: 39,440 | 2020: 36,766\nOther non-current assets | 2021: 48,849 | 2020: 42,522\nTotal non-current assets | 2021: 216,166 | 2020: 180,175\nTotal assets | 2021: 351,002 | 2020: 323,888\nLIABILITIES AND SHAREHOLDERS\u2019 EQUITY:\nCurrent liabilities:\nAccounts payable | 2021: 54,763 | 2020: 42,296\nOther current liabilities | 2021: 47,493 | 2020: 42,684\nDeferred revenue | 2021: 7,612 | 2020: 6,643\n6,000 | 4,996\nTerm debt | 2021: 9,613 | 2020: 8,773\nTotal current liabilities | 2021: 125,481 | 2020: 105,392\nNon-current liabilities:\nTerm debt | 2021: 109,106 | 2020: 98,667\nOther non-current liabilities | 2021: 53,325 | 2020: 54,490\nTotal non-current liabilities | 2021: 162,431 | 2020: 153,157\nTotal liabilities | 2021: 287,912 | 2020: 258,549\nCommitments and contingencies\nShareholders\u2019 equity:\nCommon stock and additional paid-in capital, $0.00001 par value: 50,400,000 shares authorized; 16,426,786\nand 16,976,763 shares issued and outstanding, respectively | 2021: 57,365 | 2020: 50,779\nRetained earnings | 2021: 5,562 | 2020: 14,966\nAccumulated other comprehensive income/(loss) | 2021: 163 | 2020: (406)\nTotal shareholders\u2019 equity | 2021: 63,090 | 2020: 65,339\nTotal liabilities and shareholders\u2019 equity | 2021: 351,002 | 2020: 323,888"
+  },
+  {
+    "id": "apple_2021.pdf_p35_t0",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 35,
+    "years_detected": [
+      "2021",
+      "2020",
+      "2019",
+      "2002"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 35\nYears: 2021, 2020, 2019, 2002\n\nCommon stock and additional paid-in capital:\nBeginning balances | 50,779 | 45,174 | 40,201\nCommon stock issued | 1,105 | 880 | 781\nCommon stock withheld related to net share settlement of equity awards | (2,627) | (2,250) | (2,002)\nShare-based compensation | 8,108 | 6,975 | 6,194\nEnding balances | 57,365 | 50,779 | 45,174\nRetained earnings:\nBeginning balances | 14,966 | 45,898 | 70,400\nNet income | 94,680 | 57,411 | 55,256\nDividends and dividend equivalents declared | (14,431) | (14,087) | (14,129)\nCommon stock withheld related to net share settlement of equity awards | (4,151) | (1,604) | (1,029)\nCommon stock repurchased | (85,502) | (72,516) | (67,101)\nCumulative effects of changes in accounting principles | \u2014 | (136) | 2,501\nEnding balances | 5,562 | 14,966 | 45,898\nAccumulated other comprehensive income/(loss):\nBeginning balances | (406) | (584) | (3,454)\nOther comprehensive income/(loss) | 569 | 42 | 2,781\nCumulative effects of changes in accounting principles | \u2014 | 136 | 89\nEnding balances | 163 | (406) | (584)\nTotal shareholders\u2019 equity, ending balances | $ | 63,090 | $ | 65,339 | $ | 90,488\nDividends and dividend equivalents declared per share or RSU | $ | 0.85 | $ | 0.795 | $ | 0.75"
+  },
+  {
+    "id": "apple_2021.pdf_p36_t0",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 36,
+    "years_detected": [
+      "2021",
+      "2020",
+      "2019",
+      "2081"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 36\nYears: 2021, 2020, 2019, 2081\n\nOperating activities:\nNet income | 94,680 | 57,411 | 55,256\nAdjustments to reconcile net income to cash generated by operating activities:\nDepreciation and amortization | 11,284 | 11,056 | 12,547\nShare-based compensation expense | 7,906 | 6,829 | 6,068\nDeferred income tax benefit | (4,774) | (215) | (340)\nOther | (147) | (97) | (652)\nChanges in operating assets and liabilities:\nAccounts receivable, net | (10,125) | 6,917 | 245\nInventories | (2,642) | (127) | (289)\nVendor non-trade receivables | (3,903) | 1,553 | 2,931\nOther current and non-current assets | (8,042) | (9,588) | 873\nAccounts payable | 12,326 | (4,062) | (1,923)\nDeferred revenue | 1,676 | 2,081 | (625)\nOther current and non-current liabilities | 5,799 | 8,916 | (4,700)\nCash generated by operating activities | 104,038 | 80,674 | 69,391\nInvesting activities:\nPurchases of marketable securities | (109,558) | (114,938) | (39,630)\nProceeds from maturities of marketable securities | 59,023 | 69,918 | 40,102\nProceeds from sales of marketable securities | 47,460 | 50,473 | 56,988\nPayments for acquisition of property, plant and equipment | (11,085) | (7,309) | (10,495)\nPayments made in connection with business acquisitions, net | (33) | (1,524) | (624)\nPurchases of non-marketable securities | (131) | (210) | (1,001)\nProceeds from non-marketable securities | 387 | 92 | 1,634\nOther | (608) | (791) | (1,078)\nCash generated by/(used in) investing activities | (14,545) | (4,289) | 45,896\nFinancing activities:\nProceeds from issuance of common stock | 1,105 | 880 | 781\nPayments for taxes related to net share settlement of equity awards | (6,556) | (3,634) | (2,817)\nPayments for dividends and dividend equivalents | (14,467) | (14,081) | (14,119)\nRepurchases of common stock | (85,971) | (72,358) | (66,897)\nProceeds from issuance of term debt, net | 20,393 | 16,091 | 6,963\nRepayments of term debt | (8,750) | (12,629) | (8,805)\nProceeds from/(Repayments of) commercial paper, net | 1,022 | (963) | (5,977)\nOther | (129) | (126) | (105)\nCash used in financing activities | (93,353) | (86,820) | (90,976)\nIncrease/(Decrease) in cash, cash equivalents and restricted cash | (3,860) | (10,435) | 24,311\nCash, cash equivalents and restricted cash, ending balances | $ | 35,929 | $ | 39,789 | $ | 50,224\nSupplemental cash flow disclosure:\nCash paid for income taxes, net | $ | 25,385 | $ | 9,501 | $ | 15,263\nCash paid for interest | $ | 2,687 | $ | 3,002 | $ | 3,423"
+  },
+  {
+    "id": "apple_2021.pdf_p37_t0",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 37,
+    "years_detected": [
+      "2021",
+      "2020",
+      "2019"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 37\nYears: 2021, 2020, 2019\n\nNet income | 2021: 94,680 | 2020: 57,411 | 2019: 55,256\nDenominator:\nWeighted-average basic shares outstanding | 2021: 16,701,272 | 2020: 17,352,119 | 2019: 18,471,336\nEffect of dilutive securities | 2021: 163,647 | 2020: 176,095 | 2019: 124,315\nWeighted-average diluted shares | 2021: 16,864,919 | 2020: 17,528,214 | 2019: 18,595,651\nBasic earnings per share | 2021: $ 5.67 | 2020: 3.31 | 2019: 2.99\nDiluted earnings per share | 2021: 5.61 | 2020: 3.28 | 2019: 2.97"
+  },
+  {
+    "id": "apple_2021.pdf_p40_t0",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 40,
+    "years_detected": [
+      "2021",
+      "2020",
+      "2019",
+      "2018"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 40\nYears: 2021, 2020, 2019, 2018\n\nMac (1) | 35,190 | 28,622 | 25,740\niPad (1) | 31,862 | 23,724 | 21,280\nWearables, Home and Accessories (1)(2) | 38,367 | 30,620 | 24,482\nServices (3) | 68,425 | 53,768 | 46,291\nTotal net sales (4) | $ | 365,817 | $ | 274,515 | $ | 260,174"
+  },
+  {
+    "id": "apple_2021.pdf_p41_t0",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 41,
+    "years_detected": [
+      "2021",
+      "2020",
+      "2009"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 41\nYears: 2021, 2020, 2009\n\nLevel 1 (1):\nMoney market funds | 2021: 9,608 | 2020: \u2014 | 2009: \u2014\nMutual funds | 2021: 175 | 2020: 11 | 2009: (1)\nSubtotal | 2021: 9,783 | 2020: 11 | 2009: (1)\nLevel 2 (2):\nEquity securities | 2021: 1,527 | 2020: \u2014 | 2009: (564)\nU.S. Treasury securities | 2021: 22,878 | 2020: 102 | 2009: (77)\nU.S. agency securities | 2021: 8,949 | 2020: 2 | 2009: (64)\nNon-U.S. government securities | 2021: 20,201 | 2020: 211 | 2009: (101)\nCertificates of deposit and time deposits | 2021: 1,300 | 2020: \u2014 | 2009: \u2014\nCommercial paper | 2021: 2,639 | 2020: \u2014 | 2009: \u2014\nCorporate debt securities | 2021: 83,883 | 2020: 1,242 | 2009: (267)\nMunicipal securities | 2021: 967 | 2020: 14 | 2009: \u2014\nMortgage- and asset-backed securities | 2021: 20,529 | 2020: 171 | 2009: (124)\nSubtotal | 2021: 162,873 | 2020: 1,742 | 2009: (1,197)\nTotal (3) | 2021: 189,961 | 2020: 1,753 | 2009: (1,198)"
+  },
+  {
+    "id": "apple_2021.pdf_p41_t1",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 41,
+    "years_detected": [
+      "2021",
+      "2020",
+      "2009"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 41\nYears: 2021, 2020, 2009\n\nLevel 1 (1): Money market funds | 2021: 2,171 | 2020: \u2014 | 2009: \u2014\nLevel 2 (2):\nU.S. Treasury securities | 2021: 28,439 | 2020: 331 | 2009: \u2014\nU.S. agency securities | 2021: 8,604 | 2020: 8 | 2009: \u2014\nNon-U.S. government securities | 2021: 19,361 | 2020: 275 | 2009: (186)\nCertificates of deposit and time deposits | 2021: 10,399 | 2020: \u2014 | 2009: \u2014\nCommercial paper | 2021: 11,226 | 2020: \u2014 | 2009: \u2014\nCorporate debt securities | 2021: 76,937 | 2020: 1,834 | 2009: (175)\nMunicipal securities | 2021: 1,001 | 2020: 22 | 2009: \u2014\nMortgage- and asset-backed securities | 2021: 13,520 | 2020: 314 | 2009: (24)\nSubtotal | 2021: 169,487 | 2020: 2,784 | 2009: (385)\nTotal (3) | 2021: 189,431 | 2020: 2,784 | 2009: (385)"
+  },
+  {
+    "id": "apple_2021.pdf_p42_t0",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 42,
+    "years_detected": [
+      "2021",
+      "2020",
+      "2019"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 42\nYears: 2021, 2020, 2019\n\nDue after 5 years through 10 years | 23,915\nDue after 10 years | 20,207\nTotal fair value | $ | 127,877"
+  },
+  {
+    "id": "apple_2021.pdf_p42_t1",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 42,
+    "years_detected": [
+      "2021",
+      "2020",
+      "2019"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 42\nYears: 2021, 2020, 2019\n\nForeign exchange contracts | $ | 76,475 | $ | 57,410\nInterest rate contracts | $ | 16,875 | $ | 20,700\nDerivative instruments not designated as accounting hedges:\nForeign exchange contracts | $ | 126,918 | $ | 88,636"
+  },
+  {
+    "id": "apple_2021.pdf_p43_t0",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 43,
+    "years_detected": [
+      "2021",
+      "2020",
+      "2019"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 43\nYears: 2021, 2020, 2019\n\nCurrent and non-current marketable securities | $ | 15,954 | $ | 16,270\nCurrent and non-current term debt | $ | (17,857) | $ | (21,033)"
+  },
+  {
+    "id": "apple_2021.pdf_p43_t1",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 43,
+    "years_detected": [
+      "2021",
+      "2020",
+      "2019"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 43\nYears: 2021, 2020, 2019\n\nMachinery, equipment and internal-use software | 78,659 | 75,291\nLeasehold improvements | 11,023 | 10,283\nGross property, plant and equipment | 109,723 | 103,526\nAccumulated depreciation and amortization | (70,283) | (66,760)\nTotal property, plant and equipment, net | $ | 39,440 | $ | 36,766"
+  },
+  {
+    "id": "apple_2021.pdf_p43_t2",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 43,
+    "years_detected": [
+      "2021",
+      "2020",
+      "2019"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 43\nYears: 2021, 2020, 2019\n\nOther non-current liabilities | 28,636 | 26,320\nTotal other non-current liabilities | $ | 53,325 | $ | 54,490"
+  },
+  {
+    "id": "apple_2021.pdf_p44_t0",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 44,
+    "years_detected": [
+      "2021",
+      "2020",
+      "2019",
+      "2017"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 44\nYears: 2021, 2020, 2019, 2017\n\nInterest expense | 2021: (2,645 | 2020: ) | 2019: (2,873) | 2017: (3,576)\nOther income/(expense), net | 60 | (87) | 422\nTotal other income/(expense), net | $ | 258 | $ | 803 | $ 1,807"
+  },
+  {
+    "id": "apple_2021.pdf_p44_t1",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 44,
+    "years_detected": [
+      "2021",
+      "2020",
+      "2019",
+      "2017"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 44\nYears: 2021, 2020, 2019, 2017\n\nCurrent | $ | 8,257 | $ | 6,306 | $ 6,384\nDeferred | (7,176) | (3,619) | (2,939)\nTotal | 1,081 | 2,687 | 3,445\nState:\nCurrent | 1,620 | 455 | 475\nDeferred | (338) | 21 | (67)\nTotal | 1,282 | 476 | 408\nForeign:\nCurrent | 9,424 | 3,134 | 3,962\nDeferred | 2,740 | 3,383 | 2,666\nTotal | 12,164 | 6,517 | 6,628\nProvision for income taxes | $ | 14,527 | $ | 9,680 | $ 10,481"
+  },
+  {
+    "id": "apple_2021.pdf_p44_t2",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 44,
+    "years_detected": [
+      "2021",
+      "2020",
+      "2019",
+      "2017"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 44\nYears: 2021, 2020, 2019, 2017\n\nState taxes, net of federal effect | 1,151 | 423 | 423\nImpacts of the U.S. Tax Cuts and Jobs Act of 2017 | \u2014 | (582) | \u2014\nEarnings of foreign subsidiaries | (4,715) | (2,534) | (2,625)\nForeign-derived intangible income deduction | (1,372) | (169) | (149)\nResearch and development credit, net | (1,033) | (728) | (548)\nExcess tax benefits from equity awards | (2,137) | (930) | (639)\nOther | (300) | 111 | 214\nProvision for income taxes | $ | 14,527 | $ | 9,680 | $ 10,481\nEffective tax rate | 13.3 | % | 14.4 | % | 15.9 | %"
+  },
+  {
+    "id": "apple_2021.pdf_p45_t0",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 45,
+    "years_detected": [
+      "2021",
+      "2020",
+      "2038",
+      "2017",
+      "2019",
+      "2015"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 45\nYears: 2021, 2020, 2038, 2017, 2019, 2015\n\nAmortization and depreciation | $ 5,575 | $ | 8,317\nAccrued liabilities and other reserves | 5,895 | 4,934\nLease liabilities | 2,406 | 2,038\nDeferred revenue | 5,399 | 1,638\nTax credit carryforwards | 4,262 | 797\nOther | 1,639 | 1,612\nTotal deferred tax assets | 25,176 | 19,336\nLess: Valuation allowance | (4,903) | (1,041)\nTotal deferred tax assets, net | 20,273 | 18,295\nDeferred tax liabilities:\nMinimum tax on foreign earnings | 4,318 | 7,045\nRight-of-use assets | 2,167 | 1,862\nUnrealized gains | 203 | 526\nOther | 512 | 705\nTotal deferred tax liabilities | 7,200 | 10,138\nNet deferred tax assets | $ 13,073 | $ | 8,157"
+  },
+  {
+    "id": "apple_2021.pdf_p45_t1",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 45,
+    "years_detected": [
+      "2021",
+      "2020",
+      "2038",
+      "2017",
+      "2019",
+      "2015"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 45\nYears: 2021, 2020, 2038, 2017, 2019, 2015\n\nIncreases related to tax positions taken during a prior year | 816 | 454 | 5,845\nDecreases related to tax positions taken during a prior year | (1,402) | (791) | (686)\nIncreases related to tax positions taken during the current year | 1,607 | 1,347 | 1,697\nDecreases related to settlements with taxing authorities | (1,838) | (85) | (852)\nDecreases related to expiration of the statute of limitations | (181) | (69) | (79)\nEnding balances | $ | 15,477 | $ | 16,475 | $ | 15,619"
+  },
+  {
+    "id": "apple_2021.pdf_p46_t0",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 46,
+    "years_detected": [
+      "2021",
+      "2020",
+      "2019",
+      "2016",
+      "2007",
+      "2003"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 46\nYears: 2021, 2020, 2019, 2016, 2007, 2003\n\nOperating leases | Other non-current assets | $ | 10,087 | $ | 8,570\nFinance leases | Property, plant and equipment, net | 861 | 629\nTotal right-of-use assets | $ | 10,948 | $ | 9,199\nLease liabilities:\nOperating leases | Other current liabilities | $ | 1,449 | $ | 1,436\nOther non-current liabilities | 9,506 | 7,745\nFinance leases | Other current liabilities | 79 | 24\nOther non-current liabilities | 769 | 637\nTotal lease liabilities"
+  },
+  {
+    "id": "apple_2021.pdf_p47_t0",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 47,
+    "years_detected": [
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 47\nYears: 2021, 2022, 2023, 2024, 2025, 2026\n\n2023 | 1,560 | 123 | 1,683\n2024 | 1,499 | 99 | 1,598\n2025 | 1,251 | 46 | 1,297\n2026 | 1,061 | 26 | 1,087\nThereafter | 5,187 | 868 | 6,055\nTotal undiscounted liabilities | 12,187 | 1,266 | 13,453\nLess: Imputed interest | (1,232) | (418) | (1,650)\nTotal lease liabilities | $ | 10,955 | $ 848 | $ | 11,803"
+  },
+  {
+    "id": "apple_2021.pdf_p47_t1",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 47,
+    "years_detected": [
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 47\nYears: 2021, 2022, 2023, 2024, 2025, 2026\n\nProceeds from/(Repayments of) commercial paper, net | $ | (357) | $ | 100 | $ | (3,248)\nMaturities greater than 90 days:\nProceeds from commercial paper | 7,946 | 6,185 | 13,874\nRepayments of commercial paper | (6,567) | (7,248) | (16,603)\nProceeds from/(Repayments of) commercial paper, net | 1,379 | (1,063) | (2,729)\nTotal proceeds from/(repayments of) commercial paper, net"
+  },
+  {
+    "id": "apple_2021.pdf_p48_t0",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 48,
+    "years_detected": [
+      "2021",
+      "2020",
+      "2013",
+      "2022",
+      "2060",
+      "2026"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 48\nYears: 2021, 2020, 2013, 2022, 2060, 2026\n\nFloating-rate notes | 2022 | $ | 1,750 | 0.48% \u2013 0.63% | $ | 2,250 | 0.60% \u2013 1.39%\nFixed-rate 0.000% \u2013 4.650% notes | 2022 \u2013 2060 | 95,813 | 0.03% \u2013 4.78% | 103,828 | 0.03% \u2013 4.78%\nSecond quarter 2021 debt issuance:\nFixed-rate 0.700% \u2013 2.800% notes | 2026 \u2013 2061 | 14,000 | 0.75% \u2013 2.81% | \u2014 | \u2014 | %\nFourth quarter 2021 debt issuance:\nFixed-rate 1.400% \u2013 2.850% notes | 2028 \u2013 2061 | 6,500 | 1.43% \u2013 2.86% | \u2014 | \u2014 | %\nTotal term debt | 118,063 | 106,078\nUnamortized premium/(discount) and issuance costs, net | (380) | (314)\nHedge accounting fair value adjustments | 1,036 | 1,676\nLess: Current portion of term debt | (9,613) | (8,773)\nTotal non-current portion of term debt | $ | 109,106 | $ | 98,667"
+  },
+  {
+    "id": "apple_2021.pdf_p48_t1",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 48,
+    "years_detected": [
+      "2021",
+      "2020",
+      "2013",
+      "2022",
+      "2060",
+      "2026"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 48\nYears: 2021, 2020, 2013, 2022, 2060, 2026\n\n$ | 9,583\n2023 | 11,391\n2024 | 10,202\n2025 | 10,914\n2026 | 11,408\nThereafter | 64,565\nTotal term debt | $ | 118,063"
+  },
+  {
+    "id": "apple_2021.pdf_p49_t0",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 49,
+    "years_detected": [
+      "2021",
+      "2020",
+      "2019",
+      "2014",
+      "2003",
+      "2027"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 49\nYears: 2021, 2020, 2019, 2014, 2003, 2027\n\nCommon stock repurchased | (656,340) | (917,270) | (1,380,819)\nCommon stock issued, net of shares withheld for employee taxes | 106,363 | 121,088 | 133,821\nCommon stock outstanding, ending balances | 16,426,786 | 16,976,763 | 17,772,945"
+  },
+  {
+    "id": "apple_2021.pdf_p50_t0",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 50,
+    "years_detected": [
+      "2021",
+      "2020",
+      "2019",
+      "2018"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 50\nYears: 2021, 2020, 2019, 2018\n\nRSUs granted | 147,409 | $ | 53.99\nRSUs vested | (168,350) | $ | 33.80\nRSUs canceled | (21,609) | $ | 40.71\nBalance as of September 28, 2019 | 326,068 | $ | 42.30\nRSUs granted | 156,800 | $ | 59.20\nRSUs vested | (157,743) | $ | 40.29\nRSUs canceled | (14,347) | $ | 48.07\nBalance as of September 26, 2020 | 310,778 | $ | 51.58\nRSUs granted | 89,363 | $ | 116.33\nRSUs vested | (145,766) | $ | 50.71\nRSUs canceled | (13,948) | $ | 68.95\nBalance as of September 25, 2021 | 240,427 | $ | 75.16"
+  },
+  {
+    "id": "apple_2021.pdf_p50_t1",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 50,
+    "years_detected": [
+      "2021",
+      "2020",
+      "2019",
+      "2018"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 50\nYears: 2021, 2020, 2019, 2018\n\nIncome tax benefit related to share-based compensation expense | 2021: (4,056) | 2020: (2,476 | 2019: ) | 2018: (1,967)"
+  },
+  {
+    "id": "apple_2021.pdf_p51_t0",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 51,
+    "years_detected": [
+      "2021",
+      "2020",
+      "2019",
+      "2022",
+      "2023",
+      "2024"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 51\nYears: 2021, 2020, 2019, 2022, 2023, 2024\n\nCost of warranty claims | (2,674) | (2,956) | (3,857)\nAccruals for product warranty | 2,684 | 2,740 | 3,735\nEnding accrued warranty and related costs | $ | 3,364 | $ | 3,354 | $ | 3,570"
+  },
+  {
+    "id": "apple_2021.pdf_p51_t1",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 51,
+    "years_detected": [
+      "2021",
+      "2020",
+      "2019",
+      "2022",
+      "2023",
+      "2024"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 51\nYears: 2021, 2020, 2019, 2022, 2023, 2024\n\n2023 | 2,165\n2024 | 984\n2025 | 405\n2026 | 51\nThereafter | 28\nTotal | $ | 8,184"
+  },
+  {
+    "id": "apple_2021.pdf_p53_t0",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 53,
+    "years_detected": [
+      "2021",
+      "2020",
+      "2019"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 53\nYears: 2021, 2020, 2019\n\nNet sales | 2021: 153,306 | 2020: 124,556 | 2019: 116,914\nOperating income | 2021: $ 53,382 | 2020: 37,722 | 2019: 35,099\nEurope:\nNet sales | 2021: 89,307 | 2020: 68,640 | 2019: 60,288\nOperating income | 2021: $ 32,505 | 2020: 22,170 | 2019: 19,195\nGreater China:\nNet sales | 2021: 68,366 | 2020: 40,308 | 2019: 43,678\nOperating income | 2021: $ 28,504 | 2020: 15,261 | 2019: 16,232\nJapan:\nNet sales | 2021: 28,482 | 2020: 21,418 | 2019: 21,506\nOperating income | 2021: $ 12,798 | 2020: 9,279 | 2019: 9,369\nRest of Asia Pacific:\nNet sales | 2021: 26,356 | 2020: 19,593 | 2019: 17,788\nOperating income | $ | 6,808 | $ | 6,055"
+  },
+  {
+    "id": "apple_2021.pdf_p53_t1",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 53,
+    "years_detected": [
+      "2021",
+      "2020",
+      "2019"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 53\nYears: 2021, 2020, 2019\n\nResearch and development expense | 2021: (21,914) | 2020: (18,752) | 2019: (16,217)\nOther corporate expenses, net | 2021: (6,143) | 2020: (6,200) | 2019: (5,803)\nTotal operating income | 2021: 108,949 | 2020: 66,288 | 2019: 63,930"
+  },
+  {
+    "id": "apple_2021.pdf_p54_t0",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 54,
+    "years_detected": [
+      "2021",
+      "2020",
+      "2019"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 54\nYears: 2021, 2020, 2019\n\nU.S. | 2021: 133,803 | 2020: 109,197 | 2019: 102,266\nChina (1) | 2021: 68,366 | 2020: 40,308 | 2019: 43,678\nOther countries | 2021: 163,648 | 2020: 125,010 | 2019: 114,230\nTotal net sales | 2021: 365,817 | 2020: 274,515 | 2019: 260,174"
+  },
+  {
+    "id": "apple_2021.pdf_p54_t1",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 54,
+    "years_detected": [
+      "2021",
+      "2020",
+      "2019"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 54\nYears: 2021, 2020, 2019\n\nU.S. $ | 28,203 | $ | 25,890\nChina (1) | 7,521 | 7,256\nOther countries | 3,716 | 3,620\nTotal long-lived assets $ | 39,440 | $ | 36,766"
+  },
+  {
+    "id": "apple_2021.pdf_p60_t0",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 60,
+    "years_detected": [
+      "2021",
+      "2020",
+      "2019",
+      "2016",
+      "2013",
+      "2018"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 60\nYears: 2021, 2020, 2019, 2016, 2013, 2018\n\nConsolidated Statements of Comprehensive Income for the years ended September 25, 2021, September 26, 2020 and September 28, 2019 | 30\nConsolidated Balance Sheets as of September 25, 2021 and September 26, 2020\nConsolidated Statements of Shareholders\u2019 Equity for the years ended September 25, 2021, September 26, 2020 and September 28, 2019 | 32\nConsolidated Statements of Cash Flows for the years ended September 25, 2021, September 26, 2020 and September 28, 2019\nNotes to Consolidated Financial Statements | 34\nReports of Independent Registered Public Accounting Firm"
+  },
+  {
+    "id": "apple_2021.pdf_p66_t0",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 66,
+    "years_detected": [
+      "2013",
+      "2018",
+      "2022",
+      "2014",
+      "2015",
+      "2021"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 66\nYears: 2013, 2018, 2022, 2014, 2015, 2021\n\n10, 2022, and interest at a rate of 1.000% per annum is paid annually on November 10 of each year, beginning on November 10, 2015, and on the maturity\ndate. As of"
+  },
+  {
+    "id": "apple_2021.pdf_p66_t1",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 66,
+    "years_detected": [
+      "2013",
+      "2018",
+      "2022",
+      "2014",
+      "2015",
+      "2021"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 66\nYears: 2013, 2018, 2022, 2014, 2015, 2021\n\nWe issued \u20ac1,000,000,000 aggregate principal amount of the 0.000% 2025 Notes on November 15, 2019. The maturity date of the 0.000% 2025 Notes\nis November 15, 2025, and interest at a rate of 0.000% per annum is paid annually on November 15 of each year, beginning on November 15, 2020, and on the\nmaturity date. As of"
+  },
+  {
+    "id": "apple_2021.pdf_p66_t2",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 66,
+    "years_detected": [
+      "2013",
+      "2018",
+      "2022",
+      "2014",
+      "2015",
+      "2021"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 66\nYears: 2013, 2018, 2022, 2014, 2015, 2021\n\n10, 2026, and interest at a rate of 1.625% per annum is paid annually on November 10 of each year, beginning on November 10, 2015, and on the maturity\ndate. As of"
+  },
+  {
+    "id": "apple_2021.pdf_p67_t0",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 67,
+    "years_detected": [
+      "2027",
+      "2015",
+      "2000",
+      "2016",
+      "2021",
+      "2029"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 67\nYears: 2027, 2015, 2000, 2016, 2021, 2029\n\n17, 2027, and interest at a rate of 2.000% per annum is paid annually on September 17 of each year, beginning on September 17, 2016, and on the maturity\ndate. As of"
+  },
+  {
+    "id": "apple_2021.pdf_p67_t1",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 67,
+    "years_detected": [
+      "2027",
+      "2015",
+      "2000",
+      "2016",
+      "2021",
+      "2029"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 67\nYears: 2027, 2015, 2000, 2016, 2021, 2029\n\nWe issued \u00a3750,000,000 aggregate principal amount of the 3.050% 2029 Notes on July 31, 2015. The maturity date of the 3.050% 2029 Notes is July\n31, 2029, and interest at a rate of 3.050% per annum is paid semi-annually on January 31 and July 31 of each year, beginning on January 31, 2016, and on the\nmaturity date. As of"
+  },
+  {
+    "id": "apple_2021.pdf_p67_t2",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 67,
+    "years_detected": [
+      "2027",
+      "2015",
+      "2000",
+      "2016",
+      "2021",
+      "2029"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 67\nYears: 2027, 2015, 2000, 2016, 2021, 2029\n\n15, 2031, and interest at a rate of 0.500% per annum is paid annually on November 15 of each year, beginning on November 15, 2020, and on the maturity\ndate. As of"
+  },
+  {
+    "id": "apple_2021.pdf_p67_t3",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 67,
+    "years_detected": [
+      "2027",
+      "2015",
+      "2000",
+      "2016",
+      "2021",
+      "2029"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 67\nYears: 2027, 2015, 2000, 2016, 2021, 2029\n\ninterest at a rate of 3.600% per annum is paid semi-annually on January 31 and July 31 of each year, beginning on January 31, 2016, and on the maturity date.\nAs of"
+  },
+  {
+    "id": "apple_2021.pdf_p67_t4",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 67,
+    "years_detected": [
+      "2027",
+      "2015",
+      "2000",
+      "2016",
+      "2021",
+      "2029"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 67\nYears: 2027, 2015, 2000, 2016, 2021, 2029\n\nindebtedness from time to time outstanding. However, the Notes are structurally subordinated to any indebtedness and preferred stock, if any, of our\nsubsidiaries and are effectively subordinated to any secured indebtedness to the extent of the value of the assets securing such indebtedness. Claims of the\ncreditors of our subsidiaries generally have priority with respect to the assets and earnings of such subsidiaries over the claims of our creditors, including holders\nof the Notes. Accordingly, the Notes are effectively subordinated to creditors, including trade creditors and preferred stockholders, if any, of our subsidiaries. The\nIndentures do not restrict our ability or that of our subsidiaries to incur additional indebtedness."
+  },
+  {
+    "id": "apple_2021.pdf_p68_t0",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 68,
+    "years_detected": [
+      "2024",
+      "2025",
+      "2026",
+      "2027",
+      "2029",
+      "2031"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 68\nYears: 2024, 2025, 2026, 2027, 2029, 2031\n\nThe terms of the Notes state that all payments of principal and interest in respect of the Notes will be made free and clear of, and without deduction or\nwithholding for or on account of any present or future taxes, duties, assessments or other governmental charges of whatsoever nature required to be deducted\nor withheld by the United States or any political subdivision or taxing authority of or in the United States, unless such withholding or deduction is required by law."
+  },
+  {
+    "id": "apple_2021.pdf_p70_t0",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 70,
+    "years_detected": [
+      "2025",
+      "2031",
+      "2022",
+      "2024",
+      "2026",
+      "2027"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 70\nYears: 2025, 2031, 2022, 2024, 2026, 2027\n\nwho is a citizen or resident of the United States for U.S. federal income tax purposes, a corporation, partnership or other entity created or organized in or under\nthe laws of the United States, any state of the United States or the District of Columbia (other than a partnership that is not treated as a United States person\nunder any applicable Treasury regulations), or any estate or trust the income of which is subject to U.S. federal income taxation regardless of its source."
+  },
+  {
+    "id": "apple_2021.pdf_p70_t1",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 70,
+    "years_detected": [
+      "2025",
+      "2031",
+      "2022",
+      "2024",
+      "2026",
+      "2027"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 70\nYears: 2025, 2031, 2022, 2024, 2026, 2027\n\nregulations or rulings promulgated under the laws) of the United States (or any political subdivision or taxing authority of or in the United States), or any change\nin, or amendments to, an official position regarding the application or interpretation of such laws, regulations or rulings,"
+  },
+  {
+    "id": "apple_2021.pdf_p70_t2",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 70,
+    "years_detected": [
+      "2025",
+      "2031",
+      "2022",
+      "2024",
+      "2026",
+      "2027"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 70\nYears: 2025, 2031, 2022, 2024, 2026, 2027\n\ncounsel selected by us, will become obligated to pay additional amounts as described above under the heading \u201cPayments of Additional Amounts\u201d with respect\nto a series of the Notes, then we may at our option redeem, in whole, but not in part"
+  },
+  {
+    "id": "apple_2021.pdf_p70_t3",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 70,
+    "years_detected": [
+      "2025",
+      "2031",
+      "2022",
+      "2024",
+      "2026",
+      "2027"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 70\nYears: 2025, 2031, 2022, 2024, 2026, 2027\n\nprincipal amount, together with interest accrued but unpaid on those Notes to\nthe date fixed for redemption."
+  },
+  {
+    "id": "apple_2021.pdf_p71_t0",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 71,
+    "years_detected": [
+      "2025",
+      "2029",
+      "2031",
+      "2022",
+      "2024",
+      "2026"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 71\nYears: 2025, 2029, 2031, 2022, 2024, 2026\n\nInstallments of interest on Notes being redeemed that are due and payable on interest payment dates falling on or prior to a redemption date shall b\npayable on the interest payment date to the holders as of the close of business on the relevant regular record date according to the Notes and the applicable\nIndenture."
+  },
+  {
+    "id": "apple_2021.pdf_p71_t1",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 71,
+    "years_detected": [
+      "2025",
+      "2029",
+      "2031",
+      "2022",
+      "2024",
+      "2026"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 71\nYears: 2025, 2029, 2031, 2022, 2024, 2026\n\n2026 Notes and the 2027 Notes, at the discretion of an independent investment bank selected by us, a German government bond whose maturity is closest t\nthe maturity of the Notes being redeemed, or if such independent investment bank in its discretion determines that such similar bond is not in issue, such othe\nGerman government bond as such independent investment bank may, with the advice of three brokers of, and/or market makers in, German government bonds\nselected by us, determine to be appropriate for determining the Comparable Government Bond Rate."
+  },
+  {
+    "id": "apple_2021.pdf_p71_t2",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 71,
+    "years_detected": [
+      "2025",
+      "2029",
+      "2031",
+      "2022",
+      "2024",
+      "2026"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 71\nYears: 2025, 2029, 2031, 2022, 2024, 2026\n\n2025 Notes, the 1.375% 2029 Notes and the 2031 Notes, at the discretion of an independent investment bank selected by us, a German government bond\nwhose maturity is closest to the applicable Par Call Date of the Notes being redeemed, or if such independent investment bank in its discretion determines th\nsuch similar bond is not in issue, such other German government bond as such independent investment bank may, with the advice of three brokers of, and/or\nmarket makers in, German government bonds selected by us, determine to be appropriate for determining the Comparable Government Bond Rate."
+  },
+  {
+    "id": "apple_2021.pdf_p71_t3",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 71,
+    "years_detected": [
+      "2025",
+      "2029",
+      "2031",
+      "2022",
+      "2024",
+      "2026"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 71\nYears: 2025, 2029, 2031, 2022, 2024, 2026\n\n\u201cComparable Government Bond Rate\u201d means the price, expressed as a percentage (rounded to three decimal places, with 0.0005 being rounded\nupwards), at which the gross redemption yield on the Notes, if they were to be purchased at such price on the third business day prior to the date fixed for\nredemption, would be equal to the gross redemption yield on such business day of the Comparable Government Bond on the basis of the middle market price of\nthe Comparable Government Bond prevailing at 11:00 a.m. (London time) on such business day as determined by an independent investment bank selected by\nus."
+  },
+  {
+    "id": "apple_2021.pdf_p72_t0",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 72,
+    "years_detected": [
+      "2013",
+      "2018"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 72\nYears: 2013, 2018\n\nwill be voluntary or involuntary or be effected by operation of law or pursuant to any judgment, decree or order of any court or any order, rule or regulation of any\nadministrative or governmental body) with respect to the debt securities of any series:"
+  },
+  {
+    "id": "apple_2021.pdf_p72_t1",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 72,
+    "years_detected": [
+      "2013",
+      "2018"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 72\nYears: 2013, 2018\n\nseries (other than a covenant or agreement, a default in the performance of which or a breach of which is elsewhere in the applicable Indenture\nspecifically dealt with or that has expressly been included in the applicable Indenture solely for the benefit of a series of debt securities other than\nsuch series), which continues for a period of 90 days after written notice to us by the trustee or to us and the trustee by the holders of, in the case\nof the 2013 Indenture, at least 25% in aggregate principal amount of the outstanding debt securities of that series, and in the case of the 2018\nIndenture, at least 33% in aggregate principal amount of the outstanding debt securities of that series;"
+  },
+  {
+    "id": "apple_2021.pdf_p73_t0",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 73,
+    "years_detected": [
+      "2018",
+      "2013"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 73\nYears: 2018, 2013\n\nreorganization of us) occurs and is continuing, the trustee by notice to us, or the holders of, in the case of the 2013 Indenture, at least 25% in aggregate\nprincipal amount of the outstanding debt securities of such series"
+  },
+  {
+    "id": "apple_2021.pdf_p73_t1",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 73,
+    "years_detected": [
+      "2018",
+      "2013"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 73\nYears: 2018, 2013\n\npremium, if any, and accrued and unpaid interest on all the debt securities of such series to be due and payable. Upon such a declaration, such principal,\npremium and accrued and unpaid interest will be due and payable immediately. If an event of default relating to certain events of bankruptcy, insolvency, or\nreorganization of us occurs and is continuing, the principal of and premium, if any, and accrued and unpaid interest on the debt securities of such series will\nbecome and be immediately due and payable without any declaration or other act on the part of the trustee or any holders."
+  },
+  {
+    "id": "apple_2021.pdf_p73_t2",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 73,
+    "years_detected": [
+      "2018",
+      "2013"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 73\nYears: 2018, 2013\n\nacceleration and its consequences, if we have deposited certain sums with the trustee and all events of default with respect to the debt securities of such series,\nother than the non-payment of the principal or interest which have become due solely by such acceleration, have been cured or waived, as provided in the\nIndentures."
+  },
+  {
+    "id": "apple_2021.pdf_p73_t3",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 73,
+    "years_detected": [
+      "2018",
+      "2013"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 73\nYears: 2018, 2013\n\nWe are required to furnish the trustee annually within 120 days after the end of our fiscal year a statement by one of our officers to the effect that, to th\nbest knowledge of such officer, we are not in default in the fulfillment of any of our obligations under the applicable Indenture or, if there has been a default in th\nfulfillment of any such obligation, specifying each such default and the nature and status thereof."
+  },
+  {
+    "id": "apple_2021.pdf_p74_t0",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 74,
+    "years_detected": [
+      "2013",
+      "2018"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 74\nYears: 2013, 2018\n\nseries, and in the case of the 2018 Indenture, the holders of not less than 33% of the aggregate principal amount of the outstanding debt securities\nof such series have requested the trustee to institute proceedings in respect of such event of default;"
+  },
+  {
+    "id": "apple_2021.pdf_p74_t1",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 74,
+    "years_detected": [
+      "2013",
+      "2018"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 74\nYears: 2013, 2018\n\ncontinuing, the trustee will exercise such of its rights and powers under such Indenture, and use the same degree of care and skill in their exercise, as a prudent\nperson would exercise or use under the circumstances in the conduct of such person\u2019s own affairs. Subject to such provisions, the trustee will be under no\nobligation to exercise any of its rights or powers under the applicable Indenture at the request of any of the holders of the debt securities of a series unless th\nwill have offered to the trustee security or indemnity satisfactory to the trustee against the costs, expenses and liabilities which might be incurred by it in\ncompliance with such request."
+  },
+  {
+    "id": "apple_2021.pdf_p74_t2",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 74,
+    "years_detected": [
+      "2013",
+      "2018"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 74\nYears: 2013, 2018\n\nNotwithstanding the foregoing, the holder of any debt security will have an absolute and unconditional right to receive payment of the principal of and\npremium, if any, and interest on that debt security on or after the due dates expressed in that debt security and to institute suit for the enforcement of paymen"
+  },
+  {
+    "id": "apple_2021.pdf_p74_t3",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 74,
+    "years_detected": [
+      "2013",
+      "2018"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 74\nYears: 2013, 2018\n\nModification and amendments of the Indentures and the Notes may be made by us and the trustee with the consent of the holders of not less than a\nmajority in aggregate principal amount of the outstanding series of Notes affected thereby; provided, however, that no such modification or amendment may,\nwithout the consent of the holder of each outstanding Note of that series affected thereby:"
+  },
+  {
+    "id": "apple_2021.pdf_p75_t0",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 75,
+    "years_detected": [
+      "2018",
+      "2013"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 75\nYears: 2018, 2013\n\nWe and the trustee may, without the consent of any holders, modify or amend the terms of the Indentures and any series of Notes with respect to the\nfollowing:"
+  },
+  {
+    "id": "apple_2021.pdf_p76_t0",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 76,
+    "years_detected": [
+      "2013",
+      "2022",
+      "2024",
+      "2025",
+      "2026",
+      "2027"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 76\nYears: 2013, 2022, 2024, 2025, 2026, 2027\n\nThe holders of at least a majority in aggregate principal amount of the outstanding Notes of any series may, on behalf of the holders of all Notes of tha\nseries, waive compliance by us with certain restrictive provisions of the Indentures. The holders of not less than a majority in aggregate principal amount of the\noutstanding Notes of a series may, on behalf of the holders of all Notes of that series, waive any past default and its consequences under the applicable\nIndenture with respect to the Notes of that series, except a default (1) in the payment of principal or premium, if any, or interest on Notes of that series or (2) in\nrespect of a covenant or provision of the applicable Indenture that cannot be modified or amended without the consent of the holder of each Note of that series"
+  },
+  {
+    "id": "apple_2021.pdf_p76_t1",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 76,
+    "years_detected": [
+      "2013",
+      "2022",
+      "2024",
+      "2025",
+      "2026",
+      "2027"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 76\nYears: 2013, 2022, 2024, 2025, 2026, 2027\n\ninterest to the date of such deposit (if due and payable) or to the maturity thereof or the redemption date of the Notes of that series, as the case may be. We\nmay direct the trustee to invest such funds in U.S. Treasury securities with a maturity of one year or less or in a money market fund that invests solely in short-\nterm U.S. Treasury securities."
+  },
+  {
+    "id": "apple_2021.pdf_p76_t2",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 76,
+    "years_detected": [
+      "2013",
+      "2022",
+      "2024",
+      "2025",
+      "2026",
+      "2027"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 76\nYears: 2013, 2022, 2024, 2025, 2026, 2027\n\n(except for, among other things, obligations to register the transfer or exchange of the Notes, to replace temporary or mutilated, destroyed, lost or stolen Notes\nto maintain an office or agency with respect to the Notes and to hold moneys for payment in trust) (\u201clegal defeasance\u201d) or (2) to be released from our obligation\nto comply with the restrictive covenants under the applicable Indenture, and any omission to comply with such obligations will not constitute a default or an eve\nof default with respect to the Notes of a series and clauses (3) and (6) under the caption \u201cEvents of Default\u201d above will no longer be applied (\u201ccovenant\ndefeasance\u201d). Legal defeasance or covenant defeasance, as the case may be, will be conditioned upon, among other things, the irrevocable deposit by us with\nthe trustee, in trust, of an amount in U.S. dollars, or U.S. government obligations (as such term is modified below), or both, applicable to the Notes of that serie"
+  },
+  {
+    "id": "apple_2021.pdf_p76_t3",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 76,
+    "years_detected": [
+      "2013",
+      "2022",
+      "2024",
+      "2025",
+      "2026",
+      "2027"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 76\nYears: 2013, 2022, 2024, 2025, 2026, 2027\n\nmodified below), or both, on deposit with the trustee will be sufficient, in the opinion of a nationally recognized firm of independent accountants, to pay amounts\ndue on the Notes of that series at the time of the stated maturity but may not be sufficient to pay amounts due on the Notes of that series at the time of the\nacceleration resulting from such event of default. However, we would remain liable to make payment of such amounts due at the time of acceleration."
+  },
+  {
+    "id": "apple_2021.pdf_p77_t0",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 77,
+    "years_detected": [
+      "2029",
+      "2042",
+      "2022",
+      "2024",
+      "2025",
+      "2026"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 77\nYears: 2029, 2042, 2022, 2024, 2025, 2026\n\nowners of the Notes of that series to recognize income, gain or loss for federal income tax purposes. If we elect legal defeasance, that opinion of counsel must\nbe based upon a ruling from the U.S. Internal Revenue Service or a change in law to that effect."
+  },
+  {
+    "id": "apple_2021.pdf_p77_t1",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 77,
+    "years_detected": [
+      "2029",
+      "2042",
+      "2022",
+      "2024",
+      "2025",
+      "2026"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 77\nYears: 2029, 2042, 2022, 2024, 2025, 2026\n\nThe Bank of New York Mellon Trust Company, N.A. and its affiliates (\u201cBNYM\u201d). We may enter into similar or other banking relationships with BNYM in the future\nin the normal course of business. In addition, BNYM acts as trustee and as paying agent with respect to other debt securities issued by us, and may do so for\nfuture issuances of debt securities by us as well."
+  },
+  {
+    "id": "apple_2021.pdf_p78_t0",
+    "type": "table",
+    "filing_id": "4",
+    "company": "Apple",
+    "year": 2021,
+    "source": "apple_2021.pdf",
+    "page": 78,
+    "years_detected": [],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2021\nSource: apple_2021.pdf\nPage: 78\nYears: N/A\n\nApple Asia LLC | Delaware, U.S.\nApple Canada Inc. | Canada\nApple Computer Trading (Shanghai) Co., Ltd. | China\nApple Distribution International Limited | Ireland\nApple Insurance Company, Inc. | Arizona, U.S.\nApple Japan, Inc. | Japan\nApple Korea Limited | South Korea\nApple Operations Europe Limited | Ireland\nApple Operations International Limited | Ireland\nApple Operations Limited | Ireland\nApple Pty Limited | Australia\nApple Sales International Limited | Ireland\nApple South Asia (Thailand) Limited | Thailand\nBraeburn Capital, Inc. | Nevada, U.S.\niTunes K.K. | Japan\nLimited Liability Company Apple Rus | Russia"
+  },
+  {
+    "id": "apple_2020.pdf_p3_t0",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 3,
+    "years_detected": [
+      "2020"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 3\nYears: 2020\n\nItem 1. | Business | 1"
+  },
+  {
+    "id": "apple_2020.pdf_p3_t1",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 3,
+    "years_detected": [
+      "2020"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 3\nYears: 2020\n\nItem 1B. | Unresolved Staff Comments | 15"
+  },
+  {
+    "id": "apple_2020.pdf_p3_t2",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 3,
+    "years_detected": [
+      "2020"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 3\nYears: 2020\n\nItem 3. | Legal Proceedings | 16"
+  },
+  {
+    "id": "apple_2020.pdf_p3_t3",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 3,
+    "years_detected": [
+      "2020"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 3\nYears: 2020\n\nItem 5. | Market for Registrant\u2019s Common Equity, Related Stockholder Matters and Issuer Purchases of Equity Securities | 17\nItem 6. | Selected Financial Data | 19\nItem 7. | Management\u2019s Discussion and Analysis of Financial Condition and Results of Operations | 20\nItem 7A. | Quantitative and Qualitative Disclosures About Market Risk | 28\nItem 8. | Financial Statements and Supplementary Data | 30\nItem 9. | Changes in and Disagreements with Accountants on Accounting and Financial Disclosure | 62\nItem 9A. | Controls and Procedures | 62\nItem 9B. | Other Information | 62"
+  },
+  {
+    "id": "apple_2020.pdf_p3_t4",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 3,
+    "years_detected": [
+      "2020"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 3\nYears: 2020\n\nItem 10. | Directors, Executive Officers and Corporate Governance | 63"
+  },
+  {
+    "id": "apple_2020.pdf_p3_t5",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 3,
+    "years_detected": [
+      "2020"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 3\nYears: 2020\n\nItem 12. | Security Ownership of Certain Beneficial Owners and Management and Related Stockholder Matters | 63"
+  },
+  {
+    "id": "apple_2020.pdf_p3_t6",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 3,
+    "years_detected": [
+      "2020"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 3\nYears: 2020\n\nItem 14. | Principal Accountant Fees and Services | 63"
+  },
+  {
+    "id": "apple_2020.pdf_p3_t7",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 3,
+    "years_detected": [
+      "2020"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 3\nYears: 2020\n\nItem 15. | Exhibit and Financial Statement Schedules | 64"
+  },
+  {
+    "id": "apple_2020.pdf_p20_t0",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 20,
+    "years_detected": [
+      "2020"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 20\nYears: 2020\n\nOpen market and privately negotiated purchases | 67,990 | $ | 94.68 | 67,990\nAugust 2, 2020 to August 29, 2020:\nMay 2020 ASR | 3,115 | (2) | 3,115\nOpen market and privately negotiated purchases | 40,004 | $ | 115.99 | 40,004\nAugust 30, 2020 to September 26, 2020:\nOpen market and privately negotiated purchases | 60,725 | $ | 114.00 | 60,725\nTotal | 171,834 | $ | 56,353"
+  },
+  {
+    "id": "apple_2020.pdf_p21_t0",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 21,
+    "years_detected": [
+      "2020",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 21\nYears: 2020, 2015, 2016, 2017, 2018, 2019\n\nS&P 500 Index | 2020: 100 | 2015: 115 | 2016: 137 | 2017: 161 | 2018: 168 | 2019: 194\nS&P Information Technology Index | 2020: 100 | 2015: 123 | 2016: 158 | 2017: 208 | 2018: 226 | 2019: 333\nDow Jones U.S. Technology Supersector Index | 2020: 100 | 2015: 122 | 2016: 156 | 2017: 205 | 2018: 218 | 2019: 325"
+  },
+  {
+    "id": "apple_2020.pdf_p22_t0",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 22,
+    "years_detected": [
+      "2020",
+      "2019",
+      "2018",
+      "2017",
+      "2016"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 22\nYears: 2020, 2019, 2018, 2017, 2016\n\nNet income | 2020: 57,411 | 2019: 55,256 | 2018: 59,531 | 2017: 48,351 | 2016: 45,687\nEarnings per share:\nBasic | 2020: 3.31 | 2019: 2.99 | 2018: 3.00 | 2017: 2.32 | 2016: 2.09\nDiluted | 2020: 3.28 | 2019: 2.97 | 2018: 2.98 | 2017: 2.30 | 2016: 2.08\nCash dividends declared per share | 2020: 0.795 | 2019: 0.75 | 2018: 0.68 | 2017: 0.60 | 2016: 0.545\nShares used in computing earnings per share:\nBasic | 2020: 17,352,119 | 2019: 18,471,336 | 2018: 19,821,510 | 2017: 20,868,968 | 2016: 21,883,281\nDiluted | 2020: 17,528,214 | 2019: 18,595,651 | 2018: 20,000,435 | 2017: 21,006,767 | 2016: 22,001,126\nTotal cash, cash equivalents and marketable securities | 2020: 191,830 | 2019: 205,898 | 2018: 237,100 | 2017: 268,895 | 2016: 237,585\nTotal assets | 2020: 323,888 | 2019: 338,516 | 2018: 365,725 | 2017: 375,319 | 2016: 321,686\nNon-current portion of term debt | 2020: 98,667 | 2019: 91,807 | 2018: 93,735 | 2017: 97,207 | 2016: 75,427\nOther non-current liabilities | 2020: 54,490 | 2019: 50,503 | 2018: 48,914 | 2017: 44,212 | 2016: 39,986"
+  },
+  {
+    "id": "apple_2020.pdf_p24_t0",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 24,
+    "years_detected": [
+      "2020",
+      "2019",
+      "2018"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 24\nYears: 2020, 2019, 2018\n\niPhone (1) | 2020: 137,781 | 2019: (3) | 2018: 142,381\nMac (1) | 2020: 28,622 | 2019: 11 | 2018: 25,740\niPad (1) | 2020: 23,724 | 2019: 11 | 2018: 21,280\nWearables, Home and Accessories (1)(2) | 2020: 30,620 | 2019: 25 | 2018: 24,482\nServices (3) | 2020: 53,768 | 2019: 16 | 2018: 46,291\nTotal net sales | 2020: 274,515 | 2019: 6 | 2018: 260,174"
+  },
+  {
+    "id": "apple_2020.pdf_p25_t0",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 25,
+    "years_detected": [
+      "2020",
+      "2019",
+      "2018"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 25\nYears: 2020, 2019, 2018\n\nAmericas | 2020: 124,556 | 2019: 7 | 2018: 116,914\nEurope | 2020: 68,640 | 2019: 14 | 2018: 60,288\nGreater China | 2020: 40,308 | 2019: (8) | 2018: 43,678\nJapan | 2020: 21,418 | 2019: \u2014 | 2018: 21,506\nRest of Asia Pacific | 2020: 19,593 | 2019: 10 | 2018: 17,788\nTotal net sales | 2020: 274,515 | 2019: 6 | 2018: 260,174"
+  },
+  {
+    "id": "apple_2020.pdf_p26_t0",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 26,
+    "years_detected": [
+      "2020",
+      "2019",
+      "2018"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 26\nYears: 2020, 2019, 2018\n\nProducts | 2020: 69,461 | 2019: 68,887 | 2018: 77,683\nServices | 2020: 35,495 | 2019: 29,505 | 2018: 24,156\nTotal gross margin | 2020: 104,956 | 2019: 98,392 | 2018: 101,839"
+  },
+  {
+    "id": "apple_2020.pdf_p26_t1",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 26,
+    "years_detected": [
+      "2020",
+      "2019",
+      "2018"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 26\nYears: 2020, 2019, 2018\n\nProducts | 2020: 31.5 | 2019: 32.2 | 2018: 34.4\nServices | 2020: 66.0 | 2019: 63.7 | 2018: 60.8\nTotal gross margin percentage | 2020: 38.2 | 2019: 37.8 | 2018: 38.3"
+  },
+  {
+    "id": "apple_2020.pdf_p26_t2",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 26,
+    "years_detected": [
+      "2020",
+      "2019",
+      "2018"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 26\nYears: 2020, 2019, 2018\n\nPercentage of total net sales | 2020: 7 | 2019: 6 | 2018: 5\nSelling, general and administrative | 2020: $ 19,916 | 2019: 9 | 2018: 18,245\nPercentage of total net sales | 2020: 7 | 2019: 7 | 2018: 6\nTotal operating expenses | 2020: $ 38,668 | 2019: 12 | 2018: 34,462\nPercentage of total net sales | 2020: 14 | 2019: 13 | 2018: 12"
+  },
+  {
+    "id": "apple_2020.pdf_p27_t0",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 27,
+    "years_detected": [
+      "2020",
+      "2019",
+      "2018",
+      "2005",
+      "2017",
+      "2016"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 27\nYears: 2020, 2019, 2018, 2005, 2017, 2016\n\nInterest expense | (2,873) | (3,576) | (3,240)\nOther income/(expense), net | (87) | 422 | (441)\nTotal other income/(expense), net | $ | 803 | (56) | % | $ | 1,807 | (10) | % | $ | 2,005"
+  },
+  {
+    "id": "apple_2020.pdf_p27_t1",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 27,
+    "years_detected": [
+      "2020",
+      "2019",
+      "2018",
+      "2005",
+      "2017",
+      "2016"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 27\nYears: 2020, 2019, 2018, 2005, 2017, 2016\n\nEffective tax rate | 14.4 | % | 15.9 | % | 18.3 | %\nStatutory federal income tax rate | 21 | % | 21 | % | 24.5 | %"
+  },
+  {
+    "id": "apple_2020.pdf_p28_t0",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 28,
+    "years_detected": [
+      "2020",
+      "2019",
+      "2018"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 28\nYears: 2020, 2019, 2018\n\nProperty, plant and equipment, net | 2020: 36,766 | 2019: 37,378 | 2018: 41,304\n$ | 2020: 4,996 | 2019: 5,980 | 2018: 11,964\nTotal term debt | 2020: 107,440 | 2019: 102,067 | 2018: 102,519\nWorking capital | 2020: 38,321 | 2019: 57,101 | 2018: 15,410\nCash generated by operating activities | 2020: 80,674 | 2019: 69,391 | 2018: 77,434\nCash generated by/(used in) investing activities | 2020: (4,289) | 2019: 45,896 | 2018: 16,066\nCash used in financing activities | 2020: (86,820) | 2019: (90,976) | 2018: (87,876)"
+  },
+  {
+    "id": "apple_2020.pdf_p29_t0",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 29,
+    "years_detected": [
+      "2020",
+      "2019",
+      "2021",
+      "2025"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 29\nYears: 2020, 2019, 2021, 2025\n\nLeases | 2020: 1,622 | 2019: 3,097 | 2021: 2,352 | 2025: 5,888\nManufacturing purchase obligations (1) | 2020: 47,961 | 2019: 1,849 | 2021: 61 | 2025: 40\nOther purchase obligations | 2020: 6,178 | 2019: 2,736 | 2021: 400 | 2025: 90\nDeemed repatriation tax payable | 2020: 1,533 | 2019: 5,923 | 2021: 12,955 | 2025: 9,254\nTotal | 2020: 66,044 | 2019: 34,563 | 2021: 36,797 | 2025: 70,613"
+  },
+  {
+    "id": "apple_2020.pdf_p33_t0",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 33,
+    "years_detected": [
+      "2020",
+      "2019",
+      "2018"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 33\nYears: 2020, 2019, 2018\n\nConsolidated Statements of Comprehensive Income for the years ended September 26, 2020, September 28, 2019 and September 29, 2018 | 32\nConsolidated Balance Sheets as of September 26, 2020 and September 28, 2019\nConsolidated Statements of Shareholders\u2019 Equity for the years ended September 26, 2020, September 28, 2019 and September 29, 2018 | 34\nConsolidated Statements of Cash Flows for the years ended September 26, 2020, September 28, 2019 and September 29, 2018\nNotes to Consolidated Financial Statements | 36\nSelected Quarterly Financial Information (Unaudited)\nReports of Independent Registered Public Accounting Firm | 59"
+  },
+  {
+    "id": "apple_2020.pdf_p34_t0",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 34,
+    "years_detected": [
+      "2020",
+      "2019",
+      "2018",
+      "2005"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 34\nYears: 2020, 2019, 2018, 2005\n\nProducts | $ | 220,747 | $ | 213,883 | $ | 225,847\nServices | 53,768 | 46,291 | 39,748\nTotal net sales | 274,515 | 260,174 | 265,595\nCost of sales:\nProducts | 151,286 | 144,996 | 148,164\nServices | 18,273 | 16,786 | 15,592\nTotal cost of sales | 169,559 | 161,782 | 163,756\nGross margin | 104,956 | 98,392 | 101,839\nOperating expenses:\nResearch and development | 18,752 | 16,217 | 14,236\nSelling, general and administrative | 19,916 | 18,245 | 16,705\nTotal operating expenses | 38,668 | 34,462 | 30,941\nOperating income | 66,288 | 63,930 | 70,898\nOther income/(expense), net | 803 | 1,807 | 2,005\nIncome before provision for income taxes | 67,091 | 65,737 | 72,903\nProvision for income taxes | 9,680 | 10,481 | 13,372\nNet income | $ 57,411 | $ | 55,256 | $ | 59,531\nEarnings per share:\nBasic | $ | 3.31 | $ | 2.99 | $ | 3.00\nDiluted | $ 3.28 | $ | 2.97 | $ | 2.98\nShares used in computing earnings per share:\nBasic | 17,352,119 | 18,471,336 | 19,821,510\nDiluted | 18,595,651 | 20,000,435"
+  },
+  {
+    "id": "apple_2020.pdf_p35_t0",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 35,
+    "years_detected": [
+      "2020",
+      "2019",
+      "2018"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 35\nYears: 2020, 2019, 2018\n\nOther comprehensive income/(loss):\nChange in foreign currency translation, net of tax | 2020: 88 | 2019: (408) | 2018: (525)\nChange in unrealized gains/losses on derivative instruments, net of tax:\nChange in fair value of derivatives | 2020: 79 | 2019: (661) | 2018: 523\nAdjustment for net (gains)/losses realized and included in net income | 2020: (1,264) | 2019: 23 | 2018: 382\nTotal change in unrealized gains/losses on derivative instruments | 2020: (1,185) | 2019: (638) | 2018: 905\nChange in unrealized gains/losses on marketable debt securities, net of tax:\nChange in fair value of marketable debt securities | 2020: 1,202 | 2019: 3,802 | 2018: (3,407)\nAdjustment for net (gains)/losses realized and included in net income | 2020: (63) | 2019: 25 | 2018: 1\nTotal change in unrealized gains/losses on marketable debt securities | 2020: 1,139 | 2019: 3,827 | 2018: (3,406)\nTotal other comprehensive income/(loss) | 2020: 42 | 2019: 2,781 | 2018: (3,026)\nTotal comprehensive income | 2020: 57,453 | 2019: 58,037 | 2018: 56,505"
+  },
+  {
+    "id": "apple_2020.pdf_p36_t0",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 36,
+    "years_detected": [
+      "2020",
+      "2019"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 36\nYears: 2020, 2019\n\nASSETS:\nCurrent assets:\nCash and cash equivalents | 2020: 38,016 | 2019: 48,844\nMarketable securities | 2020: 52,927 | 2019: 51,713\nAccounts receivable, net | 2020: 16,120 | 2019: 22,926\nInventories | 2020: 4,061 | 2019: 4,106\nVendor non-trade receivables | 2020: 21,325 | 2019: 22,878\nOther current assets | 2020: 11,264 | 2019: 12,352\nTotal current assets | 2020: 143,713 | 2019: 162,819\nNon-current assets:\nMarketable securities | 2020: 100,887 | 2019: 105,341\nProperty, plant and equipment, net | 2020: 36,766 | 2019: 37,378\nOther non-current assets | 2020: 42,522 | 2019: 32,978\nTotal non-current assets | 2020: 180,175 | 2019: 175,697\nTotal assets | 2020: 323,888 | 2019: 338,516\nLIABILITIES AND SHAREHOLDERS\u2019 EQUITY:\nCurrent liabilities:\nAccounts payable | 2020: 42,296 | 2019: 46,236\nOther current liabilities | 2020: 42,684 | 2019: 37,720\nDeferred revenue | 2020: 6,643 | 2019: 5,522\n4,996 | 5,980\nTerm debt | 2020: 8,773 | 2019: 10,260\nTotal current liabilities | 2020: 105,392 | 2019: 105,718\nNon-current liabilities:\nTerm debt | 2020: 98,667 | 2019: 91,807\nOther non-current liabilities | 2020: 54,490 | 2019: 50,503\nTotal non-current liabilities | 2020: 153,157 | 2019: 142,310\nTotal liabilities | 2020: 258,549 | 2019: 248,028\nCommitments and contingencies\nShareholders\u2019 equity:\nCommon stock and additional paid-in capital, $0.00001 par value: 50,400,000 shares authorized; 16,976,763\nand 17,772,945 shares issued and outstanding, respectively | 2020: 50,779 | 2019: 45,174\nRetained earnings | 2020: 14,966 | 2019: 45,898\nAccumulated other comprehensive income/(loss) | 2020: (406) | 2019: (584)\nTotal shareholders\u2019 equity | 2020: 65,339 | 2019: 90,488\nTotal liabilities and shareholders\u2019 equity | 2020: 323,888 | 2019: 338,516"
+  },
+  {
+    "id": "apple_2020.pdf_p37_t0",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 37,
+    "years_detected": [
+      "2020",
+      "2019",
+      "2018",
+      "2002"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 37\nYears: 2020, 2019, 2018, 2002\n\nCommon stock and additional paid-in capital:\nBeginning balances | 45,174 | 40,201 | 35,867\nCommon stock issued | 880 | 781 | 669\nCommon stock withheld related to net share settlement of equity awards | (2,250) | (2,002) | (1,778)\nShare-based compensation | 6,975 | 6,194 | 5,443\nEnding balances | 50,779 | 45,174 | 40,201\nRetained earnings:\nBeginning balances | 45,898 | 70,400 | 98,330\nNet income | 57,411 | 55,256 | 59,531\nDividends and dividend equivalents declared | (14,087) | (14,129) | (13,735)\nCommon stock withheld related to net share settlement of equity awards | (1,604) | (1,029) | (948)\nCommon stock repurchased | (72,516) | (67,101) | (73,056)\nCumulative effects of changes in accounting principles | (136) | 2,501 | 278\nEnding balances | 14,966 | 45,898 | 70,400\nAccumulated other comprehensive income/(loss):\nBeginning balances | (584) | (3,454) | (150)\nOther comprehensive income/(loss) | 42 | 2,781 | (3,026)\nCumulative effects of changes in accounting principles | 136 | 89 | (278)\nEnding balances | (406) | (584) | (3,454)\nTotal shareholders\u2019 equity, ending balances | $ | 65,339 | $ | 90,488 | $ | 107,147\nDividends and dividend equivalents declared per share or RSU | $ | 0.795 | $ | 0.75 | $ | 0.68"
+  },
+  {
+    "id": "apple_2020.pdf_p38_t0",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 38,
+    "years_detected": [
+      "2020",
+      "2019",
+      "2018",
+      "2081"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 38\nYears: 2020, 2019, 2018, 2081\n\nOperating activities:\nNet income | 57,411 | 55,256 | 59,531\nAdjustments to reconcile net income to cash generated by operating activities:\nDepreciation and amortization | 11,056 | 12,547 | 10,903\nShare-based compensation expense | 6,829 | 6,068 | 5,340\nDeferred income tax benefit | (215) | (340) | (32,590)\nOther | (97) | (652) | (444)\nChanges in operating assets and liabilities:\nAccounts receivable, net | 6,917 | 245 | (5,322)\nInventories | (127) | (289) | 828\nVendor non-trade receivables | 1,553 | 2,931 | (8,010)\nOther current and non-current assets | (9,588) | 873 | (423)\nAccounts payable | (4,062) | (1,923) | 9,175\nDeferred revenue | 2,081 | (625) | (3)\nOther current and non-current liabilities | 8,916 | (4,700) | 38,449\nCash generated by operating activities | 80,674 | 69,391 | 77,434\nInvesting activities:\nPurchases of marketable securities | (114,938) | (39,630) | (71,356)\nProceeds from maturities of marketable securities | 69,918 | 40,102 | 55,881\nProceeds from sales of marketable securities | 50,473 | 56,988 | 47,838\nPayments for acquisition of property, plant and equipment | (7,309) | (10,495) | (13,313)\nPayments made in connection with business acquisitions, net | (1,524) | (624) | (721)\nPurchases of non-marketable securities | (210) | (1,001) | (1,871)\nProceeds from non-marketable securities | 92 | 1,634 | 353\nOther | (791) | (1,078) | (745)\nCash generated by/(used in) investing activities | (4,289) | 45,896 | 16,066\nFinancing activities:\nProceeds from issuance of common stock | 880 | 781 | 669\nPayments for taxes related to net share settlement of equity awards | (3,634) | (2,817) | (2,527)\nPayments for dividends and dividend equivalents | (14,081) | (14,119) | (13,712)\nRepurchases of common stock | (72,358) | (66,897) | (72,738)\nProceeds from issuance of term debt, net | 16,091 | 6,963 | 6,969\nRepayments of term debt | (12,629) | (8,805) | (6,500)\nRepayments of commercial paper, net | (963) | (5,977) | (37)\nOther | (126) | (105) | \u2014\nCash used in financing activities | (86,820) | (90,976) | (87,876)\nIncrease/(Decrease) in cash, cash equivalents and restricted cash | (10,435) | 24,311 | 5,624\nCash, cash equivalents and restricted cash, ending balances | $ | 39,789 | $ | 50,224 | $ | 25,913\nSupplemental cash flow disclosure:\nCash paid for income taxes, net | $ | 9,501 | $ | 15,263 | $ | 10,417\nCash paid for interest | $ | 3,002 | $ | 3,423 | $ | 3,022"
+  },
+  {
+    "id": "apple_2020.pdf_p40_t0",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 40,
+    "years_detected": [
+      "2020",
+      "2019",
+      "2018"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 40\nYears: 2020, 2019, 2018\n\nNet income | 2020: 57,411 | 2019: 55,256 | 2018: 59,531\nDenominator:\nWeighted-average basic shares outstanding | 2020: 17,352,119 | 2019: 18,471,336 | 2018: 19,821,510\nEffect of dilutive securities | 2020: 176,095 | 2019: 124,315 | 2018: 178,925\nWeighted-average diluted shares | 2020: 17,528,214 | 2019: 18,595,651 | 2018: 20,000,435\nBasic earnings per share | 2020: $ 3.31 | 2019: 2.99 | 2018: 3.00\nDiluted earnings per share | 2020: 3.28 | 2019: 2.97 | 2018: 2.98"
+  },
+  {
+    "id": "apple_2020.pdf_p42_t0",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 42,
+    "years_detected": [
+      "2020",
+      "2019",
+      "2018",
+      "2017"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 42\nYears: 2020, 2019, 2018, 2017\n\nMac (1) | 28,622 | 25,740 | 25,198\niPad (1) | 23,724 | 21,280 | 18,380\nWearables, Home and Accessories (1)(2) | 30,620 | 24,482 | 17,381\nServices (3) | 53,768 | 46,291 | 39,748\nTotal net sales (4) | $ | 274,515 | $ | 260,174 | $ | 265,595"
+  },
+  {
+    "id": "apple_2020.pdf_p43_t0",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 43,
+    "years_detected": [
+      "2020",
+      "2019",
+      "2009",
+      "2024"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 43\nYears: 2020, 2019, 2009, 2024\n\nLevel 1 (1):\nMoney market funds\nSubtotal | 2020: 2,171 | 2019: \u2014 | 2009: \u2014 | 2024: 2,171\nLevel 2 (2):\nU.S. Treasury securities | 2020: 28,439 | 2019: 331 | 2009: \u2014 | 2024: 28,770\nU.S. agency securities\nNon-U.S. government securities | 2020: 19,361 | 2019: 275 | 2009: (186) | 2024: 19,450\nCertificates of deposit and time deposits\nCommercial paper | 2020: 11,226 | 2019: \u2014 | 2009: \u2014 | 2024: 11,226\nCorporate debt securities\nMunicipal securities | 2020: 1,001 | 2019: 22 | 2009: \u2014 | 2024: 1,023\nMortgage- and asset-backed securities\nSubtotal | 2020: 169,487 | 2019: 2,784 | 2009: (385) | 2024: 171,886\nTotal (3)"
+  },
+  {
+    "id": "apple_2020.pdf_p43_t1",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 43,
+    "years_detected": [
+      "2020",
+      "2019",
+      "2009",
+      "2024"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 43\nYears: 2020, 2019, 2009, 2024\n\nLevel 1 (1):\nMoney market funds | 2020: 15,897 | 2019: \u2014 | 2009: \u2014 | 2024: 15,897\nSubtotal | 2020: 15,897 | 2019: \u2014 | 2009: \u2014 | 2024: 15,897\nLevel 2 (2):\nU.S. Treasury securities | 2020: 30,293 | 2019: 33 | 2009: (62) | 2024: 30,264\nU.S. agency securities | 2020: 9,767 | 2019: 1 | 2009: (3) | 2024: 9,765\nNon-U.S. government securities | 2020: 19,821 | 2019: 337 | 2009: (50) | 2024: 20,108\nCertificates of deposit and time deposits | 2020: 4,041 | 2019: \u2014 | 2009: \u2014 | 2024: 4,041\nCommercial paper | 2020: 12,433 | 2019: \u2014 | 2009: \u2014 | 2024: 12,433\nCorporate debt securities | 2020: 85,383 | 2019: 756 | 2009: (92) | 2024: 86,047\nMunicipal securities | 2020: 958 | 2019: 8 | 2009: (1) | 2024: 965\nMortgage- and asset-backed securities | 2020: 14,180 | 2019: 67 | 2009: (73) | 2024: 14,174\nSubtotal | 2020: 176,876 | 2019: 1,202 | 2009: (281) | 2024: 177,797\nTotal (3) | 2020: 204,977 | 2019: 1,202 | 2009: (281) | 2024: 205,898"
+  },
+  {
+    "id": "apple_2020.pdf_p44_t0",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 44,
+    "years_detected": [
+      "2020",
+      "2019"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 44\nYears: 2020, 2019\n\nRestricted cash included in other current assets | 2020: 36 | 2019: 23\nRestricted cash included in other non-current assets | 2020: 1,737 | 2019: 1,357\nCash, cash equivalents and restricted cash | 2020: 39,789 | 2019: 50,224"
+  },
+  {
+    "id": "apple_2020.pdf_p45_t0",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 45,
+    "years_detected": [
+      "2020",
+      "2019",
+      "2046"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 45\nYears: 2020, 2019, 2046\n\nForeign exchange contracts | 2020: 749 | 2019: 303 | 2046: 1,052\nInterest rate contracts | 2020: 1,557 | 2019: \u2014 | 2046: 1,557\nDerivative liabilities (2):\nForeign exchange contracts | 2020: 1,561 | 2019: 485 | 2046: 2,046"
+  },
+  {
+    "id": "apple_2020.pdf_p46_t0",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 46,
+    "years_detected": [
+      "2019",
+      "2020",
+      "2018"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 46\nYears: 2019, 2020, 2018\n\nForeign exchange contracts | 2019: 1,798 | 2020: 323 | 2018: 2,121\nInterest rate contracts | 2019: 685 | 2020: \u2014 | 2018: 685\nDerivative liabilities (2):\nForeign exchange contracts | 2019: 1,341 | 2020: 160 | 2018: 1,501\nInterest rate contracts | 2019: 105 | 2020: \u2014 | 2018: 105"
+  },
+  {
+    "id": "apple_2020.pdf_p46_t1",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 46,
+    "years_detected": [
+      "2019",
+      "2020",
+      "2018"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 46\nYears: 2019, 2020, 2018\n\nCash flow hedges:\nForeign exchange contracts | 2019: 365 | 2020: (959) | 2018: 682\nInterest rate contracts | 2019: (57) | 2020: \u2014 | 2018: 1\nTotal | 2019: 308 | 2020: (959) | 2018: 683\nNet investment hedges:\nForeign currency debt | 2019: 15 | 2020: (58) | 2018: 4\nGains/(Losses) reclassified from AOCI into net income \u2013 included in effectiveness assessment:\nCash flow hedges:\nForeign exchange contracts | 2019: 1,553 | 2020: (116) | 2018: (482)\nInterest rate contracts | 2019: (8) | 2020: (7) | 2018: 1\nTotal | 2019: 1,545 | 2020: (123) | 2018: (481)"
+  },
+  {
+    "id": "apple_2020.pdf_p47_t0",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 47,
+    "years_detected": [
+      "2020",
+      "2019",
+      "2018",
+      "2068"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 47\nYears: 2020, 2019, 2018, 2068\n\nForeign exchange contracts | $ | (992) | $ | 1,020 | $ (168)\nInterest rate contracts | 1,114 | 2,068 | (1,363)\nTotal | $ | 122 | $ | 3,088 | $ (1,531)\nGains/(Losses) related to hedged items (1):\nMarketable securities | $ | 991 | $ | (1,018) | $ 167\nFixed-rate debt | (1,114) | (2,068) | 1,363\nTotal | $ | (123) | $ | (3,086) | $ 1,530"
+  },
+  {
+    "id": "apple_2020.pdf_p47_t1",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 47,
+    "years_detected": [
+      "2020",
+      "2019",
+      "2018",
+      "2068"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 47\nYears: 2020, 2019, 2018, 2068\n\nMarketable securities (2) | $ 16,270\nFixed-rate debt (3) | $ (21,033)\nCumulative hedging adjustments included in the carrying amounts of hedged items:\nMarketable securities carrying amount increases/(decreases) | $ 493\nFixed-rate debt carrying amount (increases)/decreases | $ (1,541)"
+  },
+  {
+    "id": "apple_2020.pdf_p47_t2",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 47,
+    "years_detected": [
+      "2020",
+      "2019",
+      "2018",
+      "2068"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 47\nYears: 2020, 2019, 2018, 2068\n\nForeign exchange contracts | 2020: 57,410 | 2019: 749 | 2018: 61,795 | 2068: 1,798\nInterest rate contracts | 2020: 20,700 | 2019: 1,557 | 2018: 31,250 | 2068: 685\nInstruments not designated as accounting hedges:\nForeign exchange contracts | 2020: 88,636 | 2019: 303 | 2018: 76,868 | 2068: 323"
+  },
+  {
+    "id": "apple_2020.pdf_p48_t0",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 48,
+    "years_detected": [
+      "2020",
+      "2019"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 48\nYears: 2020, 2019\n\nMachinery, equipment and internal-use software | 2020: 75,291 | 2019: 69,797\nLeasehold improvements | 2020: 10,283 | 2019: 9,075\nGross property, plant and equipment | 2020: 103,526 | 2019: 95,957\nAccumulated depreciation and amortization | 2020: (66,760) | 2019: (58,579)\nTotal property, plant and equipment, net | 2020: 36,766 | 2019: 37,378"
+  },
+  {
+    "id": "apple_2020.pdf_p48_t1",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 48,
+    "years_detected": [
+      "2020",
+      "2019"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 48\nYears: 2020, 2019\n\nOther non-current liabilities | 2020: 26,320 | 2019: 20,958\nTotal other non-current liabilities | 2020: 54,490 | 2019: 50,503"
+  },
+  {
+    "id": "apple_2020.pdf_p49_t0",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 49,
+    "years_detected": [
+      "2020",
+      "2019",
+      "2018",
+      "2005",
+      "2017"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 49\nYears: 2020, 2019, 2018, 2005, 2017\n\nInterest expense | (2,873 | ) | (3,576) | (3,240)\nOther income/(expense), net | (87 | ) | 422 | (441)\nTotal other income/(expense), net | $ | 803 | $ | 1,807 | $ 2,005"
+  },
+  {
+    "id": "apple_2020.pdf_p49_t1",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 49,
+    "years_detected": [
+      "2020",
+      "2019",
+      "2018",
+      "2005",
+      "2017"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 49\nYears: 2020, 2019, 2018, 2005, 2017\n\nCurrent | $ | 6,306 | $ | 6,384 | $ 41,425\nDeferred | (3,619) | (2,939) | (33,819)\nTotal | 2,687 | 3,445 | 7,606\nState:\nCurrent | 455 | 475 | 551\nDeferred | 21 | (67) | 48\nTotal | 476 | 408 | 599\nForeign:\nCurrent | 3,134 | 3,962 | 3,986\nDeferred | 3,383 | 2,666 | 1,181\nTotal | 6,517 | 6,628 | 5,167\nProvision for income taxes | $ | 9,680 | $ | 10,481 | $ 13,372"
+  },
+  {
+    "id": "apple_2020.pdf_p49_t2",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 49,
+    "years_detected": [
+      "2020",
+      "2019",
+      "2018",
+      "2005",
+      "2017"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 49\nYears: 2020, 2019, 2018, 2005, 2017\n\nState taxes, net of federal effect | 423 | 423 | 271\nImpacts of the Act | (582) | \u2014 | 1,515\nEarnings of foreign subsidiaries | (2,534) | (2,625) | (5,606)\nResearch and development credit, net | (728) | (548) | (560)\nExcess tax benefits from equity awards | (930) | (639) | (675)\nOther | (58) | 65 | 537\nProvision for income taxes | $ | 9,680 | $ | 10,481 | $ 13,372\nEffective tax rate | 14.4 | % | 15.9 | % | 18.3 | %"
+  },
+  {
+    "id": "apple_2020.pdf_p50_t0",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 50,
+    "years_detected": [
+      "2020",
+      "2019",
+      "2038",
+      "2018",
+      "2013",
+      "2015"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 50\nYears: 2020, 2019, 2038, 2018, 2013, 2015\n\nAmortization and depreciation | $ 8,317 | $ | 11,645\nAccrued liabilities and other reserves | 4,934 | 5,196\nLease liabilities | 2,038 | \u2014\nDeferred revenue | 1,638 | 1,372\nOther | 2,409 | 2,174\nTotal deferred tax assets | 19,336 | 20,387\nLess: Valuation allowance | (1,041) | (747)\nTotal deferred tax assets, net | 18,295 | 19,640\nDeferred tax liabilities:\nMinimum tax on foreign earnings | 7,045 | 10,809\nRight-of-use assets | 1,862 | \u2014\nUnrealized gains | 526 | 186\nOther | 705 | 600\nTotal deferred tax liabilities | 10,138 | 11,595\nNet deferred tax assets | $ 8,157 | $ | 8,045"
+  },
+  {
+    "id": "apple_2020.pdf_p50_t1",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 50,
+    "years_detected": [
+      "2020",
+      "2019",
+      "2038",
+      "2018",
+      "2013",
+      "2015"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 50\nYears: 2020, 2019, 2038, 2018, 2013, 2015\n\nIncreases related to tax positions taken during a prior year | 454 | 5,845 | 2,431\nDecreases related to tax positions taken during a prior year | (791) | (686) | (2,212)\nIncreases related to tax positions taken during the current year | 1,347 | 1,697 | 1,824\nDecreases related to settlements with taxing authorities | (85) | (852) | (756)\nDecreases related to expiration of the statute of limitations | (69) | (79) | \u2014\nEnding balances | $ | 16,475 | $ | 15,619 | $ | 9,694"
+  },
+  {
+    "id": "apple_2020.pdf_p51_t0",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 51,
+    "years_detected": [
+      "2020",
+      "2019",
+      "2018",
+      "2016",
+      "2007",
+      "2003"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 51\nYears: 2020, 2019, 2018, 2016, 2007, 2003\n\nProceeds from/(Repayments of) commercial paper, net | $ | 100 | $ | (3,248) | $ | 1,044\nMaturities greater than 90 days:\nProceeds from commercial paper | 6,185 | 13,874 | 14,555\nRepayments of commercial paper | (7,248) | (16,603) | (15,636)\nRepayments of commercial paper, net | (1,063) | (2,729) | (1,081)\nTotal repayments of commercial paper, net"
+  },
+  {
+    "id": "apple_2020.pdf_p52_t0",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 52,
+    "years_detected": [
+      "2020",
+      "2019",
+      "2013",
+      "2021",
+      "2022",
+      "2049"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 52\nYears: 2020, 2019, 2013, 2021, 2022, 2049\n\n2013 \u2013 2019 debt issuances:\nFloating-rate notes | 2021 \u2013 2022 | $ | 2,250 | 0.60% \u2013 1.39% | $ | 4,250 | 2.25% \u2013 3.28%\nFixed-rate 0.375% \u2013 4.650% notes | 2020 \u2013 2049 | 87,487 | 0.28% \u2013 4.78% | 97,429 | 0.28% \u2013 4.78%\nFirst quarter 2020 debt issuance of \u20ac2.0 billion:\nFixed-rate 0.000% \u2013 0.500% notes | 2025 \u2013 2031 | 2,341 | 0.03% \u2013 0.56% | \u2014 | \u2014 | %\nThird quarter 2020 debt issuance of $8.5 billion:\nFixed-rate 0.750% \u2013 2.650% notes | 2023 \u2013 2050 | 8,500 | 0.84% \u2013 2.72% | \u2014 | \u2014 | %\nFourth quarter 2020 debt issuance of $5.5 billion:\nFixed-rate 0.550% \u2013 2.550% notes | 2025 \u2013 2060 | 5,500 | 0.60% \u2013 2.59% | \u2014 | \u2014 | %\nTotal term debt | 106,078 | 101,679\nUnamortized premium/(discount) and issuance costs, net | (314) | (224)\nHedge accounting fair value adjustments | 1,676 | 612\nLess: Current portion of term debt | (8,773) | (10,260)\nTotal non-current portion of term debt | $ | 98,667 | $ | 91,807"
+  },
+  {
+    "id": "apple_2020.pdf_p52_t1",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 52,
+    "years_detected": [
+      "2020",
+      "2019",
+      "2013",
+      "2021",
+      "2022",
+      "2049"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 52\nYears: 2020, 2019, 2013, 2021, 2022, 2049\n\n$ | 8,750\n2022 | 9,569\n2023 | 11,389\n2024 | 10,115\n2025 | 10,914\nThereafter | 55,341\nTotal term debt | $ | 106,078"
+  },
+  {
+    "id": "apple_2020.pdf_p53_t0",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 53,
+    "years_detected": [
+      "2020",
+      "2019",
+      "2018"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 53\nYears: 2020, 2019, 2018\n\nCommon stock repurchased | 2020: (917,270) | 2019: (1,380,819) | 2018: (1,622,198)\nCommon stock issued, net of shares withheld for employee taxes | 2020: 121,088 | 2019: 133,821 | 2018: 137,336\nCommon stock outstanding, ending balances | 2020: 16,976,763 | 2019: 17,772,945 | 2018: 19,019,943"
+  },
+  {
+    "id": "apple_2020.pdf_p53_t1",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 53,
+    "years_detected": [
+      "2020",
+      "2019",
+      "2018"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 53\nYears: 2020, 2019, 2018\n\nForeign exchange contracts | 2020: Total net sales | 2019: (365) | 2018: (206)\nTotal cost of sales | (584) | (482)\nOther income/(expense), net | (604) | 784\nInterest rate contracts | 2020: Other income/(expense), net | 2019: 8 | 2018: 7\n(1,545) | 103\nUnrealized (gains)/losses on marketable debt securities | 2020: Other income/(expense), net | 2019: (82) | 2018: 31\nTotal amounts reclassified from AOCI | $ | (1,627) | $ | 134"
+  },
+  {
+    "id": "apple_2020.pdf_p54_t0",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 54,
+    "years_detected": [
+      "2020",
+      "2019",
+      "2018",
+      "2014",
+      "2003",
+      "2027"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 54\nYears: 2020, 2019, 2018, 2014, 2003, 2027\n\nOther comprehensive income/(loss) before reclassifications | (421) | (949) | 4,854 | 3,484\nAmounts reclassified from AOCI | \u2014 | 103 | 31 | 134\nTax effect | 13 | 208 | (1,058) | (837)\nOther comprehensive income/(loss) | (408) | (638) | 3,827 | 2,781\nCumulative effect of change in accounting principle | \u2014 | \u2014 | 89 | 89\nBalances as of September 28, 2019 | (1,463) | 172 | 707 | (584)\nOther comprehensive income/(loss) before reclassifications | 91 | 115 | 1,560 | 1,766\nAmounts reclassified from AOCI | \u2014 | (1,545) | (82) | (1,627)\nTax effect | (3) | 245 | (339) | (97)\nOther comprehensive income/(loss) | 88 | (1,185) | 1,139 | 42\nCumulative effect of change in accounting principle (1) | \u2014 | 136 | \u2014 | 136\nBalances as of September 26, 2020 | $ | (1,375) | $ | (877) | $ | 1,846 | $ | (406)"
+  },
+  {
+    "id": "apple_2020.pdf_p55_t0",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 55,
+    "years_detected": [
+      "2020",
+      "2019",
+      "2018",
+      "2017"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 55\nYears: 2020, 2019, 2018, 2017\n\nRSUs granted | 181,402 | $ | 40.72\nRSUs vested | (178,873) | $ | 27.81\nRSUs canceled | (24,195) | $ | 31.95\nBalance as of September 29, 2018 | 368,618 | $ | 33.65\nRSUs granted | 147,409 | $ | 53.99\nRSUs vested | (168,350) | $ | 33.80\nRSUs canceled | (21,609) | $ | 40.71\nBalance as of September 28, 2019 | 326,068 | $ | 42.30\nRSUs granted | 156,800 | $ | 59.20\nRSUs vested | (157,743) | $ | 40.29\nRSUs canceled | (14,347) | $ | 48.07\nBalance as of September 26, 2020 | 310,778 | $ | 51.58"
+  },
+  {
+    "id": "apple_2020.pdf_p56_t0",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 56,
+    "years_detected": [
+      "2020",
+      "2019",
+      "2018"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 56\nYears: 2020, 2019, 2018\n\nIncome tax benefit related to share-based compensation expense | 2020: (2,476) | 2019: (1,967) | 2018: (1,893)"
+  },
+  {
+    "id": "apple_2020.pdf_p56_t1",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 56,
+    "years_detected": [
+      "2020",
+      "2019",
+      "2018"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 56\nYears: 2020, 2019, 2018\n\nCost of warranty claims | 2020: (2,956) | 2019: (3,857) | 2018: (4,115)\nAccruals for product warranty | 2020: 2,740 | 2019: 3,735 | 2018: 3,973\nEnding accrued warranty and related costs | 2020: 3,354 | 2019: 3,570 | 2018: 3,692"
+  },
+  {
+    "id": "apple_2020.pdf_p57_t0",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 57,
+    "years_detected": [
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 57\nYears: 2020, 2021, 2022, 2023, 2024, 2025\n\n2022 | 2,885\n2023\n2024 | 357\n2025\nThereafter | 130\nTotal"
+  },
+  {
+    "id": "apple_2020.pdf_p58_t0",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 58,
+    "years_detected": [
+      "2020",
+      "2019",
+      "2018"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 58\nYears: 2020, 2019, 2018\n\nNet sales | 2020: 124,556 | 2019: 116,914 | 2018: 112,093\nOperating income | 2020: $ 37,722 | 2019: 35,099 | 2018: 34,864\nEurope:\nNet sales | 2020: 68,640 | 2019: 60,288 | 2018: 62,420\nOperating income | 2020: $ 22,170 | 2019: 19,195 | 2018: 19,955\nGreater China:\nNet sales | 2020: 40,308 | 2019: 43,678 | 2018: 51,942\nOperating income | 2020: $ 15,261 | 2019: 16,232 | 2018: 19,742\nJapan:\nNet sales | 2020: 21,418 | 2019: 21,506 | 2018: 21,733\nOperating income | 2020: $ 9,279 | 2019: 9,369 | 2018: 9,500\nRest of Asia Pacific:\nNet sales | 2020: 19,593 | 2019: 17,788 | 2018: 17,407\nOperating income | $ | 6,055 | $ | 6,181"
+  },
+  {
+    "id": "apple_2020.pdf_p59_t0",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 59,
+    "years_detected": [
+      "2020",
+      "2019",
+      "2018"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 59\nYears: 2020, 2019, 2018\n\nResearch and development expense | 2020: (18,752) | 2019: (16,217) | 2018: (14,236)\nOther corporate expenses, net | 2020: (6,200) | 2019: (5,803) | 2018: (5,108)\nTotal operating income | 2020: 66,288 | 2019: 63,930 | 2018: 70,898"
+  },
+  {
+    "id": "apple_2020.pdf_p59_t1",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 59,
+    "years_detected": [
+      "2020",
+      "2019",
+      "2018"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 59\nYears: 2020, 2019, 2018\n\nU.S. | 2020: 109,197 | 2019: 102,266 | 2018: 98,061\nChina (1) | 2020: 40,308 | 2019: 43,678 | 2018: 51,942\nOther countries | 2020: 125,010 | 2019: 114,230 | 2018: 115,592\nTotal net sales | 2020: 274,515 | 2019: 260,174 | 2018: 265,595"
+  },
+  {
+    "id": "apple_2020.pdf_p59_t2",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 59,
+    "years_detected": [
+      "2020",
+      "2019",
+      "2018"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 59\nYears: 2020, 2019, 2018\n\nU.S. $ | 25,890 | $ | 24,711\nChina (1) | 7,256 | 9,064\nOther countries | 3,620 | 3,603\nTotal long-lived assets $ | 36,766 | $ | 37,378"
+  },
+  {
+    "id": "apple_2020.pdf_p60_t0",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 60,
+    "years_detected": [
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 60\nYears: 2020, 2021, 2022, 2023, 2024, 2025\n\nOperating leases | Other non-current assets | $ 8,570\nFinance leases | Property, plant and equipment, net | 629\nTotal right-of-use assets | $ 9,199\nLease liabilities:\nOperating leases | Other current liabilities | $ 1,436\nOther non-current liabilities | 7,745\nFinance leases | Other current liabilities | 24\nOther non-current liabilities | 637\nTotal lease liabilities"
+  },
+  {
+    "id": "apple_2020.pdf_p60_t1",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 60,
+    "years_detected": [
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 60\nYears: 2020, 2021, 2022, 2023, 2024, 2025\n\n2022 | 1,461 | 43 | 1,504\n2023 | 1,317 | 54 | 1,371\n2024 | 1,068 | 30 | 1,098\n2025 | 960 | 25 | 985\nThereafter | 3,845 | 895 | 4,740\nTotal undiscounted liabilities | 10,144 | 1,090 | 11,234\nLess: Imputed interest | (963) | (429) | (1,392)\nTotal lease liabilities | $ | 9,181 | $ | 661 | $ 9,842"
+  },
+  {
+    "id": "apple_2020.pdf_p60_t2",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 60,
+    "years_detected": [
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 60\nYears: 2020, 2021, 2022, 2023, 2024, 2025\n\nTotal net sales | $ | 64,698 | $ | 59,685 | $ 58,313 | $ 91,819\nGross margin | $ 24,689 | $ | 22,680 | $ 22,370 | $ 35,217\nNet income | $ | 12,673 | $ | 11,253 | $ 11,249 | $ 22,236\nEarnings per share (1):\nBasic | $ 0.74 | $ | 0.65 | $ 0.64 | $ 1.26\nDiluted | $ | 0.73 | $ | 0.65 | $ 0.64 | $ 1.25"
+  },
+  {
+    "id": "apple_2020.pdf_p61_t0",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 61,
+    "years_detected": [
+      "2019",
+      "2020"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 61\nYears: 2019, 2020\n\nTotal net sales | 2019: 64,040 | 2020: 53,809\nGross margin | 2019: 24,313 | 2020: 20,227\nNet income | 2019: 13,686 | 2020: 10,044\nEarnings per share (1):\nBasic | 2019: 0.76 | 2020: 0.55\nDiluted | 2019: 0.76 | 2020: 0.55"
+  },
+  {
+    "id": "apple_2020.pdf_p67_t0",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 67,
+    "years_detected": [
+      "2020",
+      "2019",
+      "2018",
+      "2016",
+      "2013",
+      "2023"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 67\nYears: 2020, 2019, 2018, 2016, 2013, 2023\n\nConsolidated Statements of Comprehensive Income for the years ended September 26, 2020, September 28, 2019 and September 29, 2018 | 32\nConsolidated Balance Sheets as of September 26, 2020 and September 28, 2019\nConsolidated Statements of Shareholders\u2019 Equity for the years ended September 26, 2020, September 28, 2019 and September 29, 2018 | 34\nConsolidated Statements of Cash Flows for the years ended September 26, 2020, September 28, 2019 and September 29, 2018\nNotes to Consolidated Financial Statements | 36\nSelected Quarterly Financial Information (Unaudited)\nReports of Independent Registered Public Accounting Firm | 59"
+  },
+  {
+    "id": "apple_2020.pdf_p73_t0",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 73,
+    "years_detected": [
+      "2013",
+      "2018",
+      "2022",
+      "2014",
+      "2015",
+      "2020"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 73\nYears: 2013, 2018, 2022, 2014, 2015, 2020\n\n10, 2022, and interest at a rate of 1.000% per annum is paid annually on November 10 of each year, beginning on November 10, 2015, and on the maturity\ndate. As of"
+  },
+  {
+    "id": "apple_2020.pdf_p73_t1",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 73,
+    "years_detected": [
+      "2013",
+      "2018",
+      "2022",
+      "2014",
+      "2015",
+      "2020"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 73\nYears: 2013, 2018, 2022, 2014, 2015, 2020\n\nWe issued \u20ac1,000,000,000 aggregate principal amount of the 0.000% 2025 Notes on November 15, 2019. The maturity date of the 0.000% 2025 Note\nis November 15, 2025, and interest at a rate of 0.000% per annum is paid annually on November 15 of each year, beginning on November 15, 2020, and on the\nmaturity date. As of"
+  },
+  {
+    "id": "apple_2020.pdf_p73_t2",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 73,
+    "years_detected": [
+      "2013",
+      "2018",
+      "2022",
+      "2014",
+      "2015",
+      "2020"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 73\nYears: 2013, 2018, 2022, 2014, 2015, 2020\n\n10, 2026, and interest at a rate of 1.625% per annum is paid annually on November 10 of each year, beginning on November 10, 2015, and on the maturity\ndate. As of"
+  },
+  {
+    "id": "apple_2020.pdf_p73_t3",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 73,
+    "years_detected": [
+      "2013",
+      "2018",
+      "2022",
+      "2014",
+      "2015",
+      "2020"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 73\nYears: 2013, 2018, 2022, 2014, 2015, 2020\n\n17, 2027, and interest at a rate of 2.000% per annum is paid annually on September 17 of each year, beginning on September 17, 2016, and on the maturity\ndate. As of"
+  },
+  {
+    "id": "apple_2020.pdf_p74_t0",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 74,
+    "years_detected": [
+      "2029",
+      "2017",
+      "2018",
+      "2020",
+      "2015",
+      "2016"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 74\nYears: 2029, 2017, 2018, 2020, 2015, 2016\n\nWe issued \u00a3750,000,000 aggregate principal amount of the 3.050% 2029 Notes on July 31, 2015. The maturity date of the 3.050% 2029 Notes is July\n31, 2029, and interest at a rate of 3.050% per annum is paid semi-annually on January 31 and July 31 of each year, beginning on January 31, 2016, and on the\nmaturity date. As of"
+  },
+  {
+    "id": "apple_2020.pdf_p74_t1",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 74,
+    "years_detected": [
+      "2029",
+      "2017",
+      "2018",
+      "2020",
+      "2015",
+      "2016"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 74\nYears: 2029, 2017, 2018, 2020, 2015, 2016\n\n15, 2031, and interest at a rate of 0.500% per annum is paid annually on November 15 of each year, beginning on November 15, 2020, and on the maturity\ndate. As of"
+  },
+  {
+    "id": "apple_2020.pdf_p74_t2",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 74,
+    "years_detected": [
+      "2029",
+      "2017",
+      "2018",
+      "2020",
+      "2015",
+      "2016"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 74\nYears: 2029, 2017, 2018, 2020, 2015, 2016\n\ninterest at a rate of 3.600% per annum is paid semi-annually on January 31 and July 31 of each year, beginning on January 31, 2016, and on the maturity date.\nAs of"
+  },
+  {
+    "id": "apple_2020.pdf_p74_t3",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 74,
+    "years_detected": [
+      "2029",
+      "2017",
+      "2018",
+      "2020",
+      "2015",
+      "2016"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 74\nYears: 2029, 2017, 2018, 2020, 2015, 2016\n\nindebtedness from time to time outstanding. However, the Notes are structurally subordinated to any indebtedness and preferred stock, if any, of our\nsubsidiaries and are effectively subordinated to any secured indebtedness to the extent of the value of the assets securing such indebtedness. Claims of the\ncreditors of our subsidiaries generally have priority with respect to the assets and earnings of such subsidiaries over the claims of our creditors, including holders\nof the Notes. Accordingly, the Notes are effectively subordinated to creditors, including trade creditors and preferred stockholders, if any, of our subsidiaries. The\nIndentures do not restrict our ability or that of our subsidiaries to incur additional indebtedness."
+  },
+  {
+    "id": "apple_2020.pdf_p75_t0",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 75,
+    "years_detected": [
+      "2029",
+      "2042",
+      "2013"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 75\nYears: 2029, 2042, 2013\n\nThe terms of the Notes state that all payments of principal and interest in respect of the Notes will be made free and clear of, and without deduction or\nwithholding for or on account of any present or future taxes, duties, assessments or other governmental charges of whatsoever nature required to be deducted\nor withheld by the United States or any political subdivision or taxing authority of or in the United States, unless such withholding or deduction is required by law."
+  },
+  {
+    "id": "apple_2020.pdf_p76_t0",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 76,
+    "years_detected": [],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 76\nYears: N/A\n\ntax purposes, a corporation, partnership or other entity created or organized in or under the laws of the United States, any state of the United States or the\nDistrict of Columbia (other than a partnership that is not treated as a United States person under any applicable Treasury regulations), or any estate or trust the\nincome of which is subject to U.S. federal income taxation regardless of its source."
+  },
+  {
+    "id": "apple_2020.pdf_p77_t0",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 77,
+    "years_detected": [
+      "2025",
+      "2031",
+      "2022",
+      "2024",
+      "2026",
+      "2027"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 77\nYears: 2025, 2031, 2022, 2024, 2026, 2027\n\nregulations or rulings promulgated under the laws) of the United States (or any political subdivision or taxing authority of or in the United States), or any change\nin, or amendments to, an official position regarding the application or interpretation of such laws, regulations or rulings,"
+  },
+  {
+    "id": "apple_2020.pdf_p77_t1",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 77,
+    "years_detected": [
+      "2025",
+      "2031",
+      "2022",
+      "2024",
+      "2026",
+      "2027"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 77\nYears: 2025, 2031, 2022, 2024, 2026, 2027\n\ncounsel selected by us, will become obligated to pay additional amounts as described above under the heading \u201cPayments of Additional Amounts\u201d with respect\nto a series of the Notes, then we may at our option redeem, in whole, but not in part"
+  },
+  {
+    "id": "apple_2020.pdf_p77_t2",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 77,
+    "years_detected": [
+      "2025",
+      "2031",
+      "2022",
+      "2024",
+      "2026",
+      "2027"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 77\nYears: 2025, 2031, 2022, 2024, 2026, 2027\n\nprincipal amount, together with interest accrued but unpaid on those Notes to\nthe date fixed for redemption."
+  },
+  {
+    "id": "apple_2020.pdf_p78_t0",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 78,
+    "years_detected": [
+      "2022",
+      "2024",
+      "2026",
+      "2027",
+      "2029",
+      "2042"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 78\nYears: 2022, 2024, 2026, 2027, 2029, 2042\n\n2026 Notes and the 2027 Notes, at the discretion of an independent investment bank selected by us, a German government bond whose maturity is closest to\nthe maturity of the Notes being redeemed, or if such independent investment bank in its discretion determines that such similar bond is not in issue, such othe\nGerman government bond as such independent investment bank may, with the advice of three brokers of, and/or market makers in, German government bonds\nselected by us, determine to be appropriate for determining the Comparable Government Bond Rate."
+  },
+  {
+    "id": "apple_2020.pdf_p78_t1",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 78,
+    "years_detected": [
+      "2022",
+      "2024",
+      "2026",
+      "2027",
+      "2029",
+      "2042"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 78\nYears: 2022, 2024, 2026, 2027, 2029, 2042\n\n2025 Notes, the 1.375% 2029 Notes and the 2031 Notes, at the discretion of an independent investment bank selected by us, a German government bond\nwhose maturity is closest to the applicable Par Call Date of the Notes being redeemed, or if such independent investment bank in its discretion determines tha\nsuch similar bond is not in issue, such other German government bond as such independent investment bank may, with the advice of three brokers of, and/or\nmarket makers in, German government bonds selected by us, determine to be appropriate for determining the Comparable Government Bond Rate."
+  },
+  {
+    "id": "apple_2020.pdf_p78_t2",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 78,
+    "years_detected": [
+      "2022",
+      "2024",
+      "2026",
+      "2027",
+      "2029",
+      "2042"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 78\nYears: 2022, 2024, 2026, 2027, 2029, 2042\n\n\u201cComparable Government Bond Rate\u201d means the price, expressed as a percentage (rounded to three decimal places, with 0.0005 being rounded\nupwards), at which the gross redemption yield on the Notes, if they were to be purchased at such price on the third business day prior to the date fixed for\nredemption, would be equal to the gross redemption yield on such business day of the Comparable Government Bond on the basis of the middle market price of\nthe Comparable Government Bond prevailing at 11:00 a.m. (London time) on such business day as determined by an independent investment bank selected by\nus."
+  },
+  {
+    "id": "apple_2020.pdf_p79_t0",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 79,
+    "years_detected": [
+      "2013",
+      "2018"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 79\nYears: 2013, 2018\n\nwill be voluntary or involuntary or be effected by operation of law or pursuant to any judgment, decree or order of any court or any order, rule or regulation of any\nadministrative or governmental body) with respect to the debt securities of any series:"
+  },
+  {
+    "id": "apple_2020.pdf_p79_t1",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 79,
+    "years_detected": [
+      "2013",
+      "2018"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 79\nYears: 2013, 2018\n\nseries (other than a covenant or agreement, a default in the performance of which or a breach of which is elsewhere in the applicable Indenture\nspecifically dealt with or that has expressly been included in the applicable Indenture solely for the benefit of a series of debt securities other than\nsuch series), which continues for a period of 90 days after written notice to us by the trustee or to us and the trustee by the holders of, in the case\nof the 2013 Indenture, at least 25% in aggregate principal amount of the outstanding debt securities of that series, and in the case of the 2018\nIndenture, at least 33% in aggregate principal amount of the outstanding debt securities of that series;"
+  },
+  {
+    "id": "apple_2020.pdf_p80_t0",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 80,
+    "years_detected": [
+      "2018",
+      "2013"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 80\nYears: 2018, 2013\n\nreorganization of us) occurs and is continuing, the trustee by notice to us, or the holders of, in the case of the 2013 Indenture, at least 25% in aggregate\nprincipal amount of the outstanding debt securities of such series"
+  },
+  {
+    "id": "apple_2020.pdf_p80_t1",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 80,
+    "years_detected": [
+      "2018",
+      "2013"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 80\nYears: 2018, 2013\n\npremium, if any, and accrued and unpaid interest on all the debt securities of such series to be due and payable. Upon such a declaration, such principal,\npremium and accrued and unpaid interest will be due and payable immediately. If an event of default relating to certain events of bankruptcy, insolvency, or\nreorganization of us occurs and is continuing, the principal of and premium, if any, and accrued and unpaid interest on the debt securities of such series will\nbecome and be immediately due and payable without any declaration or other act on the part of the trustee or any holders."
+  },
+  {
+    "id": "apple_2020.pdf_p80_t2",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 80,
+    "years_detected": [
+      "2018",
+      "2013"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 80\nYears: 2018, 2013\n\nWe are required to furnish the trustee annually within 120 days after the end of our fiscal year a statement by one of our officers to the effect that, to the\nbest knowledge of such officer, we are not in default in the fulfillment of any of our obligations under the applicable Indenture or, if there has been a default in th\nfulfillment of any such obligation, specifying each such default and the nature and status thereof."
+  },
+  {
+    "id": "apple_2020.pdf_p80_t3",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 80,
+    "years_detected": [
+      "2018",
+      "2013"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 80\nYears: 2018, 2013\n\nseries, and in the case of the 2018 Indenture, the holders of not less than 33% of the aggregate principal amount of the outstanding debt securities\nof such series have requested the trustee to institute proceedings in respect of such event of default;"
+  },
+  {
+    "id": "apple_2020.pdf_p81_t0",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 81,
+    "years_detected": [
+      "2018"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 81\nYears: 2018\n\ncontinuing, the trustee will exercise such of its rights and powers under such Indenture, and use the same degree of care and skill in their exercise, as a prudent\nperson would exercise or use under the circumstances in the conduct of such person\u2019s own affairs. Subject to such provisions, the trustee will be under no\nobligation to exercise any of its rights or powers under the applicable Indenture at the request of any of the holders of the debt securities of a series unless th\nwill have offered to the trustee security or indemnity satisfactory to the trustee against the costs, expenses and liabilities which might be incurred by it in\ncompliance with such request."
+  },
+  {
+    "id": "apple_2020.pdf_p81_t1",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 81,
+    "years_detected": [
+      "2018"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 81\nYears: 2018\n\nNotwithstanding the foregoing, the holder of any debt security will have an absolute and unconditional right to receive payment of the principal of and\npremium, if any, and interest on that debt security on or after the due dates expressed in that debt security and to institute suit for the enforcement of paymen"
+  },
+  {
+    "id": "apple_2020.pdf_p81_t2",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 81,
+    "years_detected": [
+      "2018"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 81\nYears: 2018\n\nModification and amendments of the Indentures and the Notes may be made by us and the trustee with the consent of the holders of not less than a\nmajority in aggregate principal amount of the outstanding series of Notes affected thereby; provided, however, that no such modification or amendment may,\nwithout the consent of the holder of each outstanding Note of that series affected thereby:"
+  },
+  {
+    "id": "apple_2020.pdf_p81_t3",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 81,
+    "years_detected": [
+      "2018"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 81\nYears: 2018\n\nWe and the trustee may, without the consent of any holders, modify or amend the terms of the Indentures and any series of Notes with respect to th\nfollowing:"
+  },
+  {
+    "id": "apple_2020.pdf_p82_t0",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 82,
+    "years_detected": [
+      "2018",
+      "2013"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 82\nYears: 2018, 2013\n\nseries, waive compliance by us with certain restrictive provisions of the Indentures. The holders of not less than a majority in aggregate principal amount of the\noutstanding Notes of a series"
+  },
+  {
+    "id": "apple_2020.pdf_p83_t0",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 83,
+    "years_detected": [
+      "2022",
+      "2024",
+      "2025",
+      "2026",
+      "2027",
+      "2029"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 83\nYears: 2022, 2024, 2025, 2026, 2027, 2029\n\nmay, on behalf of the holders of all Notes of that series, waive any past default and its consequences under the applicable Indenture with respect to the Notes\nthat series, except a default (1) in the payment of principal or premium, if any, or interest on Notes of that series or (2) in respect of a covenant or provision of\nthe applicable Indenture that cannot be modified or amended without the consent of the holder of each Note of that series. Upon any such waiver, such default\nwill cease to exist, and any event of default arising therefrom will be deemed to have been cured, for every purpose of the Indenture; however, no such waiver\nwill extend to any subsequent or other default or event of default or impair any rights consequent thereon."
+  },
+  {
+    "id": "apple_2020.pdf_p83_t1",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 83,
+    "years_detected": [
+      "2022",
+      "2024",
+      "2025",
+      "2026",
+      "2027",
+      "2029"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 83\nYears: 2022, 2024, 2025, 2026, 2027, 2029\n\ninterest to the date of such deposit (if due and payable) or to the maturity thereof or the redemption date of the Notes of that series, as the case may be. We\nmay direct the trustee to invest such funds in U.S. Treasury securities with a maturity of one year or less or in a money market fund that invests solely in short-\nterm U.S. Treasury securities."
+  },
+  {
+    "id": "apple_2020.pdf_p83_t2",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 83,
+    "years_detected": [
+      "2022",
+      "2024",
+      "2025",
+      "2026",
+      "2027",
+      "2029"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 83\nYears: 2022, 2024, 2025, 2026, 2027, 2029\n\n(except for, among other things, obligations to register the transfer or exchange of the Notes, to replace temporary or mutilated, destroyed, lost or stolen Notes\nto maintain an office or agency with respect to the Notes and to hold moneys for payment in trust) (\u201clegal defeasance\u201d) or (2) to be released from our obligation\nto comply with the restrictive covenants under the applicable Indenture, and any omission to comply with such obligations will not constitute a default or an eve\nof default with respect to the Notes of a series and clauses (3) and (6) under the caption \u201cEvents of Default\u201d above will no longer be applied (\u201ccovenant\ndefeasance\u201d). Legal defeasance or covenant defeasance, as the case may be, will be conditioned upon, among other things, the irrevocable deposit by us with\nthe trustee, in trust, of an amount in U.S. dollars, or U.S. government obligations (as such term is modified below), or both, applicable to the Notes of that serie"
+  },
+  {
+    "id": "apple_2020.pdf_p83_t3",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 83,
+    "years_detected": [
+      "2022",
+      "2024",
+      "2025",
+      "2026",
+      "2027",
+      "2029"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 83\nYears: 2022, 2024, 2025, 2026, 2027, 2029\n\nmodified below), or both, on deposit with the trustee will be sufficient, in the opinion of a nationally recognized firm of independent accountants, to pay amounts\ndue on the Notes of that series at the time of the stated maturity but may not be sufficient to pay amounts due on the Notes of that series at the time of the\nacceleration resulting from such event of default. However, we would remain liable to make payment of such amounts due at the time of acceleration."
+  },
+  {
+    "id": "apple_2020.pdf_p84_t0",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 84,
+    "years_detected": [
+      "2022",
+      "2024",
+      "2025",
+      "2026",
+      "2027",
+      "2029"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 84\nYears: 2022, 2024, 2025, 2026, 2027, 2029\n\nfederal income tax purposes. If we elect legal defeasance, that opinion of counsel must be based upon a ruling from the U.S. Internal Revenue Service or a\nchange in law to that effect."
+  },
+  {
+    "id": "apple_2020.pdf_p84_t1",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 84,
+    "years_detected": [
+      "2022",
+      "2024",
+      "2025",
+      "2026",
+      "2027",
+      "2029"
+    ],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 84\nYears: 2022, 2024, 2025, 2026, 2027, 2029\n\nThe Bank of New York Mellon Trust Company, N.A. and its affiliates (\u201cBNYM\u201d). We may enter into similar or other banking relationships with BNYM in the future\nin the normal course of business. In addition, BNYM acts as trustee and as paying agent with respect to other debt securities issued by us, and may do so for\nfuture issuances of debt securities by us as well."
+  },
+  {
+    "id": "apple_2020.pdf_p101_t0",
+    "type": "table",
+    "filing_id": "3",
+    "company": "Apple",
+    "year": 2020,
+    "source": "apple_2020.pdf",
+    "page": 101,
+    "years_detected": [],
+    "text": "[TABLE]\nCompany: Apple\nFilingYear: 2020\nSource: apple_2020.pdf\nPage: 101\nYears: N/A\n\nApple Computer Trading (Shanghai) Co., Ltd. | China\nApple Distribution International Limited | Ireland\nApple Europe Limited | United Kingdom\nApple France | France\nApple GmbH | Germany\nApple Japan, Inc. | Japan\nApple Operations Limited | Ireland\nApple Operations Europe Limited | Ireland\nApple Operations International Limited | Ireland\nApple Pty Limited | Australia\nApple Sales International Limited | Ireland\nApple Value Services, LLC | Virginia, U.S.\nBraeburn Capital, Inc. | Nevada, U.S."
+  }
+]

@@ -1,0 +1,34 @@
+apple_2018.pdf
+apple_2019.pdf
+apple_2020.pdf
+apple_2021.pdf
+apple_2022.pdf
+apple_2023.pdf
+apple_2024.pdf
+apple_2025.pdf
+tesla_2020.pdf
+tesla_2021.pdf
+tesla_2023.pdf
+tesla_2024.pdf
+tesla_2025.pdf
+
+# Vector databases / embeddings / indexes
+chroma_db/
+chromadb/
+vectorstore/
+db/
+
+.gitattributes
+
+
+# ANN / embedding artifacts
+*.bin
+*.index
+*.hnsw
+*.sqlite
+*.sqlite3
+*.duckdb
+*.parquet
+*.pkl
+*.npy
+*.npz
