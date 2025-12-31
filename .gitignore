@@ -18,17 +18,6 @@ chromadb/
 vectorstore/
 db/
 
+
 .gitattributes
-
-
-# ANN / embedding artifacts
-*.bin
-*.index
-*.hnsw
-*.sqlite
-*.sqlite3
-*.duckdb
-*.parquet
-*.pkl
-*.npy
-*.npz
+processed_data/
